@@ -50,10 +50,11 @@ If these options don't help, choose another Flycast core for that game.
 
 ## A game runs slow
 
-Turn on **Group Translucent Polygons** in the same **Core Options** menu if a
-game with lots of see-through effects, such as NFL 2K2, drops below full speed.
-It's off by default and draws the same picture with fewer draw calls. It applies
-to **Per-Strip** alpha sorting, which is the default.
+Check that **Group Translucent Polygons** is on in the same **Core Options**
+menu. It's on by default, but a setting saved by an earlier version stays off
+until you change it. It draws the same picture with fewer draw calls, which
+helps games with lots of see-through effects, such as NFL 2K2. It applies to
+**Per-Strip** alpha sorting, which is the default.
 
 ## Credits
 

@@ -61,6 +61,22 @@ async function expectImmutableRejected(name, current, previous, expected) {
   console.log(`PASS ${name}`);
 }
 
+async function writeCatalog(name, catalog) {
+  const path = join(temp, `${name}.json`);
+  await writeFile(path, `${JSON.stringify(catalog, null, 2)}\n`, 'utf8');
+  return path;
+}
+
+async function expectAccepted(name, current, previous = null) {
+  const currentPath = await writeCatalog(`${name}-current`, current);
+  const previousPath = previous ? await writeCatalog(`${name}-previous`, previous) : null;
+  const result = run(currentPath, false, previousPath);
+  if (result.status !== 0) {
+    throw new Error(`${name}: valid catalog was rejected:\n${result.stdout}\n${result.stderr}`);
+  }
+  console.log(`PASS ${name}`);
+}
+
 try {
   const valid = run(catalogPath.pathname);
   if (valid.status !== 0) {
@@ -77,7 +93,7 @@ try {
 
   await expectRejected('wrong-platform', (catalog) => {
     catalog.apps[0].packages[0].platform = 'tg5040';
-  }, 'must be "mlp1"');
+  }, '$.apps[0].packages[0].platform: unsupported platform "tg5040"');
 
   await expectRejected('version-mismatch', (catalog) => {
     catalog.apps[0].packages[0].version = '9.9.9';
@@ -228,6 +244,34 @@ try {
     return entry;
   };
 
+  {
+    // An ordinary ungated apps[] entry for xylem: one mlp1-xylem package whose
+    // only version is the safe floor, with no min_leaf_version anywhere.
+    const catalog = structuredClone(source);
+    const app = structuredClone(catalog.apps.find((entry) => entry.id === 'org.umrk.portmaster'));
+    app.id = 'org.umrk.portmaster-xylem';
+    const pkg = app.packages[0];
+    const floor = pkg.versions.find((entry) => !('min_leaf_version' in entry));
+    pkg.platform = 'mlp1-xylem';
+    pkg.versions = [structuredClone(floor)];
+    app.packages = [pkg];
+    catalog.apps.push(app);
+    await expectAccepted('xylem-ungated-safe-floor', catalog);
+  }
+
+  {
+    const platforms = ['mlp1-xylem', 'rgdsplus-xylem'];
+    const catalog = structuredClone(source);
+    const app = structuredClone(catalog.apps.find((entry) => entry.id === 'org.umrk.portmaster'));
+    app.id = 'org.umrk.portmaster-xylem';
+    app.packages = platforms.map((platform) => ({ ...app.packages[0], platform }));
+    catalog.apps.push(app);
+    const content = asContentPackage(catalog);
+    content.packages = platforms.map((platform) => ({ ...content.packages[0], platform }));
+    catalog.content = [content];
+    await expectAccepted('additional-app-and-content-platforms', catalog);
+  }
+
   const writeArchiveCase = async (name, catalog, manifest) => {
     const pkg = (catalog.content?.[0] ?? catalog.apps[0]).packages[0];
     const root = join(temp, `${name}-archive-root`);
@@ -347,11 +391,32 @@ try {
     catalog.content = [asContentPackage(catalog, catalog.apps[0].id)];
   }, 'may appear in exactly one lane');
 
+  await expectRejected('plain-rgdsplus-platform', (catalog) => {
+    catalog.apps[0].packages[0].platform = 'rgdsplus';
+  }, '$.apps[0].packages[0].platform: unsupported platform "rgdsplus"');
+
+  await expectRejected('stock-and-xylem-in-one-app', (catalog) => {
+    const app = catalog.apps.find((entry) => entry.id === 'org.umrk.portmaster');
+    app.packages.push({ ...structuredClone(app.packages[0]), platform: 'mlp1-xylem' });
+  }, 'lists both "mlp1" and "mlp1-xylem"; stock and xylem packages need separate app ids');
+
+  await expectRejected('stock-and-xylem-in-one-content-pak', (catalog) => {
+    const entry = asContentPackage(catalog);
+    entry.packages.push({ ...structuredClone(entry.packages[0]), platform: 'mlp1-xylem' });
+    catalog.content = [entry];
+  }, '$.content[0].packages: lists both "mlp1" and "mlp1-xylem"');
+
+  await expectRejected('content-wrong-platform', (catalog) => {
+    const entry = asContentPackage(catalog);
+    entry.packages[0].platform = 'tg5040';
+    catalog.content = [entry];
+  }, '$.content[0].packages[0].platform: unsupported platform "tg5040"');
+
   await expectRejected('content-shared-platform', (catalog) => {
     const entry = asContentPackage(catalog);
     entry.packages[0].platform = 'shared';
     catalog.content = [entry];
-  }, '"shared" is refused');
+  }, '$.content[0].packages[0].platform: content packages must name a concrete platform; "shared" is refused');
 
   await expectRejected('content-not-an-array', (catalog) => {
     catalog.content = {};
@@ -459,22 +524,6 @@ try {
     const theme = themeEntry();
     catalog.themes = [theme];
     mutateTheme(theme, catalog);
-  };
-
-  const writeCatalog = async (name, catalog) => {
-    const path = join(temp, `${name}.json`);
-    await writeFile(path, `${JSON.stringify(catalog, null, 2)}\n`, 'utf8');
-    return path;
-  };
-
-  const expectAccepted = async (name, current, previous = null) => {
-    const currentPath = await writeCatalog(`${name}-current`, current);
-    const previousPath = previous ? await writeCatalog(`${name}-previous`, previous) : null;
-    const result = run(currentPath, false, previousPath);
-    if (result.status !== 0) {
-      throw new Error(`${name}: valid catalog was rejected:\n${result.stdout}\n${result.stderr}`);
-    }
-    console.log(`PASS ${name}`);
   };
 
   const catalogWithTheme = (theme = themeEntry()) => {

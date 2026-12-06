@@ -36,6 +36,13 @@ const previews = [];
 const VERSION_RE = /^[0-9]+\.[0-9]+\.[0-9]+$/;
 const MAX_VERSION_COMPONENT = 9999;
 const MAX_PACKAGE_VERSIONS = 16;
+// STORE-CONTENT-1 (leaf-contracts docs/content-paks.md). `<board>` packages are
+// for stock firmware, `<board>-xylem` packages for xylem builds. Shipped
+// clients pick a package by exact platform, so a stock client never selects a
+// `-xylem` package. One app may not list both: stock and xylem builds of an
+// app ship under separate ids.
+const XYLEM_SUFFIX = '-xylem';
+const PACKAGE_PLATFORMS = ['mlp1', 'mlp1-xylem', 'rgdsplus-xylem'];
 
 // THEME-1 (leaf-contracts docs/themes.md). The themes lane restates the
 // package rules a catalog entry can express; the archive itself is judged by
@@ -573,19 +580,33 @@ function validateCatalog(catalog) {
         return;
       }
 
+      const platforms = new Set(app.packages.map((pkg) => pkg?.platform).filter((platform) => typeof platform === 'string'));
+      platforms.forEach((platform) => {
+        if (!platform.endsWith(XYLEM_SUFFIX)) {
+          return;
+        }
+        const board = platform.slice(0, -XYLEM_SUFFIX.length);
+        if (platforms.has(board)) {
+          fail(
+            `${appPath}.packages`,
+            `lists both ${JSON.stringify(board)} and ${JSON.stringify(platform)}; stock and xylem packages need separate app ids`,
+          );
+        }
+      });
+
       app.packages.forEach((pkg, pkgIndex) => {
         const pkgPath = `${appPath}.packages[${pkgIndex}]`;
         if (!requireObject(pkg, pkgPath)) {
           return;
         }
-        if (requireString(pkg.platform, `${pkgPath}.platform`) && pkg.platform !== 'mlp1') {
+        if (requireString(pkg.platform, `${pkgPath}.platform`) && !PACKAGE_PLATFORMS.includes(pkg.platform)) {
           // D16: cores and standalone emulator binaries are platform-specific,
           // so a content package can never be "shared".
           fail(
             `${pkgPath}.platform`,
             isContent && pkg.platform === 'shared'
               ? 'content packages must name a concrete platform; "shared" is refused'
-              : 'must be "mlp1"',
+              : `unsupported platform ${JSON.stringify(pkg.platform)}; must be one of ${PACKAGE_PLATFORMS.map((platform) => JSON.stringify(platform)).join(', ')}`,
           );
         }
         if (pkg.runtime !== 'leaf') {

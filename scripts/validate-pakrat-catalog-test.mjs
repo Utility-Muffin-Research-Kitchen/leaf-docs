@@ -249,7 +249,7 @@ try {
     // only version is the safe floor, with no min_leaf_version anywhere.
     const catalog = structuredClone(source);
     const app = structuredClone(catalog.apps.find((entry) => entry.id === 'org.umrk.portmaster'));
-    app.id = 'org.umrk.portmaster-xylem';
+    app.id = 'org.umrk.test-xylem-app';
     const pkg = app.packages[0];
     const floor = pkg.versions.find((entry) => !('min_leaf_version' in entry));
     pkg.platform = 'mlp1-xylem';
@@ -263,7 +263,7 @@ try {
     const platforms = ['mlp1-xylem', 'rgdsplus-xylem'];
     const catalog = structuredClone(source);
     const app = structuredClone(catalog.apps.find((entry) => entry.id === 'org.umrk.portmaster'));
-    app.id = 'org.umrk.portmaster-xylem';
+    app.id = 'org.umrk.test-xylem-app';
     app.packages = platforms.map((platform) => ({ ...app.packages[0], platform }));
     catalog.apps.push(app);
     const content = asContentPackage(catalog);

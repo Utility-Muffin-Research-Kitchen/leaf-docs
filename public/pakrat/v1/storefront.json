@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "product": "pak-rat",
-  "catalog_revision": "prod-20261130T195324Z",
-  "generated_at": "2026-11-30T19:53:24Z",
+  "catalog_revision": "prod-20261206T193010Z",
+  "generated_at": "2026-12-06T19:30:10Z",
   "apps": [
     {
       "id": "org.umrk.itchio",
@@ -239,6 +239,49 @@
                 "size": 58224259,
                 "installed_size": 128325801,
                 "sha256": "a46f8f56a9cb01bb9c5888d88cd0e4efdba05e8c495d2b7c9228d7eb004a710a"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "org.umrk.portmaster-xylem",
+      "name": "PortMaster",
+      "summary": "Browse, download, and manage Linux and indie ports on Leaf for xylem.",
+      "description": "Browse, download, and update Linux and indie ports with PortMaster. Press X in Apps for button layout, two-card moves, and maintenance.",
+      "author": "UMRK",
+      "repo_url": "https://github.com/Utility-Muffin-Research-Kitchen/PortMaster-xylem",
+      "categories": [
+        "tools",
+        "ports"
+      ],
+      "version": "0.1.0",
+      "packages": [
+        {
+          "platform": "mlp1-xylem",
+          "runtime": "leaf",
+          "version": "0.1.0",
+          "install_name": "PortMaster.pak",
+          "runtime_manifest_path": "pak.json",
+          "artifact": {
+            "url": "https://github.com/Utility-Muffin-Research-Kitchen/PortMaster-xylem/releases/download/v0.1.0/PortMaster.mlp1-xylem.pak.zip",
+            "name": "PortMaster.mlp1-xylem.pak.zip",
+            "archive": "zip",
+            "size": 24860247,
+            "installed_size": 25103588,
+            "sha256": "e27512534fa8738f1916cf2c05095656818887a59b737431aae53f248df595c8"
+          },
+          "versions": [
+            {
+              "version": "0.1.0",
+              "artifact": {
+                "url": "https://github.com/Utility-Muffin-Research-Kitchen/PortMaster-xylem/releases/download/v0.1.0/PortMaster.mlp1-xylem.pak.zip",
+                "name": "PortMaster.mlp1-xylem.pak.zip",
+                "archive": "zip",
+                "size": 24860247,
+                "installed_size": 25103588,
+                "sha256": "e27512534fa8738f1916cf2c05095656818887a59b737431aae53f248df595c8"
               }
             }
           ]

@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "product": "pak-rat",
-  "catalog_revision": "prod-20261208T222310Z",
-  "generated_at": "2026-12-08T22:23:10Z",
+  "catalog_revision": "prod-20261208T222955Z",
+  "generated_at": "2026-12-08T22:29:55Z",
   "apps": [
     {
       "id": "org.umrk.itchio",

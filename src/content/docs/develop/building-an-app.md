@@ -49,6 +49,19 @@ from here, not from the folder or binary name:
 To add a system, libretro core, or standalone emulator instead of a launchable
 app, build a [content pak](/develop/adding-an-emulator/).
 
+Leaf hands your app a gamepad with the same buttons and layout on every device.
+On some systems that's a virtual pad, the Leaf Gamepad, and the device's own
+input devices aren't visible to your app. If your app has to read the hardware
+itself, as a stick calibration tool does, add `raw_input` to `pak.json`:
+
+```json
+  "raw_input": true,
+```
+
+Leaf then leaves your app the device's own input devices as they are. Their
+buttons differ from device to device, so your app maps them itself. Leave the
+key out unless you need it.
+
 Leaf runs `launch.sh` from inside the pak directory with the platform environment
 set (`PLATFORM`, `DEVICE`, `HOME`, and the `*_PATH` data roots). At minimum, route
 logs to the shared userdata area and exec your binary:

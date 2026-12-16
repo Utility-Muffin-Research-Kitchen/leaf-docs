@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "product": "pak-rat",
-  "catalog_revision": "prod-20261208T222955Z",
-  "generated_at": "2026-12-08T22:29:55Z",
+  "catalog_revision": "prod-20261216T225820Z",
+  "generated_at": "2026-12-16T22:58:20Z",
   "apps": [
     {
       "id": "org.umrk.itchio",
@@ -795,24 +795,36 @@
         "emulation",
         "content"
       ],
-      "version": "0.4.0",
+      "version": "0.4.1",
       "packages": [
         {
           "platform": "mlp1",
           "runtime": "leaf",
-          "version": "0.4.0",
+          "version": "0.4.1",
           "min_leaf_version": "0.13.0",
           "install_name": "Yabadabadoo.pak",
           "runtime_manifest_path": "pak.json",
           "artifact": {
-            "url": "https://github.com/Utility-Muffin-Research-Kitchen/Yabadabadoo-pak/releases/download/v0.4.0/Yabadabadoo.mlp1.pak.zip",
+            "url": "https://github.com/Utility-Muffin-Research-Kitchen/Yabadabadoo-pak/releases/download/v0.4.1/Yabadabadoo.mlp1.pak.zip",
             "name": "Yabadabadoo.mlp1.pak.zip",
             "archive": "zip",
-            "size": 33253352,
-            "installed_size": 71066284,
-            "sha256": "095467cc9ea5d8b9b8d46dfb465a86cd389601221e1de278f47ba987c51ab272"
+            "size": 33251410,
+            "installed_size": 70702612,
+            "sha256": "c4b1b970d58a3805bbd9dc7eb9cfc954094a99fc70d08d0eae8f9d106ed5130c"
           },
           "versions": [
+            {
+              "version": "0.4.1",
+              "min_leaf_version": "0.13.0",
+              "artifact": {
+                "url": "https://github.com/Utility-Muffin-Research-Kitchen/Yabadabadoo-pak/releases/download/v0.4.1/Yabadabadoo.mlp1.pak.zip",
+                "name": "Yabadabadoo.mlp1.pak.zip",
+                "archive": "zip",
+                "size": 33251410,
+                "installed_size": 70702612,
+                "sha256": "c4b1b970d58a3805bbd9dc7eb9cfc954094a99fc70d08d0eae8f9d106ed5130c"
+              }
+            },
             {
               "version": "0.4.0",
               "min_leaf_version": "0.13.0",

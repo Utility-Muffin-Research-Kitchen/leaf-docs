@@ -1,11 +1,11 @@
 ---
 title: PortMaster
-description: 'An unofficial PortMaster integration for Leaf that installs and runs compatible native game ports on the Miniloong Pocket 1.'
+description: 'Browse, install, and run compatible native game ports with PortMaster on Leaf.'
 ---
 
-PortMaster is a game-port manager. On Leaf, the optional PortMaster manager
-downloads the upstream PortMaster app and the compatibility files it needs, then
-lets you browse and install compatible native game ports.
+Use PortMaster to browse, install, and run compatible native game ports on
+Leaf. If a port needs game data you provide, PortMaster shows what you need
+before you install it.
 
 :::caution[Unofficial PortMaster integration]
 Leaf's PortMaster integration is unofficial and is not supported by the
@@ -21,17 +21,36 @@ Install **PortMaster** from Pak Rat; see
 [installing an app](/app-store/introduction/#installing-an-app). It appears in
 the **Apps** tab.
 
-## Setting it up
+## On Leaf's own OS (xylem)
+
+Select **PortMaster** in **Apps** and press **A** to open it directly. You
+don't need a separate setup or runtime downloads. Python, 32-bit ARM support,
+and `box86` are built in.
+
+Select **PortMaster** in **Apps** and press **X** (**Settings**) to open
+**PortMaster Settings**. You can:
+
+- Switch the face-button layout. **Nintendo** follows the button labels, and
+  **Xbox** follows the button positions.
+- Choose which SD card to install new ports on or move installed ports between
+  cards.
+- Update or reset the PortMaster app.
+- Sync artwork or repair ports you've copied by hand.
+
+To install ports yourself, copy the `.zip` or `.squashfs` packages into
+`Roms/PORTS/autoinstall/`. They install automatically the next time you open
+PortMaster.
+
+## On stock firmware
+
+### Setting it up
 
 Open **PortMaster** from the **Apps** tab, then choose **Install PortMaster**.
 The manager downloads the upstream app and Leaf's compatibility files. When it
 finishes, choose **Launch PortMaster** to browse the available ports and follow
 the instructions for each one.
 
-Some ports have additional requirements, such as game data you must provide.
-PortMaster shows those requirements before you install them.
-
-## Using two SD cards
+### Using two SD cards
 
 If you run a [second SD card](/guide/games/#a-second-sd-card), the manager can
 work across both.
@@ -47,7 +66,7 @@ Not every package can move. Ones that share files with another installed port,
 or that the manager can't relocate safely, are marked as such and it tells you
 why rather than attempting it.
 
-## Adding ports yourself
+### Adding ports yourself
 
 Some ports aren't in PortMaster's list, such as a test build or a port shared by
 its author. You can add those from a ZIP or from a folder.
@@ -55,7 +74,7 @@ its author. You can add those from a ZIP or from a folder.
 Ports from outside PortMaster's list are supported by their authors, may need
 game data you own, and aren't guaranteed to work on Leaf.
 
-### From a ZIP
+#### From a ZIP
 
 1. Open **PortMaster** from the **Apps** tab and choose **Launch PortMaster**.
    The first time, it creates an `autoinstall` folder in `Roms/PORTS/` with a
@@ -72,14 +91,14 @@ you can try again. With two SD cards, use the folder on the card chosen under
 Don't put `PortMaster.zip` in this folder. PortMaster skips it, because Leaf
 handles PortMaster's own updates (see [Updates and repairs](#updates-and-repairs)).
 
-### From a folder
+#### From a folder
 
 If the port is already extracted, copy its `.sh` launch script and its folder
 side by side into `Roms/PORTS/`, then launch it from **Ports** like any other
 game. The first launch takes a few seconds longer while Leaf adapts the port to
 the Miniloong Pocket 1. Later launches start straight away.
 
-## Updates and repairs
+### Updates and repairs
 
 Open the PortMaster manager from the **Apps** tab to check for a compatible
 update. Choose **Repair PortMaster** if the app or its compatibility files are

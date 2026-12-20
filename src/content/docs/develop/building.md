@@ -1,70 +1,90 @@
 ---
 title: Building from source
-description: Build Leaf's MLP1 install and recovery ZIPs from public source, then stage to a device if needed.
+description: Build Leaf from public source, stage it to your handheld over SSH, and make the install zips.
 ---
 
-You can build the MLP1 install and recovery ZIPs from public source on a macOS
-arm64 host. You don't need a connected device, ScreenScraper credentials, or the
-private `umrk-workspace` repo for a development build.
+You can build Leaf from public source on a macOS arm64 host with Docker. You
+don't need ScreenScraper credentials or the private `umrk-workspace` repo for a
+development build.
 
-## Build the ZIPs
+## Set up
 
 Install Docker and make sure it is running. Clone Leaf into a parent directory,
 then run these commands from the `Leaf` checkout:
 
 ```sh
 make bootstrap
-docker pull ghcr.io/utility-muffin-research-kitchen/mlp1-toolchain:latest
-toolchain_image="$(docker image inspect --format '{{.Id}}' \
-  ghcr.io/utility-muffin-research-kitchen/mlp1-toolchain:latest)"
-make release-zips DEVICE=mlp1 TOOLCHAIN_IMAGE="$toolchain_image" REBUILD_CORES=1
+docker pull ghcr.io/utility-muffin-research-kitchen/xylem-toolchain:main
+docker tag ghcr.io/utility-muffin-research-kitchen/xylem-toolchain:main \
+  ghcr.io/utility-muffin-research-kitchen/xylem-toolchain:local
+make doctor
 ```
 
-`make bootstrap` clones the public sibling repos that Leaf builds. The full
-`sha256:` image ID keeps the toolchain selection fixed throughout the build.
-The first development build may compile missing or stale libretro cores.
-It also fetches the pinned FFmpeg sources and builds the recording-enabled
-RetroArch stack. The ZIPs are written under `Leaf/build/release/`.
+`make bootstrap` clones the public sibling repos that Leaf builds from.
+`make doctor` checks Docker, `python3`, `ssh`, `zip` and the toolchain image,
+and whether it can reach your handhelds.
 
-After the cores have valid cached outputs for that image ID, leave off
-`REBUILD_CORES=1` on later builds. If a core becomes stale, add the flag again
-to permit compilation. A build without the flag stops on a missing or stale
-core before compiling it.
+RetroArch, the cores, the standalone emulators and the bundled apps are built in
+their own repos, and Leaf takes their build output. Build the ones you need
+there first; each repo's README has the command. The
+[repository table](/develop/architecture/#repositories) shows which repo owns
+what.
 
 ScreenScraper is disabled in a development build unless you provide your own
 developer credentials. To enable it, copy `Jawaka/.env.example` to the ignored
 `Jawaka/.env.local` and set `SCREENSCRAPER_DEV_ID` and
 `SCREENSCRAPER_DEV_PASSWORD`, or export both variables in your environment.
-The ZIP metadata records whether the feature was enabled.
 
-## Tagged builds
+## Stage to your handheld
 
-Beta and stable ZIPs require ScreenScraper developer credentials and valid
-cached outputs for every stock-parity core. They use the same full toolchain
-image ID for preflight, core report assembly, and packaging. Check the inputs
-before a tagged build:
+Leaf copies a build to a handheld running Leaf 1.x over SSH. Connect it with a
+USB cable, then run one of these from `Leaf`:
 
 ```sh
-make release-preflight DEVICE=mlp1 LEAF_RELEASE_CHANNEL=beta \
-  TOOLCHAIN_IMAGE="$toolchain_image" REBUILD_CORES=0 FORCE_REBUILD_CORES=0
+make xylem-stage                            # Miniloong Pocket 1, at 10.61.0.1
+make xylem-stage XYLEM_PLATFORM=rgdsplus    # RG DS Plus, at 10.60.0.1
 ```
 
-Use `LEAF_RELEASE_CHANNEL=stable` for a stable build. Tagged builds reject
-`REBUILD_CORES=1` and `FORCE_REBUILD_CORES=1`; prepare any missing core cache
-entries in a separate development build first. See the
-[Leaf README](https://github.com/Utility-Muffin-Research-Kitchen/Leaf#end-user-sd-install-package)
-for the guarded `beta-zips` and `stable-zips` commands and release checks.
+Set `LEAF_XYLEM_SSH_KEY` to the SSH key your handheld accepts, and `XYLEM_HOST`
+to reach it at another address, such as over Wi-Fi. Leaf builds the launcher,
+checks that the handheld is the one you named, and won't stage while a game is
+running. It restarts Leaf when it's done. Your library, settings and saves stay
+as they are.
 
-## Stage to a device
+Add more with `XYLEM_STAGE_FLAGS`, for example
+`make xylem-stage XYLEM_STAGE_FLAGS="--games --cores all"`:
 
-When your MLP1 is connected over ADB, run these commands from `Leaf`:
+- `--games` stages RetroArch, its shaders, PPSSPP and two cores. Add
+  `--cores all` for every core.
+- `--emulators all` stages the standalone emulators. To stage only some, name
+  them: `--emulators "flycast dsperate"`.
+- `--bundled` stages the four apps that come with Leaf.
+- `--pak DIR` stages one app you built, such as
+  `--pak ../Thing-File/build/mlp1/package/Thing-File.pak`.
+
+## Build the install zips
 
 ```sh
-make doctor
-make stage DEVICE=mlp1 TOOLCHAIN_IMAGE="$toolchain_image"
+toolchain_image="$(docker image inspect --format '{{.Id}}' \
+  ghcr.io/utility-muffin-research-kitchen/xylem-toolchain:local)"
+make xylem-zip XYLEM_PLATFORM=mlp1 LEAF_RELEASE_VERSION=1.0.0 \
+  TOOLCHAIN_IMAGE="$toolchain_image"
+make xylem-zip XYLEM_PLATFORM=rgdsplus LEAF_RELEASE_VERSION=1.0.0 \
+  TOOLCHAIN_IMAGE="$toolchain_image"
+make xylem-update-json LEAF_RELEASE_VERSION=1.0.0
 ```
 
-`make doctor` checks ADB and the device. You don't need it for a ZIP build.
-Leaf also has narrower staging targets for the launcher, RetroArch, and
-individual apps. See the [repository table](/develop/architecture/#repositories)
-for the owning repos.
+The full `sha256:` image ID keeps the toolchain fixed throughout the build.
+Build one board at a time: both write the same `SHA256SUMS`. The zips,
+`SHA256SUMS` and the update files are written under `Leaf/build/release/xylem/`.
+Leaf checks each zip before it writes it, and stops with a message when
+something is missing, such as an emulator's files or the shaders for a system.
+
+## Run the tests
+
+```sh
+make policy-tests          # quick checks, no Docker
+make xylem-session-test    # the session, staging and zip tests, in Docker
+```
+
+`make xylem-session-test` needs the `Jawaka` checkout beside `Leaf`.

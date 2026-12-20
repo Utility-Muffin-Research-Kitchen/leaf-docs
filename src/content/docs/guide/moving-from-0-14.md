@@ -40,6 +40,12 @@ Leaf. Install your apps again from
 
 You start without your old favorites, recents, playtime and per-game settings.
 
+**Old saves.** Look in `Saves/` on the old card for save files, such as `.srm`,
+that aren't in a folder. Early versions of Leaf put them there. If you haven't
+played such a game in a while, start it once on the old card before you copy.
+Leaf 0.14 then puts a copy of its save where the new Leaf looks. The same goes
+for save states that sit directly in `States/`.
+
 **A second SD card** needs none of this. Put it in the second slot as it is.
 
 ## 3. Bring your PSP saves

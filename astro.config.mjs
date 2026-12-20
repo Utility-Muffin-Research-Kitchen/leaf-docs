@@ -17,10 +17,12 @@ export default defineConfig({
   base: BASE,
   // Pages that were merged into another page. Keep old links working.
   redirects: {
-    '/guide/recording': '/guide/screenshots/#recording',
+    '/guide/recording': '/guide/screenshots/',
     '/apps/file-manager': '/apps/introduction/#file-explorer',
-    '/apps/ssh-server': '/apps/introduction/#ssh-server',
+    '/apps/ssh-server': '/guide/settings/#ssh',
     '/apps/joes-calibrage': '/apps/introduction/#joes-calibrage',
+    '/app-store/flycastrophe': '/guide/systems/#dreamcast-atomiswave-and-naomi',
+    '/app-store/yabadabadoo': '/guide/systems/#saturn',
     '/develop/repo-map': '/develop/architecture/#repositories',
   },
   integrations: [
@@ -61,7 +63,7 @@ export default defineConfig({
         { tag: 'meta', attrs: { property: 'og:image', content: `${SITE}${ASSET_PREFIX}/og.png` } },
         { tag: 'meta', attrs: { property: 'og:image:width', content: '1280' } },
         { tag: 'meta', attrs: { property: 'og:image:height', content: '640' } },
-        { tag: 'meta', attrs: { property: 'og:image:alt', content: 'Leaf - custom firmware for the Miniloong Pocket 1' } },
+        { tag: 'meta', attrs: { property: 'og:image:alt', content: 'Leaf - custom firmware for the Miniloong Pocket 1 and Anbernic RG DS Plus' } },
         { tag: 'meta', attrs: { name: 'twitter:image', content: `${SITE}${ASSET_PREFIX}/og.png` } },
       ],
       sidebar: [
@@ -70,6 +72,7 @@ export default defineConfig({
           items: [
             { label: 'Introduction', slug: 'guide/introduction' },
             { label: 'Install Leaf', slug: 'guide/install' },
+            { label: 'Moving from Leaf 0.14', slug: 'guide/moving-from-0-14' },
             { label: 'Updating', slug: 'guide/updating' },
             { label: 'Features tour', slug: 'guide/features' },
           ],
@@ -88,7 +91,7 @@ export default defineConfig({
             { label: 'Playing games', slug: 'guide/playing' },
             { label: 'Controllers', slug: 'guide/controllers' },
             { label: 'Rumble', slug: 'guide/rumble' },
-            { label: 'Screenshots and recording', slug: 'guide/screenshots' },
+            { label: 'Screenshots', slug: 'guide/screenshots' },
             { label: '5-Game Mode', slug: 'guide/five-game-mode' },
             { label: 'RetroArch settings', slug: 'guide/retroarch-settings' },
             { label: 'Shaders', slug: 'guide/shaders' },
@@ -129,11 +132,9 @@ export default defineConfig({
             {
               label: 'Systems and emulators',
               items: [
-                { label: 'Flycastrophe', slug: 'app-store/flycastrophe' },
                 { label: 'J2ME', slug: 'app-store/j2me' },
                 { label: 'PICO-8', slug: 'guide/pico-8' },
                 { label: 'ScummVM', slug: 'app-store/scummvm' },
-                { label: 'Yabadabadoo', slug: 'app-store/yabadabadoo' },
               ],
             },
             {
@@ -148,7 +149,6 @@ export default defineConfig({
               items: [
                 { label: 'Disco Boy', slug: 'app-store/disco-boy' },
                 { label: 'SDLReader', slug: 'app-store/sdlreader' },
-                { label: 'Video From Hell', slug: 'app-store/video-from-hell' },
               ],
             },
             {

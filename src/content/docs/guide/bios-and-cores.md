@@ -30,6 +30,10 @@ BIOS/
     awbios.zip
     naomi.zip
     naomi2.zip
+  NDS/
+    nds_bios_arm7.bin
+    nds_bios_arm9.bin
+    nds_firmware.bin
   np2kai/
     font.bmp
   neogeo.zip
@@ -46,10 +50,11 @@ BIOS/
   ROM set. CPS games need their BIOS, for example. These go in `BIOS/` or
   alongside the game set. See
   [Arcade and Neo Geo](/guide/systems/#arcade-and-neo-geo).
-- **Saturn** - put a Saturn BIOS in `BIOS/SATURN/`, for example `sega_101.bin`
-  (Japanese) or `mpr-17933.bin` (US / European). Without one, Saturn games
-  appear in the launcher but won't launch. **YabaSanshiro Standalone** starts
-  without a BIOS and lets you pick one per game or per system. See
+- **Saturn** - **Yabadabadoo** needs a real Saturn BIOS in `BIOS/SATURN/` on
+  the card the game is on: `sega_101.bin` (Japan v1.01), `mpr-17933.bin` (USA
+  and Europe v1.00), or `saturn_bios.bin` (either one, renamed). Without one,
+  Yabadabadoo shows a screen asking for a BIOS. **YabaSanshiro Standalone**
+  starts without a BIOS and lets you pick one per game or per system. See
   [Saturn: choosing a BIOS](#saturn-choosing-a-bios).
 - **Dreamcast** - `BIOS/dc/dc_boot.bin` is optional but recommended.
   `dc_flash.bin` isn't needed.
@@ -74,8 +79,8 @@ BIOS/
   card.
 - **Nintendo DS** - optional. See [Nintendo DS](#nintendo-ds).
 
-Standalone and RetroArch Flycast both read `BIOS/dc/`, and Central Scrutinizer's
-BIOS upload for Dreamcast, Atomiswave and Naomi puts files there.
+**Flycastrophe** and **Flycast Standalone** both read `BIOS/dc/`, and Central
+Scrutinizer's BIOS upload for Dreamcast, Atomiswave and Naomi puts files there.
 
 Neo Geo Pocket and Neo Geo Pocket Color need no BIOS. RPG Maker 2000 and 2003
 games need none either, but many need the RPG Maker RTP, which goes in
@@ -123,9 +128,10 @@ in place.
 
 ## Nintendo DS
 
-DraStic and Fun DraStic include DraStic's own free replacement BIOS, and most
-games run on it with no setup. If you need original Nintendo files, for example
-for encrypted ROMs, supply your own dumps with these names and sizes:
+**DSperate** and **Fun DraStic** both run without a BIOS of your own: DSperate
+uses a built-in FreeBIOS and generated firmware, and Fun DraStic includes
+DraStic's free replacement BIOS. If you need original Nintendo files, for
+example for encrypted ROMs, supply your own dumps with these names and sizes:
 
 | File | Size |
 | --- | --- |
@@ -133,21 +139,20 @@ for encrypted ROMs, supply your own dumps with these names and sizes:
 | `nds_bios_arm9.bin` | 4 KB (4,096 bytes) |
 | `nds_firmware.bin` | 256 KB (262,144 bytes) |
 
-The two front ends read them from different places on your primary card:
+Where they go on your primary card:
 
+- **DSperate** reads them from `BIOS/NDS/`.
 - **Fun DraStic** reads them directly from `BIOS/`.
-- **DraStic** reads them from `.umrk/mlp1/drastic/system/`.
 
-Putting them in `BIOS/NDS/` doesn't make them available to both front ends. A Leaf update doesn't replace files in either
-location.
+A Leaf update doesn't replace files in either location.
 
 ## Saturn: choosing a BIOS
 
-The RetroArch YabaSanshiro core picks its BIOS from `BIOS/SATURN/` by filename,
-so it has no setting for it. **YabaSanshiro Standalone** can start a game with
-**HLE**, a built-in stand-in for the console firmware, or with a real BIOS file
-you supply. Some games only start with a real BIOS and others only under HLE, so
-you choose per game or per system.
+**Yabadabadoo** picks its BIOS from `BIOS/SATURN/` by filename, so it has no
+setting for it. **YabaSanshiro Standalone** can start a game with **HLE**, a
+built-in stand-in for the console firmware, or with a real BIOS file you supply.
+Some games only start with a real BIOS and others only under HLE, so you choose
+per game or per system.
 
 Select **YabaSanshiro Standalone** with **Core** first (press **X** on a Saturn
 game or on the Saturn system). The **Saturn BIOS** row then appears below
@@ -175,5 +180,5 @@ won't start until you put the file back or choose another. Leaf doesn't fall
 back to HLE on its own. With two SD cards, a file with the same name on each
 card counts as two different choices.
 
-Switching **Core** to the RetroArch core keeps your standalone choice for when
-you switch back.
+Switching **Core** to **Yabadabadoo** keeps your standalone choice for when you
+switch back.

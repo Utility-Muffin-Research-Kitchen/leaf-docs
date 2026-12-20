@@ -72,6 +72,10 @@ you start a game, and leaves the old file as it was.
   `.umrk/mlp1/drastic/backup/` on the old card to `Saves/NDS/` on the new one.
   Don't rename them.
 
+A save only belongs to a game when it has the game's whole name. Leaf 0.11 cut
+long names short. If a save isn't found, give it the name of the game file, such
+as `My Long Game Name (Europe).sram` for `My Long Game Name (Europe).nds`.
+
 ## 5. Bring your Dreamcast saves
 
 Dreamcast games now run in **Flycastrophe**, which has VMUs (memory cards) of its

@@ -1,10 +1,11 @@
 ---
 title: Controllers
-description: Pair a wireless controller to the Miniloong Pocket 1, how player order works, and what you need for three or more players.
+description: Pair a wireless controller to Leaf, how player order works, and what you need for three or more players.
 ---
 
-Leaf plays multiplayer games with wireless controllers alongside the Pocket 1's own
-controls. Up to four players: three wireless controllers plus the handheld itself.
+Leaf plays multiplayer games with Bluetooth controllers alongside the handheld's
+own controls. Up to four players: three wireless controllers plus the handheld
+itself. USB controllers aren't supported.
 
 Leaf is tested with the Xbox Wireless Controller. Other controllers generally work,
 but they aren't tested.
@@ -59,7 +60,7 @@ handheld becomes player 2 again straight away.
 ## The Xbox button
 
 The **Xbox button** opens the Leaf menu over a RetroArch game, or the menus
-inside PPSSPP, DraStic, Flycast and the bundled N64 emulator.
+inside PPSSPP, DSperate, Flycast Standalone, and the bundled N64 emulator.
 
 For an emulator installed by a content pak, it opens the emulator's own menu
 if the pak provides one. Otherwise it asks **Return to Leaf?** before the

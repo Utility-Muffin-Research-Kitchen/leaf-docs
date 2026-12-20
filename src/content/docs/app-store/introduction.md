@@ -11,15 +11,10 @@ library. For the apps that come with Leaf, see
 
 ## Systems and emulators
 
-- [Flycastrophe](/app-store/flycastrophe/) - a faster core for Dreamcast, Naomi,
-  and Atomiswave games.
 - [J2ME](/app-store/j2me/) - a system for Java phone games.
 - [PICO-8 for Leaf](/guide/pico-8/) - browse Splore and play PICO-8 carts
   natively with the runtime you buy from Lexaloffle.
 - [ScummVM](/app-store/scummvm/) - a system for point-and-click adventures.
-- [Yabadabadoo](/app-store/yabadabadoo/) - an experimental alternate Saturn core.
-- DSperate - two more Nintendo DS cores, covered under Nintendo DS in
-  [Systems and emulators](/guide/systems/).
 
 ## More games
 
@@ -33,8 +28,6 @@ library. For the apps that come with Leaf, see
 - [Disco Boy](/app-store/disco-boy/) - a music player.
 - [SDLReader](/app-store/sdlreader/) - a reader for PDFs, comics, ebooks, and
   text.
-- [Video From Hell](/app-store/video-from-hell/) - a video player for films on
-  your SD cards and your recorded gameplay.
 
 ## Tools
 
@@ -60,8 +53,8 @@ from Pak Rat, [update Leaf](/guide/updating/).
 
 You can install some apps by hand: the ones whose page names a `.pak.zip` to
 download under Credits. Download it on a computer, unzip it, and copy the `.pak`
-folder into `Apps/mlp1/` on the SD card. Then press **MENU** and choose
-**Actions > Rescan Library**.
+folder into `Apps/mlp1/` (or `Apps/rgdsplus/` on an RG DS Plus) on the SD card.
+Then press **MENU** and choose **Actions > Rescan Library**.
 
 ## Removing a pak
 

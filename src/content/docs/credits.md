@@ -18,8 +18,10 @@ individual packages.
 | PT SkyWalker541 shader | MIT |
 | Sharp Shimmerless shader | CC0 1.0 |
 | Libretro cores | GPL / per-core |
-| DraStic front end for Nintendo DS ([Steward Fu](https://github.com/steward-fu/nds)) | LGPL-2.1 |
+| [DSperate](https://github.com/beebono/DSperate) Nintendo DS emulator ([beebono](https://github.com/beebono)) | GPL-3.0-or-later |
 | Fun DraStic front end for Nintendo DS ([tenlevels](https://github.com/tenlevels)) | [PolyForm Noncommercial 1.0.0](https://github.com/Utility-Muffin-Research-Kitchen/Fun-Drastic-src/blob/main/LICENSE) |
+| [Yabadabadoo](https://github.com/ProRapSuperstarOriginalMaster/Yabadabadoo) Saturn core ([ProRapSuperstarOriginalMaster](https://github.com/ProRapSuperstarOriginalMaster)) | GPL |
+| [Flycast](https://github.com/flyinghead/flycast) ([flyinghead and contributors](https://github.com/flyinghead/flycast)) and [Deadcast](https://github.com/tyrannotorus/emulator-dreamcast-deadcast) ([tyrannotorus](https://github.com/tyrannotorus/emulator-dreamcast-deadcast)) | GPL-2.0 |
 | SDL2, SDL2_image, SDL2_ttf | Zlib |
 | FreeType | FreeType License |
 | HarfBuzz | MIT |
@@ -33,19 +35,13 @@ individual packages.
 | Keyboard icons (Nerd Fonts) | MIT |
 | Dropbear SSH | MIT-style |
 
-Both Nintendo DS front ends run the same closed-source DraStic emulator by
-[Exophase, with Lordus and slaanesh](https://github.com/Utility-Muffin-Research-Kitchen/Fun-Drastic-src/blob/main/CREDITS.md). Their emulator has separate terms from the
-front ends. Fun DraStic's frontend source is available under a noncommercial
-license; see its [source and credits](https://github.com/Utility-Muffin-Research-Kitchen/Fun-Drastic-src).
+Fun DraStic runs the closed-source DraStic emulator by
+[Exophase, with Lordus and slaanesh](https://github.com/Utility-Muffin-Research-Kitchen/Fun-Drastic-src/blob/main/CREDITS.md).
+Their emulator has separate terms from the front end. Fun DraStic's frontend
+source is available under a noncommercial license; see its
+[source and credits](https://github.com/Utility-Muffin-Research-Kitchen/Fun-Drastic-src).
 
 ## Optional packages
-
-[DSperate](https://github.com/beebono/DSperate), by
-[beebono](https://github.com/beebono), is an independent Nintendo DS emulator
-under GPL-3.0-or-later. UMRK's [Leaf content pak](https://github.com/Utility-Muffin-Research-Kitchen/DSperate-pak)
-packages their work for MLP1. You can install it through Pak Rat.
-The pak's console render and wordmark were generated with ChatGPT and supplied
-by UMRK; they are packaging artwork, not an official DSperate logo.
 
 [PICO-8 and Splore](https://www.lexaloffle.com/pico-8.php) are by Joseph White
 / Lexaloffle. The optional [Leaf integration](/guide/pico-8/) doesn't include

@@ -5,14 +5,14 @@ description: Where to put ROMs, box art, saves, and states on the SD card so Lea
 
 Leaf reads your library from folders on the SD card. Put a game in the folder
 for its system and it shows up in the launcher. You can fill the folders with
-the SD card in your computer, or over Wi-Fi with
-[Central Scrutinizer](/apps/central-scrutinizer/).
+the SD card in your computer, over a [USB cable](#copy-games-over-usb), or over
+Wi-Fi with [Central Scrutinizer](/apps/central-scrutinizer/).
 
 Leaf doesn't include any games. Only add ROMs you're legally entitled to use.
 
 ## Folder layout
 
-At the root of the SD card you'll find these folders:
+At the top of the **LEAF** drive on your SD card you'll find these folders:
 
 ```text
 Roms/<SYSTEM>/      your game files, one folder per system
@@ -115,17 +115,15 @@ Each folder, its system, and the game files it accepts:
 
 ## A second SD card
 
-The Pocket 1 has two microSD slots. The card Leaf boots from is the **Primary**.
-A card in the second slot is picked up automatically as a **Secondary** source of
-games.
+Both the Miniloong Pocket 1 and the Anbernic RG DS Plus have two microSD slots.
+The card Leaf boots from is the **Primary**. A card in the second slot is picked
+up automatically as a **Secondary** source of games.
 
 Give the second card the same folder layout as the first, with
 `Roms/<SYSTEM>/`, `Images/<SYSTEM>/`, and so on at its root. Leaf merges both
 cards into one library, so a system's games from either card appear together.
 
-The second card has to be partitioned and formatted FAT32. An exFAT card, which is how most
-cards over 32 GB come, won't mount. See [Install Leaf](/guide/install/) for
-formatting.
+The second card can be formatted FAT32 or exFAT.
 
 You can add or remove the second card while the device is running, and Leaf
 rescans on its own. Before pulling it out, use
@@ -163,6 +161,35 @@ and per-game settings don't follow it.
 If you put the card back with the games still on it, each one shows twice, once
 from each card. Delete them from the second card first if you want to keep using
 it.
+
+## Copy games over USB
+
+You can copy games straight onto the device without taking the SD cards out.
+
+1. Plug a USB data cable into your computer and the device. Use the top USB-C
+   port on the Miniloong Pocket 1, or the port marked **DC/USB** on the RG DS
+   Plus.
+2. Open **Menu > Actions > Connect to a computer** and confirm. The device
+   restarts as a USB drive: **LEAF** appears as the first drive, and a second SD
+   card appears as the second.
+3. Copy your games and other files into the folders on **LEAF** or the second
+   card.
+4. Eject the drives on your computer, then press any button on the device. It
+   restarts into Leaf, and the games you copied show up automatically.
+
+You can also enter USB drive mode by holding **Volume Up** while turning the
+device on. That works even when Leaf doesn't start.
+
+## The computer doesn't see the device
+
+- Check the port: use the top USB-C port on the Miniloong Pocket 1, or the port
+  marked **DC/USB** on the RG DS Plus.
+- Try another cable. Some USB cables only charge and don't carry data.
+- On a Miniloong Pocket 1, use a USB-A to USB-C cable. With a USB-C to USB-C
+  cable, some computers don't see the device.
+- Make sure the device is in USB drive mode, either from
+  **Menu > Actions > Connect to a computer** or by holding **Volume Up** while
+  turning it on.
 
 ## Your game lists
 
@@ -213,9 +240,7 @@ Name each image after its game file and put it in
 `Roms/EASYRPG/Yume Nikki/` uses `Images/EASYRPG/Yume Nikki.png`.
 
 Art can be PNG or JPEG (`.png`, `.jpg`, or `.jpeg`, in any letter case). If a
-game has both, Leaf uses the PNG. On an ext4 card, file names are
-case-sensitive, so match the game's name exactly: `Chrono Trigger.sfc` pairs
-with `Chrono Trigger.jpg`, not `chrono trigger.jpg`.
+game has both, Leaf uses the PNG.
 
 ### Letting Leaf fetch it
 

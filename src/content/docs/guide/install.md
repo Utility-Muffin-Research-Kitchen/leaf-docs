@@ -17,8 +17,8 @@ write xylem to the card, start the device once, and copy Leaf onto the card.
 
   | Device | xylem | Leaf |
   | --- | --- | --- |
-  | Miniloong Pocket 1 | `xylem-mlp1.img.xz` | `Leaf-<version>-xylem-mlp1.zip` |
-  | RG DS Plus | `xylem-rgdsplus.img.xz` | `Leaf-<version>-xylem-rgdsplus.zip` |
+  | Miniloong Pocket 1 | `xylem-mlp1-<version>.img.xz` | `Leaf-<version>-xylem-mlp1.zip` |
+  | RG DS Plus | `xylem-rgdsplus-<version>.img.xz` | `Leaf-<version>-xylem-rgdsplus.zip` |
 
   xylem is on
   [its releases page](https://github.com/Utility-Muffin-Research-Kitchen/xylem/releases/latest),
@@ -59,7 +59,7 @@ You can also leave the card in the device for step 4 and
 - Add your games - see [Adding games](/guide/games/).
 - Add BIOS files for the systems that need them - see
   [BIOS files](/guide/bios-and-cores/).
-- Coming from Leaf 0.14? See [Moving from Leaf 0.14](/guide/moving-from-0-14/).
+- Coming from Leaf 0.14 or older? See [Moving from Leaf 0.14](/guide/moving-from-0-14/).
 
 ## The device starts its stock firmware
 

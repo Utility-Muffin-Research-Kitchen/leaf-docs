@@ -1,6 +1,6 @@
 ---
 title: 5-Game Mode
-description: A locked, minimal focus mode for the Miniloong Pocket 1. Curate up to five games, hide everything else, and lock the device behind a PIN.
+description: A locked, minimal focus mode for Leaf. Curate up to five games, hide everything else, and lock the device behind a PIN.
 ---
 
 5-Game Mode shows up to five games you pick and hides everything else behind a

@@ -35,7 +35,7 @@ Nothing works offline until it has that token.
    first. Then exit through **MENU > Save & Quit** so the setting is kept.
 3. Open RAOfflineProxy and turn the service on.
 4. With a network connection, launch a game that runs in RetroArch and let it
-   log in. Standalone emulators like N64, DraStic, and PPSSPP don't teach the
+   log in. Standalone emulators like N64, DSperate, and PPSSPP don't teach the
    pak your token.
 
 ## Turning it on

@@ -264,8 +264,8 @@ Syncthing identity, configuration, index, safety snapshots, version history, and
 your live Saves and States. A reinstall reconnects as the same device, with the
 service turned off.
 
-The retained Syncthing data lives under `.userdata/mlp1/Syncthing` on the
-relevant card or cards. Use **Settings & Recovery** to see exact locations and
+The retained Syncthing data lives under `.userdata/mlp1/Syncthing` (use
+`rgdsplus` instead of `mlp1` on an RG DS Plus) on the relevant card or cards. Use **Settings & Recovery** to see exact locations and
 sizes and to remove retained history or reset. Don't delete a whole `.userdata`
 directory: other Leaf features and apps use it.
 

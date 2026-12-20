@@ -1,99 +1,86 @@
 ---
 title: Updating
-description: Check for and install Leaf updates over Wi-Fi from the launcher, update from an SD card, or update the stock firmware underneath.
+description: Update Leaf and xylem over Wi-Fi from the launcher or from a computer, and go back to an older Leaf.
 ---
 
-Leaf updates itself over Wi-Fi. It checks for a new release, downloads it, and
-restarts to install it, all from the launcher.
+Leaf and xylem, the system under it, both update from the launcher over Wi-Fi.
+Leaf picks versions that belong together, so there is one update to install at a
+time.
 
 ## Before you start
 
 - Connect to Wi-Fi. Open **Settings > Wi-Fi** and join a network.
-- Charge the battery. The device reboots to install.
+- Charge the battery, or plug the device in.
 
 ## Update from the launcher
 
-1. Press the **MENU** button to open the System page, switch to the **Actions** tab
-   (**L1 / R1**), and choose **System Update**.
-2. Leaf checks your [update channel](#update-channel-stable-or-beta) and tells
-   you whether a newer version is available.
-3. If there is one, choose to download it.
-4. Choose to install. The device reboots into its installer to apply the update,
-   then reboots into the new version.
-5. Confirm the running version on the **Info** tab's **Device** page
-   (**Menu > Info > Device**).
+1. Press **MENU**, switch to the **Actions** tab (**L1 / R1**), and choose
+   **System Update**.
+2. Choose **Check Releases**. **Available** shows the new version.
+3. Choose **Download**.
+4. Choose **Install**, and confirm. The device restarts and installs the update.
+   Leave it on: this takes a few minutes.
+
+You land back in Leaf. **Menu > Info > Device** shows the versions you're running.
+
+Your games, saves, states, settings and library stay as they are.
 
 ## Update channel (Stable or Beta)
 
-At the top of the **System Update** page is an **Update Channel** cycler. Press
+At the top of the **System Update** page is **Update Channel**. Press
 **Left / Right** (or **A**) to switch it.
 
-- **Stable** (the default) tracks the normal Leaf releases.
-- **Beta** tracks tester preview builds. They arrive earlier, and they may be
-  unstable or change quickly. Back up anything you care about before running one.
+- **Stable** (the default) offers the normal releases.
+- **Beta** also offers tester builds. They arrive earlier, and they may be
+  unstable. Back up anything you care about before you install one.
 
-Switching to **Beta** asks you to confirm, and the channel then shows **Beta** in
-an amber tint. Switching back to **Stable** is immediate. Beta builds carry a
-`-beta` version number on the **Device** page. Changing the channel checks for
-updates on that channel right away.
+Switching to **Beta** asks you to confirm. Switching back to **Stable** is
+immediate.
 
-## Update from an SD card
+## Go back to an older Leaf
 
-If you'd rather not update over Wi-Fi, update the same way you
-[install](/guide/install/):
+1. On the **System Update** page, open **Releases**.
+2. Choose the version you want and confirm.
+3. Choose **Download**, then **Install**.
 
-1. Download `leaf-mlp1-sd-<release_id>.zip` from the
+Only versions that run on your xylem are listed. xylem itself isn't taken back.
+
+## Update from a computer
+
+1. Download `Leaf-<version>-xylem-mlp1.zip` or
+   `Leaf-<version>-xylem-rgdsplus.zip` from the
    [latest release](https://github.com/Utility-Muffin-Research-Kitchen/Leaf/releases/latest).
-2. Unzip it onto the top level of an SD card, not into a subfolder. The update
-   sits in a hidden `.system` folder that a drag-and-drop leaves behind, so
-   follow the caution in [Install](/guide/install/#steps).
-3. Boot the device with that card inserted. The stock update screen applies it
-   and reboots into the new version.
+   If the release notes ask for a newer xylem, download its `.xup` file for your
+   device from
+   [xylem's releases](https://github.com/Utility-Muffin-Research-Kitchen/xylem/releases/latest)
+   too.
+2. Copy the files to the top of the **LEAF** drive, not into a folder. Don't
+   unzip anything.
+3. Put the card back in the device and turn it on. It installs xylem first and
+   then Leaf, and removes the files when it's done.
 
-This is safe to run over an existing install. It refreshes Leaf and leaves your
-games, saves, states, and app data alone - see
-[What reinstalling keeps](/guide/install/#what-reinstalling-keeps).
+## Blocked: no space
 
-## Update the stock firmware
+An update needs room on the card that Leaf is on, for the download and for the
+new version beside the old one. Delete or move something and try again. Nothing
+has changed on your card yet.
 
-Miniloong releases updates for the stock firmware underneath Leaf. Install them
-with your Leaf card out of the device. The stock firmware finishes its install
-when the device restarts, and with the card in, the device restarts into Leaf.
-That's also why **Exit to Stock** isn't enough on its own.
+## Blocked: battery low
 
-1. Turn the device off and take out your SD card. If you use two cards, take
-   out both.
-2. Turn the device on. It starts in the stock OS.
-3. Run the stock **system update** and install the new firmware. The device
-   restarts a few times while it installs. Leave the card out until the stock
-   home screen is back.
-4. Turn the device off, put the card back, and reinstall Leaf
-   [from an SD card](#update-from-an-sd-card). Until you do, the device keeps
-   starting in the stock OS.
-
-To leave the card in instead, delete the empty file
-`.system/leaf/platforms/mlp1/enabled` from the card Leaf is installed on, using
-a computer, before step 2. The `.system` folder is hidden, so show hidden files
-as described in [Install](/guide/install/#steps). Reinstalling Leaf in step 4
-puts the file back.
-
-## An update you expected isn't offered
-
-Check the **Update Channel** at the top of the **System Update** page, and make
-sure the release was published on that channel.
+Charge the device or plug it in, then choose **Install** again.
 
 ## The download fails
 
 Check your connection in **Settings > Wi-Fi** and try again.
 
-## A stock update restarts into Leaf without installing
+## xylem is still the old version after an update
 
-The update is still downloaded and waiting. Turn the device off, take out your
-SD card, and turn it back on. The stock firmware finishes the install on its
-own. Then put the card back and reinstall Leaf, as in step 4 of
-[Update the stock firmware](#update-the-stock-firmware).
+When a new xylem doesn't start properly, the device goes back to the one before
+it by itself, and the Leaf you had keeps running. That version isn't offered to
+you again. Please tell us in the [Leaf Discord](https://discord.gg/q5F7cZ7KRp),
+with a [report](/guide/recovery/#send-a-report).
 
-## A release misbehaves
+## An update you expected isn't offered
 
-Reinstall a known-good version from an [SD card](/guide/install/), or restore
-stock with [Recovery](/guide/recovery/).
+Check **Update Channel** on the **System Update** page, and choose **Check
+Releases** again.

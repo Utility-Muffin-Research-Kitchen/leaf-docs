@@ -1,0 +1,98 @@
+---
+title: Moving from Leaf 0.14
+description: Start with a new Leaf 1.0 card and bring your games, box art and saves across from your Leaf 0.14 card.
+---
+
+Leaf 1.0 starts with a new card. You copy your games and saves over, and leave
+the settings of the old Leaf behind. Your old card isn't changed, so you can put
+it back in at any time.
+
+:::caution[Save in your DS, Dreamcast and Saturn games first]
+These systems have a new emulator in Leaf 1.0, and it can't load the save states
+of the old one. Open each game you're playing from a state, and save inside the
+game.
+:::
+
+## 1. Make the new card
+
+Follow [Install Leaf](/guide/install/) with another card, and start Leaf once.
+Then turn the device off.
+
+## 2. Copy your folders
+
+Put the old card in a computer and copy these folders to the computer, or
+straight to the **LEAF** drive of the new card. Skip the ones you don't have.
+
+| Folder | What's in it |
+| --- | --- |
+| `Roms/` | your games |
+| `Images/` | box art |
+| `Saves/` | saves |
+| `States/` | save states |
+| `BIOS/` | BIOS files you added |
+| `Cheats/` | cheat files |
+| `Music/`, `Videos/` | your media |
+| `Screenshots/`, `Recordings/` | your captures |
+
+Don't copy `.system/`, `.umrk/`, `.userdata/` or `Apps/`. They belong to the old
+Leaf. Install your apps again from
+[Pak Rat](/app-store/introduction/#installing-an-app).
+
+You start without your old favorites, recents, playtime and per-game settings.
+
+**A second SD card** needs none of this. Put it in the second slot as it is.
+
+## 3. Bring your PSP saves
+
+PPSSPP keeps its saves in a hidden folder. Show hidden files first: in Finder
+press **Command-Shift-Period**, in File Explorer turn on
+**View > Show > Hidden items**.
+
+Copy `SAVEDATA` and `PPSSPP_STATE` from this folder on the old card:
+
+```text
+.userdata/mlp1/ppsspp/config/ppsspp/PSP/
+```
+
+to this one on the new card. On an RG DS Plus, use `rgdsplus` instead of `mlp1`:
+
+```text
+.userdata/mlp1/ppsspp/config/ppsspp/PSP/
+```
+
+Copy only those two folders. The others hold settings of the old card.
+
+## 4. Bring your Nintendo DS saves
+
+Nintendo DS games now run in **DSperate**. It copies your old save the first time
+you start a game, and leaves the old file as it was.
+
+- **Fun DraStic** kept its saves in `Saves/NDS/`, so you already have them.
+- **DraStic** kept them in a hidden folder. Copy the `.dsv` files from
+  `.umrk/mlp1/drastic/backup/` on the old card to `Saves/NDS/` on the new one.
+  Don't rename them.
+
+## 5. Bring your Dreamcast saves
+
+Dreamcast games now run in **Flycastrophe**, which has VMUs (memory cards) of its
+own. Copy `vmu_save_A1.bin` from `Saves/Flycast/` to `BIOS/dc/flycastrophe/` on
+the new card. If that folder already has one, keep a copy of it first.
+
+You can also stay with the old emulator for a game: press **X** on it, choose
+**Core**, and pick **Flycast Standalone**. It finds its saves in `Saves/Flycast/`.
+
+## 6. Finish your Saturn games
+
+Saturn games now run in **Yabadabadoo**, which doesn't read the saves of
+YabaSanshiro. To go on with a game, press **X** on it, choose **Core**, and pick
+**YabaSanshiro Standalone**.
+
+## What else is different
+
+- **Exit to Stock** is gone. On a Miniloong Pocket 1, take the card out and turn
+  the device on to use the stock firmware.
+- SSH works with a key, without a password. See
+  [SSH](/guide/settings/#ssh).
+- The second card can be exFAT.
+- Game recording, TV output over HDMI, **Color Temperature** and the Video From
+  Hell app aren't in Leaf 1.0.

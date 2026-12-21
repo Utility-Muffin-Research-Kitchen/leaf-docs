@@ -104,5 +104,5 @@ YabaSanshiro. To go on with a game, press **X** on it, choose **Core**, and pick
 - SSH works with a key, without a password. See
   [SSH](/guide/settings/#ssh).
 - The second card can be exFAT.
-- Game recording, TV output over HDMI, **Color Temperature** and the Video From
-  Hell app aren't in Leaf 1.0.
+- Game recording, TV output over HDMI and the Video From Hell app aren't in
+  Leaf 1.0.

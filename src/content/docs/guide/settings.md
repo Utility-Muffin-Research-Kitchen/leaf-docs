@@ -58,6 +58,12 @@ tabs, **Actions** and **Info**, are covered under
 ![The Display & Sound settings page: Brightness and Volume sliders, Refresh Rate set to 100 Hz, Black Frame Insertion reading "On (50 fps)", HDMI Output grayed out as Not connected, Audio Output on Speaker, and a Test Sound row](/settings-display.png)
 
 - **Brightness** - screen backlight level.
+- **Color Temperature** - makes the screen warmer or cooler, from **4000 K**,
+  the warmest, to **10000 K**, the coolest. Left warms it and right cools it.
+  **Neutral** (6500 K) leaves the colors as they are. It changes everything on
+  the screen, games included, and stays set through sleep and restarts. On an
+  RG DS Plus it changes the top screen only. [Screenshots](/guide/screenshots/)
+  don't show it.
 - **Refresh Rate** - **60**, **100**, or **120 Hz** on devices whose screen
   supports changing it, or **Unavailable** otherwise. **60** and **120** suit
   60fps (NTSC) games, and **100** suits 50fps (PAL) games: 100 divides evenly by

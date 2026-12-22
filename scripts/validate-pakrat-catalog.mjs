@@ -39,8 +39,8 @@ const MAX_PACKAGE_VERSIONS = 16;
 // STORE-CONTENT-1 (leaf-contracts docs/content-paks.md). `<board>` packages are
 // for stock firmware, `<board>-xylem` packages for xylem builds. Shipped
 // clients pick a package by exact platform, so a stock client never selects a
-// `-xylem` package. One app may not list both: stock and xylem builds of an
-// app ship under separate ids.
+// `-xylem` package. One entry may list both. Its `version` is then stock's, and
+// each `-xylem` package has versions of its own.
 const XYLEM_SUFFIX = '-xylem';
 const PACKAGE_PLATFORMS = ['mlp1', 'mlp1-xylem', 'rgdsplus-xylem'];
 
@@ -580,16 +580,24 @@ function validateCatalog(catalog) {
         return;
       }
 
-      const platforms = new Set(app.packages.map((pkg) => pkg?.platform).filter((platform) => typeof platform === 'string'));
-      platforms.forEach((platform) => {
-        if (!platform.endsWith(XYLEM_SUFFIX)) {
-          return;
-        }
-        const board = platform.slice(0, -XYLEM_SUFFIX.length);
-        if (platforms.has(board)) {
+      const isXylem = (pkg) => typeof pkg?.platform === 'string' && pkg.platform.endsWith(XYLEM_SUFFIX);
+      const hasStock = app.packages.some((pkg) => !isXylem(pkg));
+      const newestOf = (pkg) => [pkg, ...(Array.isArray(pkg.versions) ? pkg.versions : [])]
+        .map((entry) => entry?.version)
+        .filter((version) => typeof version === 'string' && VERSION_RE.test(version))
+        .map((version) => version.split('.').map(Number))
+        .reduce((newest, version) => (!newest || compareVersions(version, newest) > 0 ? version : newest), null);
+      app.packages.filter(isXylem).forEach((pkg) => {
+        // Leaf compares version numbers alone, so only a higher one reaches a
+        // card that has the board's own package.
+        const board = pkg.platform.slice(0, -XYLEM_SUFFIX.length);
+        const stock = app.packages.find((candidate) => candidate?.platform === board);
+        const newest = newestOf(pkg);
+        const newestStock = stock ? newestOf(stock) : null;
+        if (newest && newestStock && compareVersions(newest, newestStock) <= 0) {
           fail(
             `${appPath}.packages`,
-            `lists both ${JSON.stringify(board)} and ${JSON.stringify(platform)}; stock and xylem packages need separate app ids`,
+            `newest ${JSON.stringify(pkg.platform)} version ${newest.join('.')} must be higher than ${JSON.stringify(board)}'s ${newestStock.join('.')}`,
           );
         }
       });
@@ -613,7 +621,8 @@ function validateCatalog(catalog) {
           fail(`${pkgPath}.runtime`, 'must be "leaf"');
         }
         requireVersion(pkg.version, `${pkgPath}.version`);
-        if (pkg.version !== app.version) {
+        const entryVersion = isXylem(pkg) && hasStock ? pkg.version : app.version;
+        if (pkg.version !== entryVersion) {
           fail(`${pkgPath}.version`, 'must match the legacy app version');
         }
         if ('min_leaf_version' in pkg && !isContent) {
@@ -726,7 +735,7 @@ function validateCatalog(catalog) {
         // exact strings, and they are what a publisher sees on a failed release.
         const mirrorLabel = isContent ? 'newest version' : 'safe floor';
         const mirrorArtifactLabel = isContent ? 'newest-version' : 'safe-floor';
-        if (pkg.version !== mirror.entry.version || app.version !== mirror.entry.version) {
+        if (pkg.version !== mirror.entry.version || entryVersion !== mirror.entry.version) {
           fail(
             `${pkgPath}.version`,
             `legacy app/package versions must match ${mirrorLabel} ${JSON.stringify(mirror.entry.version)}`,

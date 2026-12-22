@@ -91,9 +91,14 @@ games need none either, but many need the RPG Maker RTP, which goes in
 
 Put every Kickstart ROM and related file in `BIOS/puae/`. Both Amiga cores read
 that subfolder, and neither reads `BIOS/` itself or `BIOS/AMIGA/`. Spell it in
-lowercase on a case-sensitive card. PUAE has a limited built-in fallback, but
-the right Kickstart for the machine gives much better compatibility. These are
-the common filenames, and the Amiga Forever names PUAE also accepts:
+lowercase on a case-sensitive card.
+
+Without a Kickstart file, many games stay on a grey or black screen. As a game
+starts, PUAE names the file it misses. Two files cover most games:
+`kick34005.A500` for disk games, and `kick40068.A1200` for A1200 (AGA) games,
+hard drive images and WHDLoad.
+
+These are the common filenames, and the Amiga Forever names PUAE also accepts:
 
 | Hardware | PUAE filename | Amiga Forever filename | Raw size |
 |---|---|---|---|
@@ -101,6 +106,7 @@ the common filenames, and the Amiga Forever names PUAE also accepts:
 | A1000 Kickstart 1.1 PAL | `kick32034.A1000` | `amiga-os-110-pal.rom` | 256 KB |
 | A500 Kickstart 1.2 | `kick33180.A500` | `amiga-os-120.rom` | 256 KB |
 | A500 Kickstart 1.3 | `kick34005.A500` | `amiga-os-130.rom` | 256 KB |
+| A500 Plus Kickstart 2.04 | `kick37175.A500` | `amiga-os-204.rom` | 512 KB |
 | A600 Kickstart 2.05 | `kick37350.A600` | `amiga-os-205-a600.rom` | 512 KB |
 | A600 Kickstart 3.1 | `kick40063.A600` | `amiga-os-310-a600.rom` | 512 KB |
 | A1200 Kickstart 3.0 | `kick39106.A1200` | `amiga-os-300-a1200.rom` | 512 KB |
@@ -117,7 +123,6 @@ include a header, so check the hashes in the
 [PUAE documentation](https://docs.libretro.com/library/puae/#bios) as well as
 the size.
 
-- A500 games normally use Kickstart 1.3, and A1200 (AGA) games Kickstart 3.1.
 - CDTV needs its extended ROM plus a base Kickstart.
 - CD32 needs both CD32 files, or the combined image.
 - If your Amiga Forever ROMs are encrypted, put their `rom.key` in `BIOS/puae/`

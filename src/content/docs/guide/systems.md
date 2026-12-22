@@ -391,8 +391,8 @@ Amiga games run through **PUAE 2021** in RetroArch. You can choose **PUAE**
 instead with **Core**. Both come from the
 [UAE and libretro teams](https://github.com/libretro/libretro-uae). They keep
 separate save and state folders, so return to the same core to continue your
-progress. Kickstart ROMs go in `BIOS/puae/` (see
-[BIOS files](/guide/bios-and-cores/#amiga-kickstart-files)).
+progress. Most games need a Kickstart file in `BIOS/puae/` (see
+[Amiga Kickstart files](/guide/bios-and-cores/#amiga-kickstart-files)).
 
 | Button | What it does |
 | --- | --- |
@@ -425,6 +425,8 @@ parent folder's name when a CD has to boot as CDTV instead of CD32.
 - Anything a game writes inside a ZIP isn't written back to the archive. When a game has to
   save to disk, use an uncompressed disk image, a dedicated save disk, or a
   WHDLoad LHA.
+- Keep one version of one game in each ZIP. PUAE puts every disk image it finds
+  in the Amiga's drives, so several versions together often don't start.
 - `.ipf` files and loose `.slave` or `.info` files aren't listed.
 
 For a multi-disk game, create a text `.m3u` file with one disk per line and
@@ -433,6 +435,38 @@ names, including entries with labels such as `Disk 1.adf|Game Disk` or ZIP
 members such as `Game.zip#Disk 1.adf`. PUAE also understands `#SAVEDISK:Label`
 in a playlist. Change disks with **MENU > RetroArch Settings > Quick Menu > Disc
 Control**.
+
+### An Amiga game stays on a grey or black screen
+
+Check that the right Kickstart file is in `BIOS/puae/`. See
+[Amiga Kickstart files](/guide/bios-and-cores/#amiga-kickstart-files).
+
+### An Amiga game stays on its intro or a page of text
+
+Many disk copies open with an intro that waits for the mouse or a key. Press
+**L2** for the left mouse button or **X** for Space. If it asks for another key,
+press **SELECT** for the virtual keyboard.
+
+### An Amiga game crashes or looks garbled
+
+The game may need a different Amiga. Add one of these tags to the name of its
+ZIP or disk image, such as `My Game (A500+).zip`:
+
+| Tag | What PUAE uses |
+| --- | --- |
+| `(512K)` | An A500 without extra memory, for some of the oldest games |
+| `(A500+)` | An A500 Plus with 1 MB, which needs `kick37175.A500` |
+| `(A1200)` | An A1200, which needs `kick40068.A1200` |
+| `(CE)` | The same Amiga with exact timing. It takes more power, so the game may run slower |
+
+Use a tag only for a game that needs it. Saves and states are filed under the
+game's name, so rename the game before you start playing.
+
+### An Amiga game looks small
+
+An Amiga draws a border around its picture. To hide it, set **Quick Menu > Core
+Options > Video > Crop** to **Automatic**. The size of the picture can then
+change between screens.
 
 ## RPG Maker 2000 and 2003
 

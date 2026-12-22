@@ -12,7 +12,7 @@ tabs, **Actions** and **Info**, are covered under
 
 ## Appearance
 
-![Leaf's fourteen color schemes - seven dark and seven light, paired by spectrum color](/theme-swatches.png)
+![Leaf's sixteen color schemes - seven dark and seven light, paired by spectrum color, and the grayscale pair Ebony and Birch](/theme-swatches.png)
 
 - **Color Scheme** - seven dark schemes, seven light ones, and two monochrome
   schemes (**Ebony** and **Birch**). **Leaf**, a soft green, is the default.

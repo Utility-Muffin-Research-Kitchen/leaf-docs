@@ -55,7 +55,7 @@ tabs, **Actions** and **Info**, are covered under
 
 ## Display & Sound
 
-![The Display & Sound settings page: Brightness and Volume sliders, Refresh Rate set to 100 Hz, Black Frame Insertion reading "On (50 fps)", HDMI Output grayed out as Not connected, Audio Output on Speaker, and a Test Sound row](/settings-display.png)
+![The Display & Sound settings page: a Brightness slider, a Color Temperature slider on Neutral, Refresh Rate set to 100 Hz, Black Frame Insertion reading "On (50 fps)", a Volume slider, Audio Output on Speaker, and a Test Sound row](/settings-display.png)
 
 - **Brightness** - screen backlight level.
 - **Color Temperature** - makes the screen warmer or cooler, from **4000 K**,

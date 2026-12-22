@@ -69,7 +69,7 @@ and load states, performance, shaders, RetroArch settings, and quit. See
 
 ## Apps
 
-![The Apps tab listing Central Scrutinizer, Disco Boy, File Explorer, Fugazi, RetroArch, and SSH Server](/screenshot-apps.png)
+![The Apps tab listing Leaf's built-in apps and some from the store, with Disco Boy selected and its icon and version shown beside the list](/screenshot-apps.png)
 
 The **Apps** tab holds Leaf's built-in apps:
 

@@ -12,7 +12,7 @@ RetroArch games.
 Screenshots are off by default. Go to **Settings > Hotkeys & Rumble > Hotkeys**
 and turn on the **Screenshots** row.
 
-![The Hotkeys settings page with the Screenshots row highlighted and set to Off, above a Screenshot Hotkey row reading Menu + L1, alongside Game Switcher, Recording, and the recording options](/screenshot_settings.png)
+![The Hotkeys settings page with the Screenshots row highlighted and set to Off, between a Game Switcher row reading Menu + Select and a Screenshot Hotkey row reading Menu + L1](/screenshot_settings.png)
 
 The **Screenshot Hotkey** row on the same page puts the shortcut on another
 button, or turns the shortcut off. See [Hotkeys](/guide/playing/#hotkeys).

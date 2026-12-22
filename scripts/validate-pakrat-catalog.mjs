@@ -718,7 +718,7 @@ function validateCatalog(catalog) {
         const mirror = isContent
           ? validatedVersions.reduce(
               (newest, candidate) =>
-                !newest || compareVersions(candidate.entry.version, newest.entry.version) > 0
+                candidate.parsed && (!newest || compareVersions(candidate.parsed, newest.parsed) > 0)
                   ? candidate
                   : newest,
               null,

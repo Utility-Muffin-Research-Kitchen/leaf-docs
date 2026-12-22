@@ -415,6 +415,17 @@ try {
     await expectAccepted('stock-and-xylem-in-one-entry', catalog);
   }
 
+  {
+    const catalog = structuredClone(source);
+    const entry = asContentPackage(catalog);
+    const pkg = entry.packages[0];
+    pkg.versions = ['1.10.0', '1.9.0'].map((version) => ({ ...pkg.versions[0], version }));
+    entry.version = '1.10.0';
+    pkg.version = '1.10.0';
+    catalog.content = [entry];
+    await expectAccepted('content-newest-of-two-digits', catalog);
+  }
+
   await expectRejected('xylem-not-higher-than-stock-app', (catalog) => {
     const app = portmaster(catalog);
     app.packages.push(xylemPackage(app.packages[0], app.packages[0].versions[0].version));

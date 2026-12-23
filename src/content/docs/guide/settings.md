@@ -133,11 +133,6 @@ Low-battery warnings and shutdown work the same in every mode.
 Scan for and join networks, see connection status, signal strength, and IP
 address, and turn the radio on or off. The on/off state persists across reboots.
 
-- **ADB** - off by default. Turns on ADB over the USB cable. It has no password,
-  so anyone who connects the device to their computer has full control of it:
-  turn it off before plugging into a computer or charger you don't trust. On
-  Windows, nothing needs to be installed except `adb`.
-
 ## Bluetooth
 
 Pair and connect headsets and controllers. Press **X** to scan, then connect or pair
@@ -230,6 +225,10 @@ Press **A** on a row to enter your credentials with the on-screen keyboard, and
 - **SD Cards** - lists both cards, and offers to check, repair, or safely unmount
   one. Repair needs the charger connected and no game running. See
   [My SD card is read-only](/guide/sd-card-read-only/).
+- **ADB over USB** - off by default. Turns on ADB over the USB cable; it doesn't
+  work over Wi-Fi. It has no password, so anyone who connects the device to their
+  computer has full control of it: turn it off before plugging into a computer or
+  charger you don't trust. On Windows, nothing needs to be installed except `adb`.
 - **Services** - background helpers an app installed, with what each one is doing
   and whether it starts with Leaf. The row appears only when something is
   installed.

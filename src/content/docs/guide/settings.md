@@ -82,14 +82,41 @@ tabs, **Actions** and **Info**, are covered under
   setting for every game, so match it to what you're playing: a 60fps game left
   at 100 Hz runs slow. It applies to RetroArch games and dims the picture, so
   turn Brightness up. If you see flicker at 100 Hz, turn it off.
-- **Audio Output** - **Speaker**, **Headphones**, or a connected **Bluetooth**
-  device. Use the left and right buttons to switch.
+- **Audio Output** - where the sound goes: **Speaker**, **Headphones** in the jack,
+  a connected **Bluetooth** device, a **TV**, or **USB-C** for USB-C headphones and
+  USB sound cards. Use the left and right buttons to switch. When you plug
+  something in, the sound moves to it by itself. On an RG DS Plus, plug USB-C
+  headphones into the port marked OTG. The Miniloong Pocket 1 doesn't support
+  them.
 - **Volume** - system volume. The hardware volume keys change it too and show an
-  on-screen overlay.
+  on-screen overlay. A TV has a volume of its own.
 - **Test Sound** - plays a short clip on the current output.
 - **Use Both Screens** - RG DS Plus only. Off by default. Turns on the second
   screen in the launcher to show the selected game, system, or app, or status
   and button hints. Changing this setting restarts the display.
+- **HDMI Output** - Miniloong Pocket 1 only. What happens with
+  [a TV on the HDMI port](#a-tv-on-the-hdmi-port).
+
+### A TV on the HDMI port
+
+Connect a TV or monitor to the HDMI port of the Miniloong Pocket 1, and the
+picture and the sound move to it. That works in the launcher and in the middle of
+a game. When you pull the cable, both come back. **HDMI Output** sets what you see
+while a TV is connected:
+
+- **TV** - the picture is on the TV and the device's own screen is off. This is the
+  default.
+- **TV and Screen** - the picture is on both.
+- **Off** - Leaf doesn't use the port.
+
+The picture keeps its shape, with black at both sides of a wide TV. The sound goes
+to headphones when some are connected, by wire or Bluetooth, and to the TV
+otherwise.
+
+A TV runs at 60 Hz, so **Refresh Rate** doesn't apply to it and **Black Frame
+Insertion** reads **Not on a TV**. If a game was already running at 100 or 120 Hz
+when you connected the TV, it can run slowly there. Quit the game and start it
+again.
 
 ## Lighting
 
@@ -209,8 +236,9 @@ Press **A** on a row to enter your credentials with the on-screen keyboard, and
 - **Game Rumble** - rumble inside games, handed to the emulator.
 - **Strength** - how strong both are, from 0 to 100 percent in steps of 5. See
   [Rumble](/guide/rumble/).
-- **Hotkeys** - the **MENU** button chords: the game switcher and screenshots,
-  with the button each one answers to. See [Hotkeys](/guide/playing/#hotkeys).
+- **Hotkeys** - the **MENU** button chords: the game switcher,
+  [screenshots](/guide/screenshots/), and [recording](/guide/recording/), with the
+  button each one answers to. See [Hotkeys](/guide/playing/#hotkeys).
 
 ## System
 

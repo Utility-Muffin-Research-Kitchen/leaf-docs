@@ -66,6 +66,6 @@ again to wake it and unlock.
 ## Credits
 
 Disco Boy is open source
-([MIT](https://github.com/Utility-Muffin-Research-Kitchen/DiscoBoy)). To install by
-hand, download `DiscoBoy.pak.zip` from its
+([MIT](https://github.com/Utility-Muffin-Research-Kitchen/DiscoBoy)). You can
+[install it by hand](/app-store/introduction/#installing-without-wi-fi) from its
 [releases page](https://github.com/Utility-Muffin-Research-Kitchen/DiscoBoy/releases/latest).

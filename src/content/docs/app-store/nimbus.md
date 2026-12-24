@@ -48,5 +48,6 @@ location as home or delete it. Your home location is what Nimbus opens to.
 
 Weather data is by [Open-Meteo](https://open-meteo.com) (CC-BY 4.0). Nimbus is
 open source ([MIT](https://github.com/Utility-Muffin-Research-Kitchen/Nimbus)).
-To install by hand, download `Nimbus.pak.zip` from its
+You can [install it by hand](/app-store/introduction/#installing-without-wi-fi)
+from its
 [releases page](https://github.com/Utility-Muffin-Research-Kitchen/Nimbus/releases/latest).

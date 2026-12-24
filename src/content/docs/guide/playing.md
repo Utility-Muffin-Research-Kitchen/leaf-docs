@@ -39,6 +39,7 @@ to change in **Settings > Hotkeys & Rumble > Hotkeys**.
 | --- | --- |
 | [Game switcher](#the-game-switcher) | **MENU + SELECT** |
 | [Screenshot](/guide/screenshots/) | **MENU + L1** |
+| [Start or stop recording](/guide/recording/) | **MENU + R1** |
 
 Press **A** on a shortcut to open the list of buttons, pick one, and press **A**
 again. A button another action already uses is greyed out with that action's name

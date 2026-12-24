@@ -26,6 +26,8 @@ library. For the apps that come with Leaf, see
 ## Media
 
 - [Disco Boy](/app-store/disco-boy/) - a music player.
+- [Video From Hell](/app-store/video-from-hell/) - a video player for films and
+  your recorded gameplay.
 - [SDLReader](/app-store/sdlreader/) - a reader for PDFs, comics, ebooks, and
   text.
 
@@ -51,10 +53,15 @@ from Pak Rat, [update Leaf](/guide/updating/).
 
 ### Installing without Wi-Fi
 
-You can install some apps by hand: the ones whose page names a `.pak.zip` to
-download under Credits. Download it on a computer, unzip it, and copy the `.pak`
-folder into `Apps/mlp1/` (or `Apps/rgdsplus/` on an RG DS Plus) on the SD card.
-Then press **MENU** and choose **Actions > Rescan Library**.
+You can install some apps by hand: the ones whose page links to a releases page
+under Credits.
+
+1. On a computer, open the app's releases page and download the file for your
+   device. Its name ends in `mlp1-xylem.pak.zip` for a Miniloong Pocket 1, and in
+   `rgdsplus-xylem.pak.zip` for an RG DS Plus.
+2. Unzip it, and copy the `.pak` folder to the SD card: into `Apps/mlp1/` for a
+   Miniloong Pocket 1, or `Apps/rgdsplus/` for an RG DS Plus.
+3. On the device, press **MENU** and choose **Actions > Rescan Library**.
 
 ## Removing a pak
 

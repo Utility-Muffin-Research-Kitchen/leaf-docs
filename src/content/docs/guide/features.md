@@ -29,6 +29,9 @@ battery life. **Black Frame Insertion** cuts motion blur in RetroArch games and
 costs some brightness. See
 [Display & Sound](/guide/settings/#display--sound).
 
+Connect a TV to the HDMI port of a Miniloong Pocket 1 to play on it. See
+[A TV on the HDMI port](/guide/settings/#a-tv-on-the-hdmi-port).
+
 ## Lighting
 
 On the Miniloong Pocket 1, the stick has an RGB ring with solid, breathing,
@@ -111,10 +114,11 @@ A lockable screen that shows five games and nothing else, with an optional
 four-digit PIN. Start it from **Menu > Actions > Start 5-Game Mode**. See
 [5-Game Mode](/guide/five-game-mode/).
 
-## Screenshots
+## Screenshots and recording
 
-Turn them on in **Settings > Hotkeys & Rumble > Hotkeys**, then press
-**MENU + L1** to capture the screen. See [Screenshots](/guide/screenshots/).
+Turn them on in **Settings > Hotkeys & Rumble > Hotkeys**. **MENU + L1** then
+captures the screen, and **MENU + R1** records the game you're playing. See
+[Screenshots](/guide/screenshots/) and [Recording](/guide/recording/).
 
 ## Hotkeys
 

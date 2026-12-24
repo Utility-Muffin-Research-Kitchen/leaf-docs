@@ -97,6 +97,11 @@ Saturn games now run in **Yabadabadoo**, which doesn't read the saves of
 YabaSanshiro. To go on with a game, press **X** on it, choose **Core**, and pick
 **YabaSanshiro Standalone**.
 
+Then check `Saves/YabaSanshiro/` on the new card. If it has a folder named
+`yabasanshiro`, copy the `backup.bin` in that folder to `Saves/YabaSanshiro/`,
+where the emulator looks for your saves. That one file holds the saves of all your
+Saturn games, so if `Saves/YabaSanshiro/` already has one, keep a copy of it first.
+
 ## What else is different
 
 - **Exit to Stock** is gone. On a Miniloong Pocket 1, take the card out and turn
@@ -104,5 +109,8 @@ YabaSanshiro. To go on with a game, press **X** on it, choose **Core**, and pick
 - SSH works with a key, without a password. See
   [SSH](/guide/settings/#ssh).
 - The second card can be exFAT.
-- Game recording, TV output over HDMI and the Video From Hell app aren't in
-  Leaf 1.0.
+- [Recording](/guide/recording/) works in the standalone emulators too, and clips
+  show the screen as you see it, shaders included.
+- With a TV connected, the picture is on the TV alone. To keep it on the device as
+  well, set [HDMI Output](/guide/settings/#a-tv-on-the-hdmi-port) to **TV and
+  Screen**.

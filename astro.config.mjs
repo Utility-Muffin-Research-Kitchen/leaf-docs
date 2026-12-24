@@ -17,7 +17,6 @@ export default defineConfig({
   base: BASE,
   // Pages that were merged into another page. Keep old links working.
   redirects: {
-    '/guide/recording': '/guide/screenshots/',
     '/apps/file-manager': '/apps/introduction/#file-explorer',
     '/apps/ssh-server': '/guide/settings/#ssh',
     '/apps/joes-calibrage': '/apps/introduction/#joes-calibrage',
@@ -92,6 +91,7 @@ export default defineConfig({
             { label: 'Controllers', slug: 'guide/controllers' },
             { label: 'Rumble', slug: 'guide/rumble' },
             { label: 'Screenshots', slug: 'guide/screenshots' },
+            { label: 'Recording', slug: 'guide/recording' },
             { label: '5-Game Mode', slug: 'guide/five-game-mode' },
             { label: 'RetroArch settings', slug: 'guide/retroarch-settings' },
             { label: 'Shaders', slug: 'guide/shaders' },
@@ -149,6 +149,7 @@ export default defineConfig({
               items: [
                 { label: 'Disco Boy', slug: 'app-store/disco-boy' },
                 { label: 'SDLReader', slug: 'app-store/sdlreader' },
+                { label: 'Video From Hell', slug: 'app-store/video-from-hell' },
               ],
             },
             {

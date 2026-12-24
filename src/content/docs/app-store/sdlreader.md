@@ -71,6 +71,6 @@ While reading a document:
 ## Credits
 
 SDLReader is built on SDL2 and MuPDF, and is open source
-([AGPL-3.0](https://github.com/Helaas/SDLReader-brick)). To install by hand,
-download `SDLReader.mlp1.pak.zip` from its
+([AGPL-3.0](https://github.com/Helaas/SDLReader-brick)). You can
+[install it by hand](/app-store/introduction/#installing-without-wi-fi) from its
 [releases page](https://github.com/Helaas/SDLReader-brick/releases/latest).

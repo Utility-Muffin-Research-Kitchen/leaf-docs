@@ -12,10 +12,10 @@ tabs, **Actions** and **Info**, are covered under
 
 ## Appearance
 
-![Leaf's fourteen color schemes - seven dark and seven light, paired by spectrum color](/theme-swatches.png)
+![Leaf's sixteen color schemes - seven dark and seven light, paired by spectrum color, and the grayscale pair Ebony and Birch](/theme-swatches.png)
 
-- **Color Scheme** - seven dark schemes and seven light ones, one of each per color
-  of the spectrum. **Leaf**, a soft green, is the default.
+- **Color Scheme** - seven dark schemes, seven light ones, and two monochrome
+  schemes (**Ebony** and **Birch**). **Leaf**, a soft green, is the default.
 - **Colors** - change individual colors (accent, background, text, selection, hints,
   button label, button background) with a color picker. Editing any color switches
   the scheme to "Custom."
@@ -55,75 +55,72 @@ tabs, **Actions** and **Info**, are covered under
 
 ## Display & Sound
 
-![The Display & Sound settings page: Brightness and Volume sliders, Refresh Rate set to 100 Hz, Black Frame Insertion reading "On (50 fps)", HDMI Output grayed out as Not connected, Audio Output on Speaker, and a Test Sound row](/settings-display.png)
+![The Display & Sound settings page: a Brightness slider, a Color Temperature slider on Neutral, Refresh Rate set to 100 Hz, Black Frame Insertion reading "On (50 fps)", a Volume slider, Audio Output on Speaker, and a Test Sound row](/settings-display.png)
 
-- **Brightness** - screen backlight level. At a very low setting, the screen brightens
-  slightly while the charger is plugged in and returns to your setting when you
-  unplug.
-- **Refresh Rate** - **60**, **100**, or **120 Hz**. **60** and **120** suit 60fps
-  (NTSC) games, and **100** suits 50fps (PAL) games: 100 divides evenly by 50, so
-  every frame stays on screen for the same time and scrolling doesn't stutter the
-  way it does at 60. 120 shows less motion blur than 60, and 60 uses the least
-  power. With **Game Performance** on **Auto**, every game gets the Performance
-  profile at 100 or 120 Hz. If a demanding game runs at full speed at 60 Hz but
-  slows down at 120, play it at 60. The panel only advertises 60 Hz;
-  [Measuring the refresh rate](/panel-refresh-measurement/) shows how the higher
-  rates were confirmed. On a TV this setting also picks the HDMI mode. See
-  [Playing on a TV](#playing-on-a-tv).
+- **Brightness** - screen backlight level.
+- **Color Temperature** - makes the screen warmer or cooler, from **4000 K**,
+  the warmest, to **10000 K**, the coolest. Left warms it and right cools it.
+  **Neutral** (6500 K) leaves the colors as they are. It changes everything on
+  the screen, games included, and stays set through sleep and restarts. On an
+  RG DS Plus it changes the top screen only. [Screenshots](/guide/screenshots/)
+  don't show it.
+- **Refresh Rate** - **60**, **100**, or **120 Hz** on devices whose screen
+  supports changing it, or **Unavailable** otherwise. **60** and **120** suit
+  60fps (NTSC) games, and **100** suits 50fps (PAL) games: 100 divides evenly by
+  50, so every frame stays on screen for the same time and scrolling doesn't
+  stutter the way it does at 60. 120 shows less motion blur than 60, and 60 uses
+  the least power. With **Game Performance** on **Auto**, every game gets the
+  Performance profile at 100 or 120 Hz. If a demanding game runs at full speed
+  at 60 Hz but slows down at 120, play it at 60. The panel only advertises
+  60 Hz; [Measuring the refresh rate](/panel-refresh-measurement/) shows how the
+  higher rates were confirmed.
 - **Black Frame Insertion** - inserts a black frame between game frames to cut
   motion blur in fast-scrolling games. It needs **120 Hz** for 60fps games and
   **100 Hz** for 50fps (PAL) games. At 60 Hz the row is grayed out as "100/120 Hz
-  only". The row names the frame rate it's set up for, such as "On (50 fps)". It's
-  one setting for every game, so match it to what you're playing: a 60fps game left
-  at 100 Hz runs slow. It applies to RetroArch games, on the built-in screen or a
-  120 Hz TV, and dims the picture, so turn Brightness up. If you see flicker at
-  100 Hz, turn it off.
-- **HDMI Output** - **Off** keeps everything on the built-in screen. **4:3** sends
-  the TV a correctly proportioned image with black bars on the sides, and
-  **Stretch** fills a 16:9 TV edge to edge. Leaf switches to the TV when you plug a
-  cable in and back when you unplug, and the sound follows the picture. The row is
-  grayed out as "Not connected" until a TV is plugged in.
+  only", and on devices without refresh-rate switching it reads **Unavailable**.
+  The row names the frame rate it's set up for, such as "On (50 fps)". It's one
+  setting for every game, so match it to what you're playing: a 60fps game left
+  at 100 Hz runs slow. It applies to RetroArch games and dims the picture, so
+  turn Brightness up. If you see flicker at 100 Hz, turn it off.
+- **Audio Output** - where the sound goes: **Speaker**, **Headphones** in the jack,
+  a connected **Bluetooth** device, a **TV**, or **USB-C** for USB-C headphones and
+  USB sound cards. Use the left and right buttons to switch. When you plug
+  something in, the sound moves to it by itself. On an RG DS Plus, plug USB-C
+  headphones into the port marked OTG. The Miniloong Pocket 1 doesn't support
+  them.
 - **Volume** - system volume. The hardware volume keys change it too and show an
-  on-screen overlay.
-- **Audio Output** - **Speaker**, **Headphones**, a connected **Bluetooth** device,
-  or **HDMI** when a TV is connected. Use the left and right buttons to switch.
+  on-screen overlay. A TV has a volume of its own.
 - **Test Sound** - plays a short clip on the current output.
+- **Use Both Screens** - RG DS Plus only. Off by default. Turns on the second
+  screen in the launcher to show the selected game, system, or app, or status
+  and button hints. Changing this setting restarts the display.
+- **HDMI Output** - Miniloong Pocket 1 only. What happens with
+  [a TV on the HDMI port](#a-tv-on-the-hdmi-port).
 
-### Playing on a TV
+### A TV on the HDMI port
 
-With a TV connected, **Refresh Rate** offers **60** and **120 Hz**:
+Connect a TV or monitor to the HDMI port of the Miniloong Pocket 1, and the
+picture and the sound move to it. That works in the launcher and in the middle of
+a game. When you pull the cable, both come back. **HDMI Output** sets what you see
+while a TV is connected:
 
-- **60 Hz** sends **720p**. The 4:3 image isn't scaled, so this is the sharpest
-  picture, and it works on every HDMI TV.
-- **120 Hz** sends **1080p at 120 Hz** when the TV supports it. Motion is smoother
-  and **Black Frame Insertion** becomes available on the TV, but the image is scaled
-  up and looks slightly softer. If the TV tops out at 60 Hz, the picture stays at
-  720p.
+- **TV** - the picture is on the TV and the device's own screen is off. This is the
+  default.
+- **TV and Screen** - the picture is on both.
+- **Off** - Leaf doesn't use the port.
 
-A TV can't be sharp and smooth at once: TVs only offer 120 Hz at 1080p or higher,
-and the 4:3 image is only pixel-perfect at 720p.
+The picture keeps its shape, with black at both sides of a wide TV. The sound goes
+to headphones when some are connected, by wire or Bluetooth, and to the TV
+otherwise.
 
-A 1080p120 signal needs a high-speed (HDMI 2.0 or newer) cable. When Leaf switches to
-it, it shows a short prompt. Once you can see the picture on the TV, press **L1 then
-R1** to keep the mode. If you can't, wait or press **B**, and Leaf goes back to 720p
-after a few seconds.
-
-Dreamcast, Nintendo 64, and Saturn games in their standalone emulators follow
-**HDMI Output** too:
-
-- Dreamcast and Nintendo 64 games are upright and use the TV's mode. On **4:3**
-  they're centered, and on **Stretch** they fill the screen.
-- Saturn games are upright on the TV.
-- With **HDMI Output** on **Off** and a cable plugged in, these games stay on the
-  built-in screen.
-- If you plug in or unplug the cable during one of these games, the game stays where
-  it is, and Leaf switches when you quit.
-
-Screenshots and the paused game behind the in-game menu are upright on a TV too.
-If you unplug the TV during a RetroArch game, RetroArch closes the game within a
-few seconds and keeps your in-game save.
+A TV runs at 60 Hz, so **Refresh Rate** doesn't apply to it and **Black Frame
+Insertion** reads **Not on a TV**. If a game was already running at 100 or 120 Hz
+when you connected the TV, it can run slowly there. Quit the game and start it
+again.
 
 ## Lighting
+
+Miniloong Pocket 1 only.
 
 ![The Lighting settings page: Enable on, Mode set to Breath, a green Color swatch, Brightness 5, and Speed 5](/settings-lighting.png)
 
@@ -162,7 +159,6 @@ Low-battery warnings and shutdown work the same in every mode.
 
 Scan for and join networks, see connection status, signal strength, and IP
 address, and turn the radio on or off. The on/off state persists across reboots.
-The page also has an ADB-over-network toggle for developers.
 
 ## Bluetooth
 
@@ -201,15 +197,13 @@ Artwork comes from ScreenScraper.fr. Sign in first under [Accounts](#accounts).
   button to shut down during a RetroArch game, Leaf asks you to release the button,
   saves the game to its quick-save slot, and then powers off. The save only starts
   after you let go. Resume from Recents or the Game Switcher, or at startup with
-  **Resume Game on Boot**. Standalone emulators and apps don't save. Miniloong
-  Pocket 1 only.
+  **Resume Game on Boot**. Standalone emulators and apps don't save.
 - **Resume Game on Boot** - off by default, and needs **Save Before Power Off**. The
   next time you turn the device on after one of those saves, Leaf opens the game
   where you left off. Hold **B** while Leaf starts to go to the launcher instead; the
   save stays where it is. If the save can't be loaded (the game's core changed, its
   SD card is missing, or RetroAchievements hardcore mode refuses it), Leaf opens the
   launcher with a notice, and you can try again from Recents or the Game Switcher.
-  Miniloong Pocket 1 only.
 - **Reset RetroArch Config** - restore RetroArch to its defaults. This erases
   settings stored in the shared config, but leaves per-core options, input remaps,
   games, and saves untouched. See
@@ -229,9 +223,9 @@ Artwork comes from ScreenScraper.fr. Sign in first under [Accounts](#accounts).
 Press **A** on a row to enter your credentials with the on-screen keyboard, and
 **Y** to sign out.
 
-- **RetroAchievements** - signs RetroArch into retroachievements.org at every
-  game launch, so achievements appear in supported cores. Use your account
-  username, not your email address.
+- **RetroAchievements** - signs RetroArch, Flycast, PPSSPP, and DSperate into
+  retroachievements.org at every game launch, so achievements appear in
+  supported games. Use your account username, not your email address.
 - **ScreenScraper.fr** - signs Leaf into screenscraper.fr so it can download
   artwork. The row reads "Saved" until the first scrape verifies the login, then
   "Signed in as &lt;user&gt;" with your thread allowance and daily quota.
@@ -242,9 +236,9 @@ Press **A** on a row to enter your credentials with the on-screen keyboard, and
 - **Game Rumble** - rumble inside games, handed to the emulator.
 - **Strength** - how strong both are, from 0 to 100 percent in steps of 5. See
   [Rumble](/guide/rumble/).
-- **Hotkeys** - the **MENU** button chords: the game switcher, and screenshots and
-  game recording with the button each one answers to. See
-  [Hotkeys](/guide/playing/#hotkeys).
+- **Hotkeys** - the **MENU** button chords: the game switcher,
+  [screenshots](/guide/screenshots/), and [recording](/guide/recording/), with the
+  button each one answers to. See [Hotkeys](/guide/playing/#hotkeys).
 
 ## System
 
@@ -255,14 +249,41 @@ Press **A** on a row to enter your credentials with the on-screen keyboard, and
 - **Force Off Hold** - how long you hold the power button before the hardware
   cuts power regardless of what is running: **6**, **8**, **10**, or **12 sec**,
   10 by default. A normal power off is still a 2 second hold. A longer hold gives
-  Leaf more time to finish writing to the SD card. Miniloong Pocket 1 only.
-- **Boot Splash** - show or hide the Leaf boot animation.
+  Leaf more time to finish writing to the SD card.
 - **SD Cards** - lists both cards, and offers to check, repair, or safely unmount
   one. Repair needs the charger connected and no game running. See
   [My SD card is read-only](/guide/sd-card-read-only/).
+- **ADB over USB** - off by default. Turns on ADB over the USB cable; it doesn't
+  work over Wi-Fi. It has no password, so anyone who connects the device to their
+  computer has full control of it: turn it off before plugging into a computer or
+  charger you don't trust. On Windows, nothing needs to be installed except `adb`.
 - **Services** - background helpers an app installed, with what each one is doing
   and whether it starts with Leaf. The row appears only when something is
   installed.
+
+## SSH
+
+SSH is part of xylem. It is off by default and uses keys only, with no password.
+
+1. Copy your public key as a file named `authorized_keys` to the top of the
+   **LEAF** drive.
+2. Restart the device. The file is read once and then removed.
+3. Connect over Wi-Fi with `ssh root@<address>` (the address is on
+   **Settings > Wi-Fi** and **Menu > Info > Device**), or over a USB cable with
+   `ssh root@10.61.0.1` on the Miniloong Pocket 1 or `ssh root@10.60.0.1` on the
+   RG DS Plus.
+
+To change SSH or network settings from a computer, create `xylem-setup.txt` at
+the top of **LEAF** with one setting per line:
+
+- `hostname=NAME` - set the device's hostname
+- `ssh=on` or `ssh=off` - turn SSH on or off
+- `cable=NN` (`63` to `99`) - set the USB cable address to `10.NN.0.1`, useful
+  when two devices are connected to one computer
+
+The file is read once at the next start and then removed. `xylem.log` on
+**LEAF** records what was done. **Menu > Info > Device** shows whether SSH is
+on.
 
 ## The System page (MENU button)
 
@@ -280,12 +301,17 @@ leave it. **L1 / R1** switch between its three tabs:
     [Updating](/guide/updating/).
   - **Rescan Library** - re-index games and apps. The game and app counts show
     beside the row.
-  - **Sleep**, **Exit to Stock**, **Reboot**, and **Power Off**.
+  - **Start 5-Game Mode** - launch the lockable five-game screen. See
+    [5-Game Mode](/guide/five-game-mode/).
+  - **Connect to a computer** - restart the device as a USB drive so you can
+    copy games to **LEAF** and a second SD card. See
+    [Copy games over USB](/guide/games/#copy-games-over-usb).
+  - **Sleep**, **Reboot**, and **Power Off**.
 - **Info** - read-only pages about your device and library:
-  - **Device** - the installed Leaf version, system info (OS, kernel, hardware, and
-    network addresses), and the open-source components Leaf is built on, each with
-    its license. The full license text for every bundled emulator is also on the
-    card under `licenses/`.
+  - **Device** - the installed Leaf version, system info (OS, kernel, hardware,
+    SSH status, and USB cable and Wi-Fi addresses), and the open-source
+    components Leaf is built on, each with its license. The full license text
+    for every bundled emulator is also on the card under `licenses/`.
   - **Library** - total games, systems, and apps, favorites, box-art coverage, and a
     per-system breakdown.
   - **Playtime** - total time, games played, your most-played titles, and a

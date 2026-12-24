@@ -139,8 +139,8 @@ same file corrects a language that already ships, and it survives updates.
 
 1. Convert your `.po` to a `.tsv` of `English<TAB>translation` lines, one per
    line.
-2. Put it on the SD card at `.umrk/mlp1/i18n/<your code>.tsv`, for example
-   `.umrk/mlp1/i18n/de_DE.tsv`.
+2. Put it on the SD card at `.umrk/mlp1/i18n/<your code>.tsv` (use `rgdsplus`
+   instead of `mlp1` on an RG DS Plus), for example `.umrk/mlp1/i18n/de_DE.tsv`.
 3. Restart Leaf. A new language appears in **Settings > System > Language** from the
    file being there.
 
@@ -178,8 +178,9 @@ in English. Each one ships in Chinese so far.
    `python3 i18n-po2tsv.py de_DE.po -o de_DE.tsv`. Central Scrutinizer has no
    converter: write its `.tsv` as `English<TAB>translation` lines, with `\n` where a
    line breaks.
-4. Put the `.tsv` on the SD card at the path in the table, set Leaf to that language,
-   and open the app again. The file outranks the translation built into the app.
+4. Put the `.tsv` on the SD card at the path in the table (use `rgdsplus`
+   instead of `mlp1` on an RG DS Plus), set Leaf to that language, and open the
+   app again. The file outranks the translation built into the app.
 5. Open an issue on the app's repository with your `.po` attached, the repository the
    template link points to.
 
@@ -200,8 +201,9 @@ Fun DraStic's menu reads a plain text file, with no `.po` or conversion:
    and rename it to your language code: `de_DE.txt`.
 2. Translate the right side of each `ENGLISH=translation` line. Leave the left side
    as it is. A line you remove or leave untranslated shows in English.
-3. Put it on the SD card at `.userdata/mlp1/fun-drastic/language/de_DE.txt`, set
-   Leaf to that language, and start a Nintendo DS game with Fun DraStic.
+3. Put it on the SD card at `.userdata/mlp1/fun-drastic/language/de_DE.txt` (use
+   `rgdsplus` instead of `mlp1` on an RG DS Plus), set Leaf to that language,
+   and start a Nintendo DS game with Fun DraStic.
 4. Open an issue on
    [Fun-Drastic-src](https://github.com/Utility-Muffin-Research-Kitchen/Fun-Drastic-src/issues)
    with the file attached.

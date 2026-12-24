@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Build public/theme-swatches.png: the 14 Leaf color schemes.
+"""Build public/theme-swatches.png: the 16 Leaf color schemes.
 
 Each scheme is a card in its page background with a centered Leaf-shaped pill (the
 launcher's directional pill: rounded top-left + bottom-right only) holding the
-scheme name in its on-pill text color - i.e. a "selected row" preview. Seven rows,
-dark column left, light column right. Transparent background so it reads on either
+scheme name in its on-pill text color - i.e. a "selected row" preview. Seven rows
+in spectrum order and one for the grayscale pair, dark column left, light column right. Transparent background so it reads on either
 a light or dark docs page. Run from leaf-docs root: python3 scripts/make-theme-swatches.py
 """
 import os
@@ -23,6 +23,7 @@ rows = [
  (("Tide","#0D1620","#4FA3E0","#0D1620"),         ("Sky","#BFCED7","#6FA8DC","#1B2A33")),
  (("Indigo","#131426","#818CF5","#131426"),       ("Periwinkle","#CFCFE2","#8088E6","#22243A")),
  (("Orchid","#181226","#C792EA","#181226"),       ("Lavender","#D2C9DC","#BE8FE2","#2A2238")),
+ (("Ebony","#0E0E0E","#CFCFCF","#0E0E0E"),        ("Birch","#EDEDED","#4A4A4A","#EDEDED")),
 ]
 S = 2
 W = 1000 * S

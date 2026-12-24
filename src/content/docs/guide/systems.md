@@ -18,20 +18,21 @@ whichever emulator runs them.
 | --- | --- | --- |
 | Game Boy Advance | mGBA | gpSP |
 | Nintendo 64 | Mupen64Plus Standalone | Mupen64Plus Next (RetroArch) |
-| Nintendo DS | DraStic | Fun DraStic; DSperate and DSperate TATE from Pak Rat |
-| Saturn | YabaSanshiro (RetroArch) | YabaSanshiro Standalone; Yabadabadoo from Pak Rat |
-| Dreamcast, Atomiswave, Naomi | Flycast (standalone) | Flycast (RetroArch); KM Flycast Xtreme, when that optional core is installed; Flycastrophe from Pak Rat |
+| Nintendo DS | DSperate | DSperate TATE (MLP1 only), Fun DraStic |
+| Saturn | Yabadabadoo (RetroArch) | YabaSanshiro Standalone |
+| Dreamcast, Atomiswave, Naomi | Flycastrophe (RetroArch) | Flycast Standalone |
 | PSP | PPSSPP (Vulkan) | PPSSPP (GLES) |
 | Amiga | PUAE 2021 | PUAE |
 | PICO-8 | FAKE-08 | Native PICO-8 from Pak Rat |
 
 A system appears in the launcher once its emulator is on the device.
 
-Nintendo 64, Nintendo DS, PSP, Dreamcast, Atomiswave, Naomi and the optional
-Saturn standalone run as standalone emulators. In a standalone session **MENU**
-opens the emulator's own menu, where its save states and settings live. Leaf's in-game menu, RetroArch
-save states and the game switcher don't apply unless the system's section below
-says so. Volume keys work as usual.
+Nintendo 64, Nintendo DS, PSP, and the optional Flycast Standalone and
+YabaSanshiro Standalone emulators run as standalone emulators. In a standalone
+session **MENU** opens the emulator's own menu, where its save states and
+settings live. Leaf's in-game menu, RetroArch save states and the game switcher
+don't apply unless the system's section below says so. Volume keys work as
+usual.
 
 PSP, Dreamcast and Nintendo 64 are demanding on this hardware. Whether a game
 runs at full speed varies by title, even with the right emulator and BIOS in
@@ -95,57 +96,61 @@ rest.
 
 ## Nintendo DS
 
-Nintendo DS games (`.nds`, or a `.zip` or `.7z` containing one) run in
-**DraStic**, a standalone emulator, through
-[Steward Fu](https://github.com/steward-fu/nds)'s front end. The two-screen
-layouts, the transparent overlay and the button shortcuts below all come from
-his open-source SDL2 wrapper for DraStic, which Leaf forks and builds on - most
-of the heavy lifting here is his work.
+Nintendo DS games run in **[DSperate](https://github.com/beebono/DSperate)**, a
+standalone emulator by [beebono](https://github.com/beebono). It reads `.nds`
+and `.zip` files from `Roms/NDS/`, needs no BIOS of your own, and signs in to
+RetroAchievements with the account saved in **Settings > Games > Accounts**. On
+the RG DS Plus, Nintendo DS games use both screens.
 
 You can switch a game or the whole system to another choice with **Core**:
 
-- **Fun DraStic**, by [tenlevels](https://github.com/tenlevels), is a different
-  front end for the same DraStic emulator: a redesigned menu, screen overlays,
-  more screen layouts and themes.
-- **DSperate** and **DSperate TATE** are a separate emulator you add from Pak
-  Rat.
+- **DSperate TATE** (Miniloong Pocket 1 only) stacks the two screens down the
+  long side of the display.
+- **Fun DraStic**, by [tenlevels](https://github.com/tenlevels), is an
+  alternate standalone emulator with screen overlays, themes, and a bundled
+  cheats database.
 
-To go back, choose **DraStic** again, or use **Reset Game Overrides**.
+To go back, choose **DSperate** again, or use **Reset Game Overrides**.
 
-DraStic and Fun DraStic share your in-game saves, so a game keeps its progress
-in either. Save states and settings aren't shared. Save in-game before you
-switch.
-
-Neither front end needs a BIOS of your own. To use original Nintendo files, see
+Neither emulator needs a BIOS of your own. To use original Nintendo files, see
 [BIOS files](/guide/bios-and-cores/#nintendo-ds).
 
-### DraStic controls
-
-The default front end uses **MENU** as a modifier you hold with another button. These shortcuts are fixed
-and belong to DraStic. They aren't the configurable
-[hotkeys](/guide/playing/#hotkeys), and **MENU + L1** quits DraStic whatever your Leaf
-screenshot shortcut is.
+### DSperate controls
 
 | Buttons | What it does |
 | --- | --- |
-| **MENU** (tap and release), or **MENU + SELECT** | Open DraStic's own menu: save and load states, options and the screen-layout picker |
-| **MENU + START** | Open the Steward Fu menu for the see-through second screen: its size, position, transparency and border |
-| **MENU + A** | Flip between your two saved screen layouts. By default that's the stacked view and a transparent second screen in the corner |
-| **MENU + Left / Right** | Cycle through all the screen layouts |
-| **L2** | Switch the D-pad between the game and the DS touch pointer. In pointer mode the D-pad moves the stylus and **A** taps the screen |
-| **R2** | Swap the two DS screens, for games that put the action on the bottom screen |
-| **MENU + L2** | Save state |
-| **MENU + R2** | Load state |
-| **MENU + R1** | Fast-forward (hold) |
-| **MENU + L1** | Quit back to the launcher |
-| **MENU + B** | Toggle the picture between sharp pixels and smoothing |
-| **MENU + Y** | Cycle the menu background art or, in pointer mode, the stylus cursor |
+| **MENU** (tap), or **SELECT + START** | Open DSperate's pause menu (use D-pad to move, **A** to confirm, **B** to back out) |
+| **MENU** (hold about 3 seconds) | Return to Leaf if the emulator stops responding |
+| **SELECT** + another button | DSperate's hotkeys (save state, load state, screen layout) |
+| **SELECT + R2** | Fast-forward |
+| Analog stick | Move the stylus |
+| **R2** / **L2** | Tap the screen / second tap |
 
-**MENU + Up** does nothing on the Pocket 1.
+Face buttons follow the printed labels.
 
-Inside DraStic's own menu and the Steward Fu menu, use the **D-pad** to move,
-**Left / Right** to change a value, **A** to confirm, and **B** to go back or
-close.
+### DSperate saves and archives
+
+DSperate keeps its battery saves in `Saves/DSperate/` and its save states in
+`States/DSperate/`, separate from Fun DraStic.
+
+The first time you start a game that has no DSperate save yet, DSperate copies
+an existing DraStic (`.dsv`) or Fun DraStic (`.sram`) save from `Saves/NDS/` on
+either card or beside the game, leaving the old file untouched. Save states
+don't carry over.
+
+DSperate reads `.nds` and `.zip` files. Launching a `.7z` shows a warning:
+extract it to `.nds`, or choose **Fun DraStic**.
+
+### DSperate TATE
+
+Miniloong Pocket 1 only. **DSperate TATE** stacks the two DS screens down the
+long side of the display. Turn the Pocket 1 a quarter clockwise with the D-pad at
+the top: the D-pad, face buttons, and analog stick turn with it.
+
+Hotkeys stay on their usual buttons: hold **SELECT** and press the D-pad button
+pointing right in your hand to cycle layouts. TATE shares DSperate's battery
+saves, save states, and settings, keeping only the layout and turned controls
+separate, so you can switch between the two mid-game.
 
 ### Fun DraStic
 
@@ -154,41 +159,17 @@ overlays, screen layouts and presentation. You can read
 [Fun DraStic's source and credits](https://github.com/Utility-Muffin-Research-Kitchen/Fun-Drastic-src);
 the front end uses the PolyForm Noncommercial 1.0.0 license.
 
-- **MENU** opens Fun DraStic's own menu, which is laid out differently from the
-  default one. The **MENU + button** shortcuts above belong to the Steward Fu
-  front end and don't carry over.
+- **MENU** opens Fun DraStic's own menu.
 - The menu follows your Leaf language when that's Spanish or Chinese, and is in
   English otherwise, thanks to [AlexL](https://github.com/dapass5).
 - The **Cheats** page lists the cheats in Fun DraStic's bundled database for the
   game you're playing.
-
-### DSperate
-
-[DSperate](https://github.com/beebono/DSperate), by
-[beebono](https://github.com/beebono), is an independent Nintendo DS emulator.
-Install the
-[DSperate content pak](https://github.com/Utility-Muffin-Research-Kitchen/DSperate-pak)
-from [Pak Rat](/app-store/introduction/#installing-an-app). It adds two cores to
-the Nintendo DS system: **DSperate** and **DSperate TATE**. DSperate keeps its
-saves separate from both DraStic front ends.
-
-**DSperate TATE** stacks the two screens down the long side of the screen, so
-they're about a third bigger. Turn the MLP1 a quarter clockwise, with the d-pad
-at the top: the d-pad, face buttons and stick turn with it. To play TATE on a TV,
-turn the TV a quarter clockwise instead and hold the MLP1 as usual. TATE uses
-DSperate's saves, save states and settings, so you can switch between the two in
-the middle of a game.
-
-DSperate reads `.nds` and `.zip` files. Launching a `.7z` shows a warning:
-extract it to `.nds`, or choose another Nintendo DS emulator.
-
-DSperate 3 can't load save states made in DSperate 2.x. In-game saves carry
-over, so save in the game before you update the pak.
+- In-game saves live in `Saves/NDS/`.
 
 ## Pokémon mini
 
 Pokémon mini games run through the PokeMini RetroArch core. The console's
-buttons map to the Pocket 1 like this:
+buttons map to the handheld like this:
 
 - **D-pad**, **A**, and **B** - the same buttons on the Pokémon mini.
 - **R1** - the **C** button.
@@ -205,21 +186,25 @@ is written when you quit the game.
 
 ## Saturn
 
-Saturn games run in **YabaSanshiro** through RetroArch. YabaSanshiro is developed
-by [devMiyax](https://github.com/devmiyax/yabause). There are two alternates:
+Saturn games run in **Yabadabadoo** through RetroArch, by
+[ProRapSuperstarOriginalMaster](https://github.com/ProRapSuperstarOriginalMaster).
+It runs `.chd`, `.cue`, `.iso`, `.mds`, `.ccd`, `.m3u`, and `.zip` games from
+`Roms/SATURN/`, and needs a real Saturn BIOS in `BIOS/SATURN/` (see
+[BIOS files](/guide/bios-and-cores/#systems-that-need-a-bios)). Without a BIOS,
+it shows a screen asking for one.
 
-- **YabaSanshiro Standalone** is faster. It's offered for directly launched
-  `.ccd`, `.chd`, `.cue`, `.iso` and `.mds` games. `.m3u` playlists and `.zip`
-  files always use RetroArch.
-- **[Yabadabadoo](/app-store/yabadabadoo/)** is an experimental core you add
-  from Pak Rat. It needs a real BIOS in `BIOS/SATURN/` and keeps its own saves
-  and states.
+Some games glitch, run slowly, or don't start in Yabadabadoo; its
+[upstream release notes](https://github.com/ProRapSuperstarOriginalMaster/Yabadabadoo/releases)
+list games known to have problems. **YabaSanshiro Standalone**, by
+[devMiyax](https://github.com/devmiyax/yabause), is available under **Core** for
+those games. It's offered for directly launched `.ccd`, `.chd`, `.cue`, `.iso`,
+and `.mds` games; `.m3u` playlists and `.zip` files always run in Yabadabadoo.
 
-In RetroArch, the face buttons follow the shape of a Saturn pad. **Y**, **B**,
+In Yabadabadoo, the face buttons follow the shape of a Saturn pad. **Y**, **B**,
 and **A**, left to right around your thumb, are the Saturn's A, B, and C
 buttons, and **L1**, **X**, and **R1** are its X, Y, and Z:
 
-| Saturn | MLP1 |
+| Saturn | Handheld |
 | --- | --- |
 | A, B, C | **Y**, **B**, **A** |
 | X, Y, Z | **L1**, **X**, **R1** |
@@ -229,6 +214,11 @@ buttons, and **L1**, **X**, and **R1** are its X, Y, and Z:
 To move a button for one game or for all of them, open **RetroArch Settings**
 in the in-game menu, change it in **Quick Menu > Controls**, and save a remap
 file there.
+
+Yabadabadoo keeps in-game saves under `Saves/Yabadabadoo/` and save states under
+`States/Yabadabadoo/` on the game's card. They're separate from YabaSanshiro
+Standalone's, so switch back to the emulator that made a save instead of moving
+files between them.
 
 ### YabaSanshiro Standalone
 
@@ -242,17 +232,49 @@ file there.
   BIOS** in the game or system **Options** menu. See
   [Saturn: choosing a BIOS](/guide/bios-and-cores/#saturn-choosing-a-bios).
 - Its **Open/Close CD Tray** picker doesn't read `.m3u` playlists and can miss
-  discs that are in the folder. Use RetroArch for multi-disc games.
+  discs that are in the folder. Use Yabadabadoo for multi-disc games.
 
 ## Dreamcast, Atomiswave and Naomi
 
-Dreamcast, Atomiswave and Naomi games run in **standalone Flycast**. With
-**Core** you can switch to the RetroArch Flycast core, to KM Flycast Xtreme when
-that optional core is installed, or to
-[Flycastrophe](/app-store/flycastrophe/) from Pak Rat. Each system keeps its own
-ROM folder (`Roms/DC/`, `Roms/ATOMISWAVE/` or `Roms/NAOMI/`); Naomi, Naomi
-GD-ROM and Naomi 2 all share `Roms/NAOMI/`. BIOS files for all three go in
-`BIOS/dc/` (see [BIOS files](/guide/bios-and-cores/)).
+Dreamcast, Atomiswave and Naomi games run in **Flycastrophe** through RetroArch.
+Flycastrophe builds on Flycast, by
+[flyinghead and contributors](https://github.com/flyinghead/flycast), with speed
+changes ported from Deadcast, by
+[tyrannotorus](https://github.com/tyrannotorus/emulator-dreamcast-deadcast).
+With **Core** you can switch a game or system to **Flycast Standalone**. Each
+system keeps its own ROM folder (`Roms/DC/`, `Roms/ATOMISWAVE/` or
+`Roms/NAOMI/`); Naomi, Naomi GD-ROM and Naomi 2 all share `Roms/NAOMI/`. BIOS
+files for all three go in `BIOS/dc/` (see [BIOS files](/guide/bios-and-cores/)).
+
+### Flycastrophe saves and options
+
+Flycastrophe keeps its saves under `Saves/Flycastrophe/`, its save states under
+`States/Flycastrophe/`, and its shared VMUs in `BIOS/dc/flycastrophe/`. To bring
+over a Flycast Standalone save, back up both VMU files first, then copy
+`vmu_save_A1.bin` from `Saves/Flycast/` into `BIOS/dc/flycastrophe/` while no
+game is running. You can delete the `.blocks` files under `Saves/Flycastrophe/`;
+they're rebuilt as you play.
+
+Flycastrophe trades some accuracy for speed. If a game looks or sounds wrong,
+open **MENU > RetroArch Settings > Quick Menu > Core Options**. Restart the game
+after changing **Threaded Audio**, **Parse Thread**, **Fast Vector Math**, or
+**Idle Loop Skip**.
+
+- Turn off **Threaded Audio** if sound or timing goes wrong.
+- Turn off **Fast Vector Math** if geometry jitters.
+- Turn off **Idle Loop Skip** if a game hangs or runs at the wrong speed.
+- Turn on **Audio DSP** if reverb or other sound effects are missing. It costs
+  some speed.
+- Set **Auto Skip Frame** to **Disabled** if you want every frame drawn. The
+  default, **Maximum**, can skip up to two frames in a row.
+- If a game with lots of see-through effects runs slowly, check that **Group
+  Translucent Polygons** is on (it applies to **Per-Strip** alpha sorting, the
+  default).
+
+If these options don't help, switch that game to **Flycast Standalone** with
+**Core**.
+
+### Flycast Standalone
 
 | Button | What it does |
 | --- | --- |
@@ -263,7 +285,8 @@ GD-ROM and Naomi 2 all share `Roms/NAOMI/`. BIOS files for all three go in
 
 VMU data and saves are kept under `Saves/Flycast/`, and Flycast's save states
 under `States/Flycast/`. All three systems share these folders, and they survive
-Leaf updates along with your Flycast settings.
+Leaf updates along with your Flycast settings. Flycast Standalone signs in to
+RetroAchievements with the account saved in **Settings > Games > Accounts**.
 
 ### Naomi and Atomiswave arcade sets
 
@@ -368,8 +391,8 @@ Amiga games run through **PUAE 2021** in RetroArch. You can choose **PUAE**
 instead with **Core**. Both come from the
 [UAE and libretro teams](https://github.com/libretro/libretro-uae). They keep
 separate save and state folders, so return to the same core to continue your
-progress. Kickstart ROMs go in `BIOS/puae/` (see
-[BIOS files](/guide/bios-and-cores/#amiga-kickstart-files)).
+progress. Most games need a Kickstart file in `BIOS/puae/` (see
+[Amiga Kickstart files](/guide/bios-and-cores/#amiga-kickstart-files)).
 
 | Button | What it does |
 | --- | --- |
@@ -402,6 +425,8 @@ parent folder's name when a CD has to boot as CDTV instead of CD32.
 - Anything a game writes inside a ZIP isn't written back to the archive. When a game has to
   save to disk, use an uncompressed disk image, a dedicated save disk, or a
   WHDLoad LHA.
+- Keep one version of one game in each ZIP. PUAE puts every disk image it finds
+  in the Amiga's drives, so several versions together often don't start.
 - `.ipf` files and loose `.slave` or `.info` files aren't listed.
 
 For a multi-disk game, create a text `.m3u` file with one disk per line and
@@ -410,6 +435,38 @@ names, including entries with labels such as `Disk 1.adf|Game Disk` or ZIP
 members such as `Game.zip#Disk 1.adf`. PUAE also understands `#SAVEDISK:Label`
 in a playlist. Change disks with **MENU > RetroArch Settings > Quick Menu > Disc
 Control**.
+
+### An Amiga game stays on a grey or black screen
+
+Check that the right Kickstart file is in `BIOS/puae/`. See
+[Amiga Kickstart files](/guide/bios-and-cores/#amiga-kickstart-files).
+
+### An Amiga game stays on its intro or a page of text
+
+Many disk copies open with an intro that waits for the mouse or a key. Press
+**L2** for the left mouse button or **X** for Space. If it asks for another key,
+press **SELECT** for the virtual keyboard.
+
+### An Amiga game crashes or looks garbled
+
+The game may need a different Amiga. Add one of these tags to the name of its
+ZIP or disk image, such as `My Game (A500+).zip`:
+
+| Tag | What PUAE uses |
+| --- | --- |
+| `(512K)` | An A500 without extra memory, for some of the oldest games |
+| `(A500+)` | An A500 Plus with 1 MB, which needs `kick37175.A500` |
+| `(A1200)` | An A1200, which needs `kick40068.A1200` |
+| `(CE)` | The same Amiga with exact timing. It takes more power, so the game may run slower |
+
+Use a tag only for a game that needs it. Saves and states are filed under the
+game's name, so rename the game before you start playing.
+
+### An Amiga game looks small
+
+An Amiga draws a border around its picture. To hide it, set **Quick Menu > Core
+Options > Video > Crop** to **Automatic**. The size of the picture can then
+change between screens.
 
 ## RPG Maker 2000 and 2003
 

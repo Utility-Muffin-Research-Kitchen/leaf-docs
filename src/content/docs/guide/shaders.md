@@ -8,7 +8,8 @@ masks, and handheld LCD looks. Nothing turns on by itself. You see the original
 picture until you choose a preset.
 
 Shaders only affect games running through RetroArch. Standalone emulators like
-DraStic, PPSSPP, Mupen64Plus, and Flycast have their own video settings.
+DSperate, PPSSPP, Mupen64Plus, and Flycast Standalone have their own video
+settings.
 
 ## Choose a Leaf recommendation
 
@@ -111,8 +112,8 @@ and lightweight CRT shaders from the
 
 RetroArch's **Online Updater > Update GLSL Shaders** downloads the complete libretro
 GLSL collection into `shaders_glsl/`. Let the download finish before you browse it.
-These presets haven't all been tested on the Pocket 1, and some may not compile or
-may run slowly.
+These presets haven't all been tested on Leaf's handhelds, and some may not
+compile or may run slowly.
 
 Each shader folder is updated by something different:
 
@@ -122,7 +123,8 @@ Each shader folder is updated by something different:
 
 ## Add your own shaders
 
-Put your shader files on the primary SD card under:
+Put your shader files on the primary SD card under (use `rgdsplus` instead of
+`mlp1` on an RG DS Plus):
 
 ```text
 .umrk/mlp1/retroarch/.config/retroarch/shaders/custom/
@@ -161,8 +163,9 @@ still shows the preset as loaded.
 ## The preset browser is empty
 
 Check **Settings > Directory > Video Shaders** in RetroArch. It should point to
-`.umrk/mlp1/retroarch/.config/retroarch/shaders/` and not one of the folders inside
-it. Quit the game fully and start it again so Leaf can refresh the path.
+`.umrk/mlp1/retroarch/.config/retroarch/shaders/` (or `rgdsplus` on an RG DS
+Plus) and not one of the folders inside it. Quit the game fully and start it
+again so Leaf can refresh the path.
 
 As a last resort, **Settings > Games > Reset RetroArch Config** restores the
 default shader directory. It also resets your other RetroArch settings; see

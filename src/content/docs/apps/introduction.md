@@ -1,6 +1,6 @@
 ---
 title: Built-in apps
-description: 'The apps bundled with Leaf: Central Scrutinizer, Fugazi, File Explorer, SSH Server, and Joe''s Calibrage.'
+description: 'The apps bundled with Leaf: Central Scrutinizer, Fugazi, File Explorer, Joe''s Calibrage, and RetroArch.'
 ---
 
 Leaf comes with a handful of small apps that share the launcher's look, themes,
@@ -12,9 +12,11 @@ and controls. You'll find them on the **Apps** tab.
   it to every RetroArch game.
 - **[File Explorer](#file-explorer)** - browse, copy, move, and delete files on the
   device.
-- **[SSH Server](#ssh-server)** - reach the device's shell from a computer.
 - **[Joe's Calibrage](#joes-calibrage)** - calibrate the analog stick so games see
   its full range.
+- **[RetroArch](/guide/retroarch-settings/)** - open RetroArch's own menu directly.
+
+SSH is part of xylem; see [SSH](/guide/settings/#ssh).
 
 These are installed and updated with Leaf itself. For apps you add yourself, see
 the [App store](/app-store/introduction/).
@@ -42,30 +44,6 @@ Copy and move use the other pane as the destination. File Explorer can also view
 images and edit text files.
 
 There's no recycle bin. A file you delete is gone.
-
-## SSH Server
-
-SSH Server lets you open a terminal to the device from a computer on the same
-network.
-
-![The SSH Server app showing the server toggled on, with its IP address and port, username, masked password, and start folder listed](/ssh-server.png)
-
-1. Connect the device to Wi-Fi (**Settings > Wi-Fi**).
-2. Open **SSH Server** from the **Apps** tab.
-3. Select **Start**. The screen shows the device's **IP address** and **port**.
-4. From a terminal on your computer, connect:
-
-   ```sh
-   ssh sshadmin@<device-ip> -p 2222
-   ```
-
-The default username is `sshadmin` and the default port is 2222. You set the
-password in the app the first time, with the on-screen keyboard. You can change the
-username, port, and starting folder there too.
-
-The server runs until you stop it, and doesn't start on its own at boot.
-
-The bundled SSH server is Dropbear (MIT / public domain).
 
 ## Joe's Calibrage
 

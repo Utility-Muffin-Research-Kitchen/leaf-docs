@@ -13,7 +13,8 @@ RetroArch app tile. Turn on rewind in a Mega Drive game and the next Game Boy ga
 starts with rewind on. Core options, input remaps, and overrides are stored
 separately.
 
-The file is `.umrk/mlp1/retroarch/retroarch.cfg` on your primary SD card.
+The file is `.umrk/mlp1/retroarch/retroarch.cfg` on your primary SD card (or
+`.umrk/rgdsplus/retroarch/retroarch.cfg` on an RG DS Plus).
 
 ## When your changes are saved
 
@@ -46,7 +47,6 @@ them in RetroArch's menus, it lasts for that session only.
 | Refresh rate and Black Frame Insertion | **Settings > Display & Sound** |
 | Menu language | **Settings > System > Language** |
 | RetroAchievements account | **Settings > Games > Accounts** |
-| Recording on or off | **Settings > Hotkeys & Rumble > Hotkeys > Recording**. See [Recording](/guide/screenshots/#recording) |
 | Player count and controller order | Set from the controllers connected when the game starts. See [Controllers](/guide/controllers/) |
 | Aspect ratio and integer scaling | No Leaf setting. Save a core override, as described [below](#aspect-ratio-and-integer-scaling) |
 | Quit hotkey | Always unbound. Use **Save & Quit** in the in-game menu |
@@ -76,7 +76,8 @@ The setting now applies to every game on that core. **Save Game Overrides** and
 **Save Content Directory Overrides** in the same menu do the same for one game or
 one folder, and **Remove Core Overrides** deletes the one in use. Override files are
 kept on your primary card under
-`.umrk/mlp1/retroarch/.config/retroarch/config/<Core Name>/`.
+`.umrk/mlp1/retroarch/.config/retroarch/config/<Core Name>/` (use `rgdsplus`
+instead of `mlp1` on an RG DS Plus).
 
 While an override is loaded, RetroArch stops saving the shared configuration on
 exit, so other settings you change on that core won't persist. Make your ordinary
@@ -89,7 +90,8 @@ from its **Configuration File** menu. Leaf supports one configuration and hides
 that menu. Core, folder, and game overrides still work.
 
 An alternate config on your card under `.umrk/mlp1/retroarch/.config/retroarch/`
-is ignored. Copy values across by hand if you need them.
+(or `rgdsplus` on an RG DS Plus) is ignored. Copy values across by hand if you
+need them.
 
 ## Reset the RetroArch config
 

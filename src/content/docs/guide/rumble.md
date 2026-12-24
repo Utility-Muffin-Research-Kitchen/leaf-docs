@@ -1,10 +1,10 @@
 ---
 title: Rumble
-description: Haptic feedback on the Miniloong Pocket 1. Feel the interface as you move through it, and let games drive the rumble motor.
+description: Haptic feedback on Leaf. Feel the interface as you move through it, and let games drive the rumble motor.
 ---
 
-The Pocket 1 has a rumble motor. Leaf uses it for short taps as you move through
-the interface, and games can drive it themselves.
+Both supported handhelds have a rumble motor. Leaf uses it for short taps as you
+move through the interface, and games can drive it themselves.
 
 ## Turning it on
 

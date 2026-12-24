@@ -10,11 +10,11 @@ page for each. Most of it is in **Settings**, reachable from the launcher.
 
 ![The launcher in the light Petal color scheme, showing the Favorites tab with pink accents](/screenshot-theme-light.png)
 
-**Settings > Appearance** has fourteen color schemes in dark and light, list
-styles, nine fonts, and the home layout: the classic **Tabs** view or
-**Coverflow**, a box-art carousel. Each status bar indicator (clock, battery,
-Wi-Fi, Bluetooth, volume) can be turned off, and so can the button hints at the
-bottom. See [Appearance](/guide/settings/#appearance), and
+**Settings > Appearance** has sixteen color schemes in dark, light, and
+monochrome, list styles, nine fonts, and the home layout: **Tabs**,
+**Coverflow** (a box-art carousel), or **Grid**. Each status bar indicator
+(clock, battery, Wi-Fi, Bluetooth, volume) can be turned off, and so can the
+button hints at the bottom. See [Appearance](/guide/settings/#appearance), and
 [Themes](/guide/pak-rat-themes/) for wallpapers and system art.
 
 ![The Coverflow home layout: a carousel of NES box art with Super Mario Bros. 3 centered and its neighbors angled back with glossy reflections](/screenshot-coverflow.png)
@@ -29,10 +29,14 @@ battery life. **Black Frame Insertion** cuts motion blur in RetroArch games and
 costs some brightness. See
 [Display & Sound](/guide/settings/#display--sound).
 
+Connect a TV to the HDMI port of a Miniloong Pocket 1 to play on it. See
+[A TV on the HDMI port](/guide/settings/#a-tv-on-the-hdmi-port).
+
 ## Lighting
 
-The stick has an RGB ring with solid, breathing, rainbow, and animated modes.
-Click the stick to turn it on or off. See [Lighting](/guide/settings/#lighting).
+On the Miniloong Pocket 1, the stick has an RGB ring with solid, breathing,
+rainbow, and animated modes. Click the stick to turn it on or off. See
+[Lighting](/guide/settings/#lighting).
 
 ## Wi-Fi and Bluetooth
 
@@ -43,8 +47,8 @@ See [Controllers](/guide/controllers/).
 ## Achievements
 
 Sign in to RetroAchievements once in **Settings > Games > Accounts** and
-RetroArch logs you in at every game launch. See
-[Accounts](/guide/settings/#accounts).
+RetroArch, Flycast, PPSSPP, and DSperate use that account at every game launch.
+See [Accounts](/guide/settings/#accounts).
 
 ## Performance
 
@@ -68,7 +72,7 @@ and load states, performance, shaders, RetroArch settings, and quit. See
 
 ## Apps
 
-![The Apps tab listing Central Scrutinizer, Disco Boy, File Explorer, Fugazi, RetroArch, and SSH Server](/screenshot-apps.png)
+![The Apps tab listing Leaf's built-in apps and some from the store, with Disco Boy selected and its icon and version shown beside the list](/screenshot-apps.png)
 
 The **Apps** tab holds Leaf's built-in apps:
 
@@ -77,10 +81,9 @@ The **Apps** tab holds Leaf's built-in apps:
 - [Fugazi](/apps/fugazi/) - tune a CRT shader against a live preview.
 - [Joe's Calibrage](/apps/introduction/#joes-calibrage) - calibrate the analog
   stick.
-- [SSH Server](/apps/introduction/#ssh-server) - reach the device over the
-  network.
 - [File Explorer](/apps/introduction/#file-explorer) - browse and manage files
   on the device.
+- [RetroArch](/guide/retroarch-settings/) - open RetroArch's own menu directly.
 
 You can add more from the [app store](/app-store/introduction/).
 
@@ -113,9 +116,9 @@ four-digit PIN. Start it from **Menu > Actions > Start 5-Game Mode**. See
 
 ## Screenshots and recording
 
-Turn them on in **Settings > Hotkeys & Rumble > Hotkeys**, then press
-**MENU + L1** to capture the screen or **MENU + R1** to record a game. See
-[Screenshots and recording](/guide/screenshots/).
+Turn them on in **Settings > Hotkeys & Rumble > Hotkeys**. **MENU + L1** then
+captures the screen, and **MENU + R1** records the game you're playing. See
+[Screenshots](/guide/screenshots/) and [Recording](/guide/recording/).
 
 ## Hotkeys
 

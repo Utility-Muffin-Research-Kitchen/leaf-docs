@@ -395,16 +395,66 @@ try {
     catalog.apps[0].packages[0].platform = 'rgdsplus';
   }, '$.apps[0].packages[0].platform: unsupported platform "rgdsplus"');
 
-  await expectRejected('stock-and-xylem-in-one-app', (catalog) => {
-    const app = catalog.apps.find((entry) => entry.id === 'org.umrk.portmaster');
-    app.packages.push({ ...structuredClone(app.packages[0]), platform: 'mlp1-xylem' });
-  }, 'lists both "mlp1" and "mlp1-xylem"; stock and xylem packages need separate app ids');
+  // A -xylem package beside stock's, one version of its own as its floor.
+  const xylemPackage = (pkg, version, platform = 'mlp1-xylem') => {
+    const { versions, ...copy } = structuredClone(pkg);
+    return { ...copy, platform, version };
+  };
+  const portmaster = (catalog) => catalog.apps.find((entry) => entry.id === 'org.umrk.portmaster');
 
-  await expectRejected('stock-and-xylem-in-one-content-pak', (catalog) => {
+  {
+    // Stock's floor (the entry's version) is older than its newest version.
+    const catalog = structuredClone(source);
+    const app = portmaster(catalog);
+    app.packages.push(xylemPackage(app.packages[0], '0.3.0'));
+    app.packages.push(xylemPackage(app.packages[0], '0.1.0', 'rgdsplus-xylem'));
+    const entry = asContentPackage(catalog);
+    const [major, minor] = entry.version.split('.').map(Number);
+    entry.packages.push(xylemPackage(entry.packages[0], `${major}.${minor + 1}.0`));
+    catalog.content = [entry];
+    await expectAccepted('stock-and-xylem-in-one-entry', catalog);
+  }
+
+  {
+    const catalog = structuredClone(source);
+    const entry = asContentPackage(catalog);
+    const pkg = entry.packages[0];
+    pkg.versions = ['1.10.0', '1.9.0'].map((version) => ({ ...pkg.versions[0], version }));
+    entry.version = '1.10.0';
+    pkg.version = '1.10.0';
+    catalog.content = [entry];
+    await expectAccepted('content-newest-of-two-digits', catalog);
+  }
+
+  await expectRejected('xylem-not-higher-than-stock-app', (catalog) => {
+    const app = portmaster(catalog);
+    app.packages.push(xylemPackage(app.packages[0], app.packages[0].versions[0].version));
+  }, `newest "mlp1-xylem" version ${portmaster(source).packages[0].versions[0].version} must be higher than "mlp1"'s`);
+
+  await expectRejected('xylem-not-higher-than-stock-content', (catalog) => {
     const entry = asContentPackage(catalog);
     entry.packages.push({ ...structuredClone(entry.packages[0]), platform: 'mlp1-xylem' });
     catalog.content = [entry];
-  }, '$.content[0].packages: lists both "mlp1" and "mlp1-xylem"');
+  }, '$.content[0].packages: newest "mlp1-xylem" version');
+
+  await expectRejected('stock-version-off-beside-xylem', (catalog) => {
+    const app = portmaster(catalog);
+    app.packages.push(xylemPackage(app.packages[0], '0.3.0'));
+    app.version = '0.3.0';
+  }, 'must match the legacy app version');
+
+  await expectRejected('xylem-floor-off-its-own-history', (catalog) => {
+    const app = portmaster(catalog);
+    const pkg = xylemPackage(app.packages[0], '0.3.0');
+    pkg.versions = [{ version: '0.3.1', artifact: structuredClone(pkg.artifact) }];
+    app.packages.push(pkg);
+  }, 'legacy app/package versions must match safe floor "0.3.1"');
+
+  await expectRejected('xylem-only-versions-differ', (catalog) => {
+    const app = portmaster(catalog);
+    app.packages = [xylemPackage(app.packages[0], app.version),
+      xylemPackage(app.packages[0], '0.9.0', 'rgdsplus-xylem')];
+  }, 'must match the legacy app version');
 
   await expectRejected('content-wrong-platform', (catalog) => {
     const entry = asContentPackage(catalog);

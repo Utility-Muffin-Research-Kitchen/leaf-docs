@@ -8,8 +8,8 @@ masks, and handheld LCD looks. Nothing turns on by itself. You see the original
 picture until you choose a preset.
 
 Shaders only affect games running through RetroArch. Standalone emulators like
-DSperate, PPSSPP, Mupen64Plus, and Flycast Standalone have their own video
-settings.
+DSperate, PPSSPP, Mupen64Plus Standalone, and Flycast Standalone have their own
+video settings.
 
 ## Choose a Leaf recommendation
 

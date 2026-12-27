@@ -60,7 +60,7 @@ handheld becomes player 2 again straight away.
 ## The Xbox button
 
 The **Xbox button** opens the Leaf menu over a RetroArch game, or the menus
-inside PPSSPP, DSperate, Flycast Standalone, and the bundled N64 emulator.
+inside PPSSPP, DSperate, Flycast Standalone, and Mupen64Plus Standalone.
 
 For an emulator installed by a content pak, it opens the emulator's own menu
 if the pak provides one. Otherwise it asks **Return to Leaf?** before the

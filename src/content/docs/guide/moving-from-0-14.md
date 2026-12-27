@@ -102,6 +102,13 @@ Then check `Saves/YabaSanshiro/` on the new card. If it has a folder named
 where the emulator looks for your saves. That one file holds the saves of all your
 Saturn games, so if `Saves/YabaSanshiro/` already has one, keep a copy of it first.
 
+## 7. Finish your Nintendo 64 games
+
+Nintendo 64 games now run in **arqN64**, which doesn't read the saves of the old
+emulator. To go on with a game, press **X** on it, choose **Core**, and pick
+**Mupen64Plus Standalone**. It finds its saves in `Saves/N64/` and its save states
+in `States/Mupen64Plus Standalone/`, which you copied in step 2.
+
 ## What else is different
 
 - **Exit to Stock** is gone. On a Miniloong Pocket 1, take the card out and turn

@@ -38,5 +38,6 @@ With **Game Rumble** on, a game that supports rumble drives the motor with the
 force it asks for. **Strength** caps how strong the strongest moment gets.
 
 Game rumble works in RetroArch games, which covers most systems, and in the
-standalone Dreamcast and N64 emulators. PSP games have no rumble, and
-Nintendo DS games don't rumble yet.
+standalone Dreamcast and N64 emulators. N64 games in arqN64, the default, only
+rumble once you turn it on in [arqN64's options](/guide/systems/#arqn64-options).
+PSP games have no rumble, and Nintendo DS games don't rumble yet.

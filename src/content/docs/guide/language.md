@@ -50,7 +50,7 @@ when you switch language.
 - Console names, such as Game Boy and PlayStation. The arcade category is translated.
 - Product and app names: Leaf, RetroArch, and the built-in apps.
 - The menus of the other standalone emulators, such as Flycast Standalone and
-  the N64 emulator.
+  Mupen64Plus Standalone.
 
 ## Chinese and Korean game names
 

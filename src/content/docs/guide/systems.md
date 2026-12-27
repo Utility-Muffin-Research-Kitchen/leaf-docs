@@ -16,8 +16,8 @@ whichever emulator runs them.
 
 | System | Default | You can switch to |
 | --- | --- | --- |
-| Game Boy Advance | mGBA | gpSP |
-| Nintendo 64 | Mupen64Plus Standalone | Mupen64Plus Next (RetroArch) |
+| Game Boy Advance | mGBA | gpSP, arqGBA |
+| Nintendo 64 | arqN64 (RetroArch) | Mupen64Plus Standalone, Mupen64Plus Next (RetroArch) |
 | Nintendo DS | DSperate | DSperate TATE (MLP1 only), Fun DraStic |
 | Saturn | Yabadabadoo (RetroArch) | YabaSanshiro Standalone |
 | Dreamcast, Atomiswave, Naomi | Flycastrophe (RetroArch) | Flycast Standalone |
@@ -27,7 +27,7 @@ whichever emulator runs them.
 
 A system appears in the launcher once its emulator is on the device.
 
-Nintendo 64, Nintendo DS, PSP, and the optional Flycast Standalone and
+Nintendo DS, PSP, and the optional Mupen64Plus Standalone, Flycast Standalone and
 YabaSanshiro Standalone emulators run as standalone emulators. In a standalone
 session **MENU** opens the emulator's own menu, where its save states and
 settings live. Leaf's in-game menu, RetroArch save states and the game switcher
@@ -44,52 +44,112 @@ Leaf's RetroArch cores are built with a core builder forked from
 
 ## Game Boy Advance
 
-Game Boy Advance games run in **mGBA**. **gpSP** is a faster alternate. Zipped
-games, in-game saves and save states all work in gpSP.
+Game Boy Advance games run in **mGBA**. **gpSP** and
+[**arqGBA**](https://github.com/Arqulation/arqGBA), by
+[Arqulation](https://github.com/Arqulation), are faster alternates. Zipped
+games, in-game saves and save states work in all three.
 
-To try gpSP for one game, press **X** on that game, choose **Core**, then choose
-**gpSP**. To return to mGBA, choose **mGBA**, or use **Reset Game Overrides**.
+To try another core for one game, press **X** on that game, choose **Core**, then
+pick it. To return to mGBA, choose **mGBA**, or use **Reset Game Overrides**.
 
-The two cores keep their saves and save states separate, and their save states
-aren't compatible. Don't copy states between them; switch back to the core that
-made the state.
+Each core keeps its own saves and save states, and the save states aren't
+compatible. Don't copy states between cores; switch back to the core that made
+the state. arqGBA can go on from an in-game save made in mGBA: copy the game's
+`.srm` file from `Saves/mGBA/` to `Saves/arqGBA/`.
 
-Use mGBA when a game fails under gpSP. Games with an in-game clock work in gpSP
-with no setup, but mGBA is the safer choice for clock-based homebrew and ROM
-hacks.
+Use mGBA when a game fails under another core. Games with an in-game clock work
+in gpSP with no setup, but mGBA is the safer choice for clock-based homebrew and
+ROM hacks.
+
+In arqGBA, **L2** and **R2** fast-forward while you hold them, and **X** and **Y**
+are turbo **A** and **B**. A short startup animation plays before each game. To
+turn off the fast-forward or the animation, open **MENU > RetroArch Settings >
+Quick Menu > Core Options**, and change **Input > L2/R2 Action** or **System >
+Skip BIOS Intro**.
 
 ## Nintendo 64
 
-Nintendo 64 games run in **Mupen64Plus Standalone**, which has Rice and GLideN64
-video plugins and a Leaf overlay for save states, per-game settings and
-save-and-quit resume. **Mupen64Plus Next** is the RetroArch core. Choose it if a
-game behaves better there, or if you want RetroArch's in-game menu, shaders or
-RetroAchievements for that game.
+Nintendo 64 games run in [**arqN64**](https://github.com/Arqulation/arqN64), a
+RetroArch core by [Arqulation](https://github.com/Arqulation). Leaf's in-game
+menu, hotkeys, shaders and save states work as in other RetroArch games, and so
+does RetroAchievements.
 
-In the standalone, these controls are fixed. They aren't the configurable
-[hotkeys](/guide/playing/#hotkeys):
+You can switch a game or the whole system to another choice with **Core**:
+
+- **Mupen64Plus Standalone** can be faster when a game is slow in arqN64. It has
+  [its own menu and controls](#mupen64plus-standalone).
+- **Mupen64Plus Next** is another RetroArch core to try if a game doesn't work in
+  the other two.
+
+To go back, choose **arqN64** again, or use **Reset Game Overrides**.
+
+Each emulator keeps its own saves and save states, so switch back to the one that
+made a save instead of moving files between them. arqN64 uses `Saves/arqN64/` and
+`States/arqN64/`. Mupen64Plus Standalone uses `Saves/N64/` and
+`States/Mupen64Plus Standalone/`.
+
+### arqN64 controls
+
+| Handheld | Nintendo 64 |
+| --- | --- |
+| **A**, **B** | A, B |
+| **L1**, **R1** | L, R |
+| **L2** | Z |
+| **R2** held, with **X**, **B**, **Y** or **A** | C-Up, C-Down, C-Left, C-Right |
+| **X**, **Y** | C-Left, C-Down |
+| Left stick | Control stick |
+| Right stick, if there is one | C buttons |
+| D-pad | D-pad |
+| **START** | Start, when you let go |
+
+Many N64 games only read the control stick. To steer with the D-pad, hold
+**START** and press any direction on the D-pad. The D-pad then moves the control
+stick, the left stick presses the D-pad, **L1** is Z and **L2** is L. Do it again
+to swap back. The choice applies to all N64 games.
+
+### arqN64 options
+
+Open **MENU > RetroArch Settings > Quick Menu > Core Options** to change these.
+To keep a change to one game, choose **Manage Core Options > Save Game Options**
+afterwards.
+
+- If a game looks or sounds wrong, set **System > Accuracy** to **Fast (HLE)**.
+- If a blur or another screen effect lags or glitches, set
+  **Video: GL Renderer > Framebuffer Effects** to **Exact**.
+- For a sharper picture, set **Video > Resolution** to **2x**. Demanding games
+  slow down.
+- For rumble, set **Media and Saves > Player 1 Pak** to **Rumble Pak** and
+  **Input > Controller Rumble** to **On**. A few games save to a Controller Pak,
+  and need **Player 1 Pak** set back to **Controller Pak** to save.
+
+Leave **Video > Renderer** on **GL (Fast, HD)**. The others are slower and less
+stable.
+
+### Mupen64Plus Standalone
+
+Mupen64Plus Standalone has the Rice and GLideN64 video plugins and a Leaf overlay
+for save states, per-game settings and save-and-quit resume. **A**, **B**, **L1**,
+**R1**, **L2** and **R2** work as in the table above. These shortcuts are fixed.
+They aren't the configurable [hotkeys](/guide/playing/#hotkeys):
 
 - **MENU** - open the Leaf N64 overlay. Renderer and N64 options live there;
   **RetroArch Settings** doesn't appear.
 - **MENU + SELECT** - save the current state and open Leaf's game switcher.
 - **A** from the game switcher or recents - resume the saved state.
 
-### D-pad or stick
+**Input Mode** decides what the D-pad does:
 
-Some N64 games only read the analog stick. **Input Mode** decides what the d-pad
-does:
-
-- **D-Pad**, the default, sends the N64 d-pad.
-- **Joystick** steers the N64 analog stick with the d-pad.
+- **D-Pad**, the default, sends the N64 D-pad.
+- **Joystick** steers the N64 analog stick with the D-pad.
 
 Press **MENU** during a game and change it in **Options > Controls > Input Mode**,
 or bind **Options > Shortcuts > Toggle Input Mode** to a button. Each game keeps
 its own mode.
 
-You can also bind a d-pad direction to any N64 button, such as the C buttons. In
-**Options > Controls**, pick **C-Up**, press **A**, then press up on the d-pad. In
-**D-Pad** mode that direction then sends C-Up instead of the d-pad, and **R2 + X**
-still works too. In **Joystick** mode the d-pad steers the stick and these bindings
+You can also bind a D-pad direction to any N64 button, such as the C buttons. In
+**Options > Controls**, pick **C-Up**, press **A**, then press up on the D-pad. In
+**D-Pad** mode that direction then sends C-Up instead of the D-pad, and **R2 + X**
+still works too. In **Joystick** mode the D-pad steers the stick and these bindings
 rest.
 
 [AlexL](https://github.com/dapass5) made **Input Mode** work on this device.

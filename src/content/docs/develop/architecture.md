@@ -81,9 +81,8 @@ ES through the Mali driver.
 ## Games
 
 RetroArch and its libretro cores run most systems. Standalone emulators run the
-rest: Mupen64Plus for Nintendo 64, DSperate and Fun DraStic for Nintendo DS,
-PPSSPP for PSP, and Flycast and YabaSanshiro as alternates. Leaf's zip carries
-all of them. Pak Rat, the on-device store, adds more systems, apps and themes.
+rest: DSperate and Fun DraStic for Nintendo DS, PPSSPP for PSP, and Mupen64Plus,
+Flycast and YabaSanshiro as alternates. Leaf's zip carries all of them. Pak Rat, the on-device store, adds more systems, apps and themes.
 
 ## Repositories
 
@@ -101,7 +100,7 @@ organization. Each is an independent repo with its own build.
 | **leaf-contracts** | Public schemas, fixtures, and normative contracts, including what xylem gives Leaf and the content-pak interface for third parties |
 | **retroarch-builds** | RetroArch fetch/build/packaging, with its shader bundle and menu assets |
 | **Cores-spruce** | libretro core builder, forked from [spruceOS](https://github.com/spruceUI)'s build lane (downstream of [libretro-super](https://github.com/libretro/libretro-super)) |
-| **leaf-n64-standalone** | Standalone Mupen64Plus, Leaf's default Nintendo 64 emulator |
+| **leaf-n64-standalone** | Standalone Mupen64Plus, a second Nintendo 64 emulator |
 | **DSperate-pak** | DSperate, Leaf's default Nintendo DS emulator |
 | **Fun-Drastic-standalone** | Fun DraStic by tenlevels, a second Nintendo DS emulator; its source is mirrored in **Fun-Drastic-src** |
 | **PPSSPP-spruce** | PPSSPP for PSP |

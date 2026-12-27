@@ -19,6 +19,7 @@ individual packages.
 | Sharp Shimmerless shader | CC0 1.0 |
 | Libretro cores | GPL / per-core |
 | [DSperate](https://github.com/beebono/DSperate) Nintendo DS emulator ([beebono](https://github.com/beebono)) | GPL-3.0-or-later |
+| [arqN64](https://github.com/Arqulation/arqN64) and [arqGBA](https://github.com/Arqulation/arqGBA) cores ([Arqulation](https://github.com/Arqulation)) | GPL-2.0-or-later |
 | Fun DraStic front end for Nintendo DS ([tenlevels](https://github.com/tenlevels)) | [PolyForm Noncommercial 1.0.0](https://github.com/Utility-Muffin-Research-Kitchen/Fun-Drastic-src/blob/main/LICENSE) |
 | [Yabadabadoo](https://github.com/ProRapSuperstarOriginalMaster/Yabadabadoo) Saturn core ([ProRapSuperstarOriginalMaster](https://github.com/ProRapSuperstarOriginalMaster)) | GPL |
 | [Flycast](https://github.com/flyinghead/flycast) ([flyinghead and contributors](https://github.com/flyinghead/flycast)) and [Deadcast](https://github.com/tyrannotorus/emulator-dreamcast-deadcast) ([tyrannotorus](https://github.com/tyrannotorus/emulator-dreamcast-deadcast)) | GPL-2.0 |

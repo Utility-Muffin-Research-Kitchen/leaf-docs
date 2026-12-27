@@ -27,7 +27,7 @@ behind it.
 - **Save & Quit** - save a state and return to the launcher. Press **Left / Right**
   on this row to switch it to a plain **Quit** that discards unsaved progress.
 
-Standalone emulators replace or drop a few rows. Standalone Nintendo 64, for
+Standalone emulators replace or drop a few rows. Mupen64Plus Standalone, for
 example, has no **RetroArch Settings** row.
 
 ## Hotkeys
@@ -100,7 +100,7 @@ carousel of your recent games laid over the current one. On the home screen,
 
 When you return to the launcher, it reopens on the same tab and game.
 
-Standalone Nintendo 64 uses **MENU + SELECT** too, but the chord is fixed there and
+Mupen64Plus Standalone uses **MENU + SELECT** too, but the chord is fixed there and
 isn't controlled by **Hotkeys**. Leaf saves the N64 state, returns to the launcher,
 and opens the switcher there. Press **A** on a game to resume it.
 

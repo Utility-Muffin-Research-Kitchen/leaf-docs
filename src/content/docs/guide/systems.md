@@ -21,6 +21,7 @@ whichever emulator runs them.
 | Nintendo DS | DSperate | DSperate TATE (MLP1 only), Fun DraStic |
 | Saturn | Yabadabadoo (RetroArch) | YabaSanshiro Standalone |
 | Dreamcast, Atomiswave, Naomi | Flycastrophe (RetroArch) | Flycast Standalone |
+| PlayStation | PCSX-ReARMed | SwanStation, arqPSX |
 | PSP | PPSSPP (Vulkan) | PPSSPP (GLES) |
 | Amiga | PUAE 2021 | PUAE |
 | PICO-8 | FAKE-08 | Native PICO-8 from Pak Rat |
@@ -380,6 +381,32 @@ To look up a title's shortname,
 [Flycast's upstream Naomi compatibility list](https://github.com/libretro/flycast/issues/136?timeline_page=1)
 has a `romset` column. Its compatibility results come from an older core, so use
 it for the names only.
+
+## PlayStation
+
+PlayStation games run in **PCSX-ReARMed**, the fastest of the three cores.
+**SwanStation** and [**arqPSX**](https://github.com/Arqulation/arqPSX), by
+[Arqulation](https://github.com/Arqulation), are there for games that don't work
+in it.
+
+To try another core for one game, press **X** on that game, choose **Core**, then
+pick it. To go back, choose **PCSX-ReARMed**, or use **Reset Game Overrides**.
+
+Each core keeps its own saves and save states, and the save states aren't
+compatible. arqPSX can go on from an in-game save made in PCSX-ReARMed: copy the
+game's `.srm` file from `Saves/PCSX-ReARMed/` to `Saves/arqPSX/`.
+
+arqPSX has a BIOS built in, so it runs without a BIOS file. If there is one in
+`BIOS/`, it uses that and shows the console's startup screens before each game. To
+skip them, open **MENU > RetroArch Settings > Quick Menu > Core Options**, and set
+**System > Fast Boot** to **On**.
+
+In arqPSX, hold **START** and press any direction on the D-pad to swap the D-pad
+and the left stick. Do it again to swap back. A short press of **START** reaches the
+game when you let go.
+
+arqPSX doesn't open `.cbn`, `.img`, `.mdf` or `.toc` files directly. Start the
+game from its `.cue` file, or convert it to `.chd`.
 
 ## PSP
 

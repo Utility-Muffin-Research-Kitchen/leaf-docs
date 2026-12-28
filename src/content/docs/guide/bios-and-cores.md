@@ -63,7 +63,8 @@ BIOS/
   Naomi 2 uses `naomi2.zip`. A few games also need their own archive, such as
   `airlbios.zip`, `f355bios.zip`, `f355dlx.zip`, or `hod2bios.zip`.
 - **PlayStation** - games generally run without one, but a real BIOS in `BIOS/`
-  (for example `scph5501.bin` for US games) improves compatibility.
+  (for example `scph5501.bin` for US games) improves compatibility. See
+  [PlayStation](/guide/systems/#playstation).
 - **NEC PC-98** - put np2kai firmware in `BIOS/np2kai/`. It needs `font.bmp` or
   `FONT.ROM` to draw text. Optional dumps such as `bios.rom`, `itf.rom`, and
   `sound.rom` go in the same folder and can improve compatibility, as do the

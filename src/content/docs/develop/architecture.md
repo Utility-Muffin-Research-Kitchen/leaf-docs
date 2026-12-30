@@ -25,8 +25,10 @@ Everything is on the SD card, and nothing on the device itself is changed.
   games and your saves. The first start makes it from the rest of the card.
 - **Starting Leaf.** xylem starts Weston, then runs Leaf's session from a fixed
   path on the LEAF drive, and starts it again if it ends. Before that, it
-  installs a Leaf zip from the top of the drive when there is a newer one. With
-  no Leaf on the card, it shows a screen that says so.
+  installs a Leaf zip from the top of the drive when there is a newer one. The
+  card image in Leaf's releases carries such a zip, and xylem copies it to the
+  drive on the first start. With no Leaf and no zip, it shows a screen that says
+  so.
 - **Updates.** A new xylem is written to the root slot that isn't in use, and
   the card keeps starting the old one until the new one has started properly.
   Leaf's **System Update** only downloads the files to the LEAF drive and

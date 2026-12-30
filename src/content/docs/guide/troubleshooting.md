@@ -74,7 +74,7 @@ See [Updating](/guide/updating/).
 ## The device booted to stock instead of Leaf
 
 Check that the Leaf card is in the main slot, update the stock firmware without a
-card inserted, or write the xylem image to the card again. See
+card inserted, or write the card again. See
 [Install Leaf](/guide/install/#the-device-starts-its-stock-firmware) and
 [Recovery](/guide/recovery/).
 

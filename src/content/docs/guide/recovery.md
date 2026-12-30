@@ -1,6 +1,6 @@
 ---
 title: Recovery
-description: Go back to the stock firmware, reinstall Leaf or xylem, and send a report when something is wrong.
+description: Go back to the stock firmware, reinstall Leaf, write the card again, and send a report when something is wrong.
 ---
 
 Leaf and xylem live on the SD card. Nothing on the device itself is changed, so
@@ -15,29 +15,38 @@ Taking the card out is also how you remove Leaf for good.
 
 ## Reinstall Leaf
 
-Copy the Leaf ZIP to the top of the **LEAF** drive and restart,
-as in [Update from a computer](/guide/updating/#update-from-a-computer). Your
-games, saves and settings stay.
+Your games, saves and settings stay.
 
-## Write xylem again
+1. Delete the hidden folder `.system` from the **LEAF** drive. That's the Leaf you
+   have now, and a ZIP of the same version isn't installed over it. To see hidden
+   files, press **Command-Shift-Period** in Finder, or turn on
+   **View > Show > Hidden items** in File Explorer.
+2. Copy the Leaf ZIP to the top of the drive and restart, as in
+   [Update from a computer](/guide/updating/#update-from-a-computer).
 
-xylem tries to keep the **LEAF** drive of a card that already ran it, with your
-games, saves, settings and Leaf. Don't count on it: some programs, such as Rufus,
-wipe the card before they write. Copy these off the drive first, hidden folders
-too:
+## Write the card again
+
+A card that already ran xylem usually keeps its **LEAF** drive when you write it
+again, with your games, saves, settings and Leaf. Don't count on it: some programs,
+such as Rufus, wipe the card before they write. Copy these off the drive first,
+hidden folders too:
 
 - your own folders, such as `Roms/`, `Saves/`, `States/`, `BIOS/` and `Images/`
 - `.userdata/` - PSP saves and app settings
 - `.umrk/` - favorites, recents, playtime and per-game settings
 
-Then follow [Install Leaf](/guide/install/). If the **LEAF** drive was kept, the
-Leaf on it starts by itself, and you only need the ZIP for a newer one. If it
-wasn't, install Leaf from the ZIP, and copy your folders back after Leaf has
-started once.
+Then follow the steps in [Install Leaf](/guide/install/#steps).
+
+- If the **LEAF** drive was kept, the Leaf on it is only replaced when the card
+  image has a newer one, or when you deleted `.system` first.
+- If the drive was wiped, Leaf installs itself as on a new card. Copy your folders
+  back after it has started once.
+
+In both cases, join your Wi-Fi network, pair your Bluetooth devices and turn on
+[SSH](/guide/settings/#ssh) again.
 
 To start over instead, delete everything on the **LEAF** drive, hidden folders
-too, before you write xylem. Install Leaf from its ZIP as on a new card, and copy
-your folders back after Leaf has started once.
+too, before you write the card. Leaf then installs itself as on a new card.
 
 ## The device freezes
 

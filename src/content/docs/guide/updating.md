@@ -55,9 +55,8 @@ Only versions that run on your xylem are listed. xylem itself isn't taken back.
 ## Update from a computer
 
 This is also how you update a card from one of the xylem betas, from beta 1.1 on.
-A card that still has beta 1 can't use the `.xup` file. Copy your files off it,
-[write the new xylem image over it](/guide/recovery/#write-xylem-again), and then
-copy the Leaf ZIP.
+A card that still has beta 1 can't use the `.xup` file.
+[Write the card again](/guide/recovery/#write-the-card-again) instead.
 
 1. Download `Leaf-<version>-xylem-mlp1.zip` from the
    [latest release](https://github.com/Utility-Muffin-Research-Kitchen/Leaf/releases/latest).

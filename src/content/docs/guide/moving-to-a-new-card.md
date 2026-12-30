@@ -31,9 +31,10 @@ Leaf. Copy everything else from the top of the **LEAF** drive:
 | `States/` | save states |
 | `BIOS/` | BIOS files you supplied |
 | `Cheats/` | cheat files |
+| `Themes/` | themes you added |
 | `Apps/` | apps you installed from the app store |
 | `Music/` `Videos/` | your media |
-| `Screenshots/` | screenshots you've taken |
+| `Screenshots/`, `Recordings/` | your captures |
 | `.userdata/` | hidden - PSP saves and memory stick, PortMaster data, app settings, logs |
 | `.umrk/` | hidden - your library (favorites, recents, playtime, box-art links, per-game core and performance choices), RetroArch settings, custom shaders |
 
@@ -69,8 +70,8 @@ Put the new card in your computer (or
 folders to the top of the **LEAF** drive, hidden ones included:
 
 ```sh
-for d in Roms Images Saves States BIOS Cheats Apps Music Videos \
-         Screenshots .userdata .umrk; do
+for d in Roms Images Saves States BIOS Cheats Themes Apps Music Videos \
+         Screenshots Recordings .userdata .umrk; do
   [ -e "$HOME/leaf-card-backup/$d" ] && rsync -a --progress \
     "$HOME/leaf-card-backup/$d" /Volumes/LEAF/
 done

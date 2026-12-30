@@ -7,6 +7,12 @@ Leaf and xylem, the system under it, both update from the launcher over Wi-Fi.
 Leaf picks versions that belong together, so there is one update to install at a
 time.
 
+:::note[Coming from Leaf 0.14 or older?]
+**System Update** can't take you to Leaf 1.0. It says the release **requires a
+newer updater**. Leaf 1.0 starts with a new card, so follow
+[Moving from Leaf 0.14](/guide/moving-from-0-14/) instead.
+:::
+
 ## Before you start
 
 - Connect to Wi-Fi. Open **Settings > Wi-Fi** and join a network.

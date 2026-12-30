@@ -31,6 +31,7 @@ straight to the **LEAF** drive of the new card. Skip the ones you don't have.
 | `States/` | save states |
 | `BIOS/` | BIOS files you added |
 | `Cheats/` | cheat files |
+| `Themes/` | themes you added |
 | `Music/`, `Videos/` | your media |
 | `Screenshots/`, `Recordings/` | your captures |
 
@@ -39,6 +40,7 @@ Leaf. Install your apps again from
 [Pak Rat](/app-store/introduction/#installing-an-app).
 
 You start without your old favorites, recents, playtime and per-game settings.
+Join your Wi-Fi network and sign in to your accounts again too.
 
 **Old saves.** Look in `Saves/` on the old card for save files, such as `.srm`,
 that aren't in a folder. Early versions of Leaf put them there. If you haven't
@@ -46,7 +48,14 @@ played such a game in a while, start it once on the old card before you copy.
 Leaf 0.14 then puts a copy of its save where the new Leaf looks. The same goes
 for save states that sit directly in `States/`.
 
-**A second SD card** needs none of this. Put it in the second slot as it is.
+**Ports.** Leave `Roms/PORTS/` out. Leaf 0.14 changed the scripts in it to run on
+the stock firmware. Install [PortMaster](/app-store/portmaster/) on the new card
+and download your ports there again. Most ports keep their saves, and the game
+files you added, in their own folder in `Roms/PORTS/`. Copy those from the old
+card afterwards.
+
+**A second SD card** needs no copying. Put it in the second slot as it is, and
+install the ports on it again too.
 
 ## 3. Bring your PSP saves
 
@@ -90,6 +99,7 @@ the new card. If that folder already has one, keep a copy of it first.
 
 You can also stay with the old emulator for a game: press **X** on it, choose
 **Core**, and pick **Flycast Standalone**. It finds its saves in `Saves/Flycast/`.
+Do the same for a Naomi or Atomiswave game to keep its high scores.
 
 ## 6. Finish your Saturn games
 

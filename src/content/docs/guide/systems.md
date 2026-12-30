@@ -161,7 +161,8 @@ Nintendo DS games run in **[DSperate](https://github.com/beebono/DSperate)**, a
 standalone emulator by [beebono](https://github.com/beebono). It reads `.nds`
 and `.zip` files from `Roms/NDS/`, needs no BIOS of your own, and signs in to
 RetroAchievements with the account saved in **Settings > Games > Accounts**. On
-the RG DS Plus, Nintendo DS games use both screens.
+the RG DS Plus, both Nintendo DS screens show on the device's top screen. The lower
+one stays off, in games and in the launcher.
 
 You can switch a game or the whole system to another choice with **Core**:
 

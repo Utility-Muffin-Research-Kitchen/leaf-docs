@@ -92,9 +92,6 @@ tabs, **Actions** and **Info**, are covered under
 - **Volume** - system volume. The hardware volume keys change it too and show an
   on-screen overlay. A TV has a volume of its own.
 - **Test Sound** - plays a short clip on the current output.
-- **Use Both Screens** - RG DS Plus only. Off by default. Turns on the second
-  screen in the launcher to show the selected game, system, or app, or status
-  and button hints. Changing this setting restarts the display.
 - **HDMI Output** - Miniloong Pocket 1 only. What happens with
   [a TV on the HDMI port](#a-tv-on-the-hdmi-port).
 

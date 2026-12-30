@@ -43,14 +43,16 @@ system. Keep that card, and use another one for Leaf.
 3. Wait for the screen that says **Leaf isn't installed**. By then the rest of
    the card has become a drive named **LEAF**.
 4. Press the power button to turn the device off, and put the card back in the
-   computer. Copy the Leaf ZIP to the top of the **LEAF** drive, not into a folder. Don't unzip it.
+   computer. Copy the Leaf ZIP to the top of the **LEAF** drive, not into a
+   folder. Don't unzip it.
 5. Eject the card, put it back in the device, and turn it on. The screen says
    **Installing Leaf** for about a minute, and then Leaf starts.
 
 Windows shows only the **LEAF** drive. A Mac also shows one named **BOOT**, which
 you can ignore.
 
-You can also leave the card in the device for step 4 and
+You can also leave the card in the device for step 4. Turn the device off, then
+hold **Volume Up** as you turn it on, until the screen says **USB storage**, and
 [connect it to the computer](/guide/games/#copy-games-over-usb).
 
 ## After installing

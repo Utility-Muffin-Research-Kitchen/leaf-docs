@@ -22,17 +22,22 @@ Copy the Leaf ZIP for your device to the top of the **LEAF** drive and restart,
 as in [Update from a computer](/guide/updating/#update-from-a-computer). Your
 games, saves and settings stay.
 
-## Start over with a new card
+## Write xylem again
 
-Writing xylem to the card again erases everything on it, games and saves
-included. Copy these off the **LEAF** drive first, hidden folders too:
+Writing xylem to a card that already ran it keeps the **LEAF** drive, with your
+games, saves, settings and Leaf. Copy these off the drive first anyway, hidden
+folders too, in case something goes wrong:
 
 - your own folders, such as `Roms/`, `Saves/`, `States/`, `BIOS/` and `Images/`
 - `.userdata/` - PSP saves and app settings
 - `.umrk/` - favorites, recents, playtime and per-game settings
 
-Then follow [Install Leaf](/guide/install/), and copy them back after Leaf has
-started once.
+Then follow [Install Leaf](/guide/install/). The Leaf on the card starts by
+itself, so you only need the ZIP for a newer one.
+
+To start over instead, delete everything on the **LEAF** drive, hidden folders
+too, before you write xylem. Install Leaf from its ZIP as on a new card, and copy
+your folders back after Leaf has started once.
 
 ## The device freezes
 

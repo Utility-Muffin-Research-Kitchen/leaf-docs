@@ -10,7 +10,8 @@ write xylem to the card, start the device once, and copy Leaf onto the card.
 
 - A Miniloong Pocket 1 or an Anbernic RG DS Plus.
 - A microSD card of 16 GB or more. Writing xylem erases it, so use a new card
-  or back up what's on it.
+  or back up what's on it. A card that already ran xylem
+  [keeps its games and its Leaf](/guide/recovery/#write-xylem-again).
 - A computer with a card reader.
 - [balenaEtcher](https://etcher.balena.io/), to write the card.
 - Two downloads for your device:
@@ -41,8 +42,8 @@ system. Keep that card, and use another one for Leaf.
    its own card came in.
 3. Wait for the screen that says **Leaf isn't installed**. By then the rest of
    the card has become a drive named **LEAF**.
-4. Turn the device off and put the card back in the computer. Copy the Leaf ZIP
-   to the top of the **LEAF** drive, not into a folder. Don't unzip it.
+4. Press the power button to turn the device off, and put the card back in the
+   computer. Copy the Leaf ZIP to the top of the **LEAF** drive, not into a folder. Don't unzip it.
 5. Eject the card, put it back in the device, and turn it on. The screen says
    **Installing Leaf** for about a minute, and then Leaf starts.
 

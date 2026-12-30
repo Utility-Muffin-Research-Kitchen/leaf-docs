@@ -59,10 +59,10 @@ menu, PPSSPP's menus, and the File Explorer, whatever language Leaf is set to.
 
 ## Fixing a translation
 
-If a line reads wrong, say so on the [Discord](https://discord.gg/q5F7cZ7KRp). You can
-try a correction on your own device first. Put one `English<TAB>translation` pair
-per line in `.umrk/mlp1/i18n/<code>.tsv` on the SD card (use `rgdsplus` instead
-of `mlp1` on an RG DS Plus), for example `zh_CN.tsv`, and restart Leaf. The file
-outranks the built-in translation and survives updates.
+If a line reads wrong, say so on the [Discord](https://discord.gg/q5F7cZ7KRp). You
+can try a correction on your own device first. Put one `English<TAB>translation`
+pair per line in `.umrk/mlp1/i18n/<code>.tsv` on the SD card, for example
+`zh_CN.tsv`, and restart Leaf. The file outranks the built-in translation and
+survives updates.
 
 To fill in a whole language, see [Translate Leaf](/guide/translating/).

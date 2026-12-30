@@ -115,9 +115,9 @@ Each folder, its system, and the game files it accepts:
 
 ## A second SD card
 
-Both the Miniloong Pocket 1 and the Anbernic RG DS Plus have two microSD slots.
-The card Leaf boots from is the **Primary**. A card in the second slot is picked
-up automatically as a **Secondary** source of games.
+The device has two microSD slots. The card Leaf boots from is the **Primary**. A
+card in the second slot is picked up automatically as a **Secondary** source of
+games.
 
 Give the second card the same folder layout as the first, with
 `Roms/<SYSTEM>/`, `Images/<SYSTEM>/`, and so on at its root. Leaf merges both
@@ -166,9 +166,7 @@ it.
 
 You can copy games straight onto the device without taking the SD cards out.
 
-1. Plug a USB data cable into your computer and the device. Use the top USB-C
-   port on the Miniloong Pocket 1, or the port marked **DC/USB** on the RG DS
-   Plus.
+1. Plug a USB data cable into your computer and the top USB-C port of the device.
 2. Open **Menu > Actions > Connect to a computer** and confirm. The device
    restarts as a USB drive: **LEAF** appears as the first drive, and a second SD
    card appears as the second.
@@ -182,11 +180,10 @@ device on. That works even when Leaf doesn't start.
 
 ## The computer doesn't see the device
 
-- Check the port: use the top USB-C port on the Miniloong Pocket 1, or the port
-  marked **DC/USB** on the RG DS Plus.
+- Check the port: use the top USB-C port.
 - Try another cable. Some USB cables only charge and don't carry data.
-- On a Miniloong Pocket 1, use a USB-A to USB-C cable. With a USB-C to USB-C
-  cable, some computers don't see the device.
+- Use a USB-A to USB-C cable. With a USB-C to USB-C cable, some computers don't
+  see the device.
 - Make sure the device is in USB drive mode, either from
   **Menu > Actions > Connect to a computer** or by holding **Volume Up** while
   turning it on.

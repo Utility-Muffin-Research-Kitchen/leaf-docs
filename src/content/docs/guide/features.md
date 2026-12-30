@@ -29,14 +29,13 @@ battery life. **Black Frame Insertion** cuts motion blur in RetroArch games and
 costs some brightness. See
 [Display & Sound](/guide/settings/#display--sound).
 
-Connect a TV to the HDMI port of a Miniloong Pocket 1 to play on it. See
+Connect a TV to the HDMI port to play on it. See
 [A TV on the HDMI port](/guide/settings/#a-tv-on-the-hdmi-port).
 
 ## Lighting
 
-On the Miniloong Pocket 1, the stick has an RGB ring with solid, breathing,
-rainbow, and animated modes. Click the stick to turn it on or off. See
-[Lighting](/guide/settings/#lighting).
+The stick has an RGB ring with solid, breathing, rainbow, and animated modes.
+Click the stick to turn it on or off. See [Lighting](/guide/settings/#lighting).
 
 ## Wi-Fi and Bluetooth
 

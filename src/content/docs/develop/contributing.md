@@ -33,7 +33,7 @@ Contributions are welcome. Leaf is cooked up in the open at the
   lists them. Don't load modules, start daemons or write xylem's partitions from
   Leaf or an app.
 - Keep code device-agnostic: what differs between boards goes in that board's
-  table, so the same code runs on the Miniloong Pocket 1 and the RG DS Plus.
+  table.
 
 ## Pull requests
 

@@ -1,6 +1,6 @@
 ---
 title: Building from source
-description: Build Leaf from public source, stage it to your handheld over SSH, and make the install zips.
+description: Build Leaf from public source, stage it to your handheld over SSH, and make the install zip.
 ---
 
 You can build Leaf from public source on a macOS arm64 host with Docker. You
@@ -38,18 +38,17 @@ developer credentials. To enable it, copy `Jawaka/.env.example` to the ignored
 ## Stage to your handheld
 
 Leaf copies a build to a handheld running Leaf 1.x over SSH. Connect it with a
-USB cable, then run one of these from `Leaf`:
+USB cable, then run this from `Leaf`:
 
 ```sh
-make xylem-stage                            # Miniloong Pocket 1, at 10.61.0.1
-make xylem-stage XYLEM_PLATFORM=rgdsplus    # RG DS Plus, at 10.60.0.1
+make xylem-stage
 ```
 
-Set `LEAF_XYLEM_SSH_KEY` to the SSH key your handheld accepts, and `XYLEM_HOST`
-to reach it at another address, such as over Wi-Fi. Leaf builds the launcher,
-checks that the handheld is the one you named, and won't stage while a game is
-running. It restarts Leaf when it's done. Your library, settings and saves stay
-as they are.
+Set `LEAF_XYLEM_SSH_KEY` to the SSH key your handheld accepts, and `XYLEM_HOST` to
+reach it at another address than the cable's `10.61.0.1`, such as over Wi-Fi. Leaf
+builds the launcher, checks that the handheld is a Miniloong Pocket 1, and won't
+stage while a game is running. It restarts Leaf when it's done. Your library,
+settings and saves stay as they are.
 
 Add more with `XYLEM_STAGE_FLAGS`, for example
 `make xylem-stage XYLEM_STAGE_FLAGS="--games --cores all"`:
@@ -62,23 +61,19 @@ Add more with `XYLEM_STAGE_FLAGS`, for example
 - `--pak DIR` stages one app you built, such as
   `--pak ../Thing-File/build/mlp1/package/Thing-File.pak`.
 
-## Build the install zips
+## Build the install zip
 
 ```sh
 toolchain_image="$(docker image inspect --format '{{.Id}}' \
   ghcr.io/utility-muffin-research-kitchen/xylem-toolchain:local)"
 make xylem-zip XYLEM_PLATFORM=mlp1 LEAF_RELEASE_VERSION=1.0.0 \
   TOOLCHAIN_IMAGE="$toolchain_image"
-make xylem-zip XYLEM_PLATFORM=rgdsplus LEAF_RELEASE_VERSION=1.0.0 \
-  TOOLCHAIN_IMAGE="$toolchain_image"
-make xylem-update-json LEAF_RELEASE_VERSION=1.0.0
 ```
 
-The full `sha256:` image ID keeps the toolchain fixed throughout the build.
-Build one board at a time: both write the same `SHA256SUMS`. The zips,
-`SHA256SUMS` and the update files are written under `Leaf/build/release/xylem/`.
-Leaf checks each zip before it writes it, and stops with a message when
-something is missing, such as an emulator's files or the shaders for a system.
+The full `sha256:` image ID keeps the toolchain fixed throughout the build. The
+zip and `SHA256SUMS` are written under `Leaf/build/release/xylem/`. Leaf checks
+the zip before it writes it, and stops with a message when something is missing,
+such as an emulator's files or the shaders for a system.
 
 ## Run the tests
 

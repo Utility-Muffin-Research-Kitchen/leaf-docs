@@ -30,9 +30,8 @@ when the device sleeps or shuts down. What you recorded is saved.
 ## What gets recorded
 
 A clip shows the whole screen the way you see it, with shaders, bezels, and
-overlays. On an RG DS Plus that's the top screen. With a
-[TV](/guide/settings/#a-tv-on-the-hdmi-port) connected, it's the picture on the
-TV.
+overlays. With a [TV](/guide/settings/#a-tv-on-the-hdmi-port) connected, it's the
+picture on the TV.
 
 The sound is the game's own. The volume you play at doesn't change it, and you
 can record with the sound turned all the way down.

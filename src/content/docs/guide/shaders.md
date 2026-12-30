@@ -123,8 +123,7 @@ Each shader folder is updated by something different:
 
 ## Add your own shaders
 
-Put your shader files on the primary SD card under (use `rgdsplus` instead of
-`mlp1` on an RG DS Plus):
+Put your shader files on the primary SD card under:
 
 ```text
 .umrk/mlp1/retroarch/.config/retroarch/shaders/custom/
@@ -163,9 +162,8 @@ still shows the preset as loaded.
 ## The preset browser is empty
 
 Check **Settings > Directory > Video Shaders** in RetroArch. It should point to
-`.umrk/mlp1/retroarch/.config/retroarch/shaders/` (or `rgdsplus` on an RG DS
-Plus) and not one of the folders inside it. Quit the game fully and start it
-again so Leaf can refresh the path.
+`.umrk/mlp1/retroarch/.config/retroarch/shaders/` and not one of the folders
+inside it. Quit the game fully and start it again so Leaf can refresh the path.
 
 As a last resort, **Settings > Games > Reset RetroArch Config** restores the
 default shader directory. It also resets your other RetroArch settings; see

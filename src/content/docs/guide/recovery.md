@@ -8,17 +8,14 @@ the card decides what the device starts.
 
 ## Use the stock firmware again
 
-**Miniloong Pocket 1:** turn the device off, take out the Leaf card, and turn it
-on. Put the card back to return to Leaf.
+Turn the device off, take out the Leaf card, and turn it on. Put the card back to
+return to Leaf.
 
-**RG DS Plus:** turn the device off and swap the Leaf card for the card that came
-with it.
-
-That's also how you remove Leaf for good.
+Taking the card out is also how you remove Leaf for good.
 
 ## Reinstall Leaf
 
-Copy the Leaf ZIP for your device to the top of the **LEAF** drive and restart,
+Copy the Leaf ZIP to the top of the **LEAF** drive and restart,
 as in [Update from a computer](/guide/updating/#update-from-a-computer). Your
 games, saves and settings stay.
 
@@ -66,8 +63,7 @@ while you turn the device on with the cable connected.
    addresses in it.
 3. Post it in the [Leaf Discord](https://discord.gg/q5F7cZ7KRp) and say what you
    were doing. When the problem is inside Leaf, add
-   `leaf-xylem-session.log` from the hidden folder `.userdata/mlp1/logs/`, or
-   `.userdata/rgdsplus/logs/` on an RG DS Plus.
+   `leaf-xylem-session.log` from the hidden folder `.userdata/mlp1/logs/`.
 4. Eject the drive and press any button to go back to Leaf.
 
 If the drive doesn't appear, see

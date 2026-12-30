@@ -55,16 +55,14 @@ Only versions that run on your xylem are listed. xylem itself isn't taken back.
 ## Update from a computer
 
 This is also how you update a card from one of the xylem betas, from beta 1.1 on.
-A Miniloong Pocket 1 card that still has beta 1 can't use the `.xup` file. Copy
-your files off it,
+A card that still has beta 1 can't use the `.xup` file. Copy your files off it,
 [write the new xylem image over it](/guide/recovery/#write-xylem-again), and then
 copy the Leaf ZIP.
 
-1. Download `Leaf-<version>-xylem-mlp1.zip` or
-   `Leaf-<version>-xylem-rgdsplus.zip` from the
+1. Download `Leaf-<version>-xylem-mlp1.zip` from the
    [latest release](https://github.com/Utility-Muffin-Research-Kitchen/Leaf/releases/latest).
-   If the release notes ask for a newer xylem, download its `.xup` file for your
-   device from
+   If the release notes ask for a newer xylem, download its `.xup` file with
+   `mlp1` in the name from
    [xylem's releases](https://github.com/Utility-Muffin-Research-Kitchen/xylem/releases/latest)
    too.
 2. Copy the files to the top of the **LEAF** drive, not into a folder. Don't

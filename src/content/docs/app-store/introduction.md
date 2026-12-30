@@ -56,11 +56,9 @@ from Pak Rat, [update Leaf](/guide/updating/).
 You can install some apps by hand: the ones whose page links to a releases page
 under Credits.
 
-1. On a computer, open the app's releases page and download the file for your
-   device. Its name ends in `mlp1-xylem.pak.zip` for a Miniloong Pocket 1, and in
-   `rgdsplus-xylem.pak.zip` for an RG DS Plus.
-2. Unzip it, and copy the `.pak` folder to the SD card: into `Apps/mlp1/` for a
-   Miniloong Pocket 1, or `Apps/rgdsplus/` for an RG DS Plus.
+1. On a computer, open the app's releases page and download the file whose name
+   ends in `mlp1-xylem.pak.zip`.
+2. Unzip it, and copy the `.pak` folder into `Apps/mlp1/` on the SD card.
 3. On the device, press **MENU** and choose **Actions > Rescan Library**.
 
 ## Removing a pak

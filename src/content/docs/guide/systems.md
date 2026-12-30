@@ -18,7 +18,7 @@ whichever emulator runs them.
 | --- | --- | --- |
 | Game Boy Advance | mGBA | gpSP, arqGBA |
 | Nintendo 64 | arqN64 (RetroArch) | Mupen64Plus Standalone, Mupen64Plus Next (RetroArch) |
-| Nintendo DS | DSperate | DSperate TATE (MLP1 only), Fun DraStic |
+| Nintendo DS | DSperate | DSperate TATE, Fun DraStic |
 | Saturn | Yabadabadoo (RetroArch) | YabaSanshiro Standalone |
 | Dreamcast, Atomiswave, Naomi | Flycastrophe (RetroArch) | Flycast Standalone |
 | PlayStation | PCSX-ReARMed | SwanStation, arqPSX |
@@ -164,14 +164,11 @@ rest.
 Nintendo DS games run in **[DSperate](https://github.com/beebono/DSperate)**, a
 standalone emulator by [beebono](https://github.com/beebono). It reads `.nds`
 and `.zip` files from `Roms/NDS/`, needs no BIOS of your own, and signs in to
-RetroAchievements with the account saved in **Settings > Games > Accounts**. On
-the RG DS Plus, both Nintendo DS screens show on the device's top screen. The lower
-one stays off, in games and in the launcher.
+RetroAchievements with the account saved in **Settings > Games > Accounts**.
 
 You can switch a game or the whole system to another choice with **Core**:
 
-- **DSperate TATE** (Miniloong Pocket 1 only) stacks the two screens down the
-  long side of the display.
+- **DSperate TATE** stacks the two screens down the long side of the display.
 - **Fun DraStic**, by [tenlevels](https://github.com/tenlevels), is an
   alternate standalone emulator with screen overlays, themes, and a bundled
   cheats database.
@@ -209,9 +206,9 @@ extract it to `.nds`, or choose **Fun DraStic**.
 
 ### DSperate TATE
 
-Miniloong Pocket 1 only. **DSperate TATE** stacks the two DS screens down the
-long side of the display. Turn the Pocket 1 a quarter clockwise with the D-pad at
-the top: the D-pad, face buttons, and analog stick turn with it.
+**DSperate TATE** stacks the two DS screens down the long side of the display.
+Turn the device a quarter clockwise with the D-pad at the top: the D-pad, face
+buttons, and analog stick turn with it.
 
 Hotkeys stay on their usual buttons: hold **SELECT** and press the D-pad button
 pointing right in your hand to cycle layouts. TATE shares DSperate's battery

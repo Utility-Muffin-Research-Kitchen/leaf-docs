@@ -61,46 +61,41 @@ tabs, **Actions** and **Info**, are covered under
 - **Color Temperature** - makes the screen warmer or cooler, from **4000 K**,
   the warmest, to **10000 K**, the coolest. Left warms it and right cools it.
   **Neutral** (6500 K) leaves the colors as they are. It changes everything on
-  the screen, games included, and stays set through sleep and restarts. On an
-  RG DS Plus it changes the top screen only. [Screenshots](/guide/screenshots/)
-  don't show it.
-- **Refresh Rate** - **60**, **100**, or **120 Hz** on devices whose screen
-  supports changing it, or **Unavailable** otherwise. **60** and **120** suit
-  60fps (NTSC) games, and **100** suits 50fps (PAL) games: 100 divides evenly by
-  50, so every frame stays on screen for the same time and scrolling doesn't
-  stutter the way it does at 60. 120 shows less motion blur than 60, and 60 uses
-  the least power. With **Game Performance** on **Auto**, every game gets the
-  Performance profile at 100 or 120 Hz. If a demanding game runs at full speed
-  at 60 Hz but slows down at 120, play it at 60. The panel only advertises
-  60 Hz; [Measuring the refresh rate](/panel-refresh-measurement/) shows how the
-  higher rates were confirmed.
+  the screen, games included, and stays set through sleep and restarts.
+  [Screenshots](/guide/screenshots/) don't show it.
+- **Refresh Rate** - **60**, **100**, or **120 Hz**. **60** and **120** suit 60fps
+  (NTSC) games, and **100** suits 50fps (PAL) games: 100 divides evenly by 50, so
+  every frame stays on screen for the same time and scrolling doesn't stutter the
+  way it does at 60. 120 shows less motion blur than 60, and 60 uses the least
+  power. With **Game Performance** on **Auto**, every game gets the Performance
+  profile at 100 or 120 Hz. If a demanding game runs at full speed at 60 Hz but
+  slows down at 120, play it at 60. The panel only advertises 60 Hz;
+  [Measuring the refresh rate](/panel-refresh-measurement/) shows how the higher
+  rates were confirmed.
 - **Black Frame Insertion** - inserts a black frame between game frames to cut
   motion blur in fast-scrolling games. It needs **120 Hz** for 60fps games and
   **100 Hz** for 50fps (PAL) games. At 60 Hz the row is grayed out as "100/120 Hz
-  only", and on devices without refresh-rate switching it reads **Unavailable**.
-  The row names the frame rate it's set up for, such as "On (50 fps)". It's one
-  setting for every game, so match it to what you're playing: a 60fps game left
-  at 100 Hz runs slow. It applies to RetroArch games and dims the picture, so
+  only". The row names the frame rate it's set up for, such as "On (50 fps)". It's
+  one setting for every game, so match it to what you're playing: a 60fps game
+  left at 100 Hz runs slow. It applies to RetroArch games and dims the picture, so
   turn Brightness up. If you see flicker at 100 Hz, turn it off.
-- **Audio Output** - where the sound goes: **Speaker**, **Headphones** in the jack,
-  a connected **Bluetooth** device, a **TV**, or **USB-C** for USB-C headphones and
-  USB sound cards. Use the left and right buttons to switch. When you plug
-  something in, the sound moves to it by itself. On a Miniloong Pocket 1, plug USB-C
-  headphones into the top USB-C port. That's also the port for a computer, so
-  unplug them before you copy games over USB or use ADB with a cable. On an RG DS
-  Plus, use the port marked OTG.
+- **Audio Output** - where the sound goes: **Speaker**, **Headphones** in the
+  jack, a connected **Bluetooth** device, a **TV**, or **USB-C** for USB-C
+  headphones and USB sound cards. Use the left and right buttons to switch. When
+  you plug something in, the sound moves to it by itself. Plug USB-C headphones
+  into the top USB-C port. That's also the port for a computer, so unplug them
+  before you copy games over USB or use ADB with a cable.
 - **Volume** - system volume. The hardware volume keys change it too and show an
   on-screen overlay. A TV has a volume of its own.
 - **Test Sound** - plays a short clip on the current output.
-- **HDMI Output** - Miniloong Pocket 1 only. What happens with
+- **HDMI Output** - what happens with
   [a TV on the HDMI port](#a-tv-on-the-hdmi-port).
 
 ### A TV on the HDMI port
 
-Connect a TV or monitor to the HDMI port of the Miniloong Pocket 1, and the
-picture and the sound move to it. That works in the launcher and in the middle of
-a game. When you pull the cable, both come back. **HDMI Output** sets what you see
-while a TV is connected:
+Connect a TV or monitor to the HDMI port, and the picture and the sound move to
+it. That works in the launcher and in the middle of a game. When you pull the
+cable, both come back. **HDMI Output** sets what you see while a TV is connected:
 
 - **TV** - the picture is on the TV and the device's own screen is off. This is the
   default.
@@ -117,8 +112,6 @@ when you connected the TV, it can run slowly there. Quit the game and start it
 again.
 
 ## Lighting
-
-Miniloong Pocket 1 only.
 
 ![The Lighting settings page: Enable on, Mode set to Breath, a green Color swatch, Brightness 5, and Speed 5](/settings-lighting.png)
 
@@ -266,10 +259,9 @@ SSH is part of xylem. It is off by default and uses keys only, with no password.
 1. Copy your public key as a file named `authorized_keys` to the top of the
    **LEAF** drive.
 2. Restart the device. The file is read once and then removed.
-3. Connect over Wi-Fi with `ssh root@<address>` (the address is on
-   **Settings > Wi-Fi** and **Menu > Info > Device**), or over a USB cable with
-   `ssh root@10.61.0.1` on the Miniloong Pocket 1 or `ssh root@10.60.0.1` on the
-   RG DS Plus.
+3. Connect over Wi-Fi with `ssh root@<address>` (the address is on **Settings >
+   Wi-Fi** and **Menu > Info > Device**), or over a USB cable with `ssh
+   root@10.61.0.1`.
 
 To change SSH or network settings from a computer, create `xylem-setup.txt` at
 the top of **LEAF** with one setting per line:

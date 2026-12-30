@@ -13,8 +13,7 @@ RetroArch app tile. Turn on rewind in a Mega Drive game and the next Game Boy ga
 starts with rewind on. Core options, input remaps, and overrides are stored
 separately.
 
-The file is `.umrk/mlp1/retroarch/retroarch.cfg` on your primary SD card (or
-`.umrk/rgdsplus/retroarch/retroarch.cfg` on an RG DS Plus).
+The file is `.umrk/mlp1/retroarch/retroarch.cfg` on your primary SD card.
 
 ## When your changes are saved
 
@@ -76,8 +75,7 @@ The setting now applies to every game on that core. **Save Game Overrides** and
 **Save Content Directory Overrides** in the same menu do the same for one game or
 one folder, and **Remove Core Overrides** deletes the one in use. Override files are
 kept on your primary card under
-`.umrk/mlp1/retroarch/.config/retroarch/config/<Core Name>/` (use `rgdsplus`
-instead of `mlp1` on an RG DS Plus).
+`.umrk/mlp1/retroarch/.config/retroarch/config/<Core Name>/`.
 
 While an override is loaded, RetroArch stops saving the shared configuration on
 exit, so other settings you change on that core won't persist. Make your ordinary
@@ -90,8 +88,7 @@ from its **Configuration File** menu. Leaf supports one configuration and hides
 that menu. Core, folder, and game overrides still work.
 
 An alternate config on your card under `.umrk/mlp1/retroarch/.config/retroarch/`
-(or `rgdsplus` on an RG DS Plus) is ignored. Copy values across by hand if you
-need them.
+is ignored. Copy values across by hand if you need them.
 
 ## Reset the RetroArch config
 

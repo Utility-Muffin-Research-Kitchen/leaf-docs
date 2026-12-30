@@ -4,10 +4,10 @@ description: How Leaf is put together - xylem under it, the launcher's component
 ---
 
 Leaf is a launcher that runs on xylem, a small Linux of its own, from the SD card
-of a Miniloong Pocket 1 or an Anbernic RG DS Plus. This page covers how the two
-fit together, the launcher's processes, and the repositories they live in.
+of a Miniloong Pocket 1. This page covers how the two fit together, the launcher's
+processes, and the repositories they live in.
 
-![Leaf's architecture as a stack: the Leaf launcher (jawakad daemon spawning jawaka-launcher, jawaka-menu, jawaka-osd and jawaka-ledd, all built on Catastrophe) sits on leaf-xylem-session, which sits on xylem (Weston, the kernel and drivers, PulseAudio, Wi-Fi and Bluetooth, updates in two root slots) running on the Miniloong Pocket 1 or the RG DS Plus](/architecture.svg)
+![Leaf's architecture as a stack: the Leaf launcher (jawakad daemon spawning jawaka-launcher, jawaka-menu, jawaka-osd and jawaka-ledd, all built on Catastrophe) sits on leaf-xylem-session, which sits on xylem (Weston, the kernel and drivers, PulseAudio, Wi-Fi and Bluetooth, updates in two root slots) running on the Miniloong Pocket 1](/architecture.svg)
 
 ## xylem underneath
 
@@ -49,11 +49,11 @@ The launcher itself is several cooperating processes:
   sleep and wake, platform actions, performance profiles, and coordination with
   the in-game menu. It also reads the built-in controls and passes them on to
   games and apps as one virtual pad, the **Leaf Gamepad**, which is the same on
-  both devices.
+  every board.
 - **`jawaka-launcher`** - the on-screen launcher UI.
 - **`jawaka-menu`** - the main menu and the in-game menu.
 - **`jawaka-osd`** - on-screen overlays (volume, brightness).
-- **`jawaka-ledd`** - the RGB ring around the stick on the Miniloong Pocket 1.
+- **`jawaka-ledd`** - the RGB ring around the stick.
 
 The daemon is the normal entry point and spawns the UI binaries. The daemon and
 the UI talk over a local IPC socket, used for things like performance changes
@@ -93,7 +93,7 @@ independent repo with its own build.
 
 | Repo | Role |
 |---|---|
-| **Leaf** | Release zips and update files for both devices, and the cross-repo build. It calls each repo's own build and package targets, assembles the card's payload, and stages it to a device over SSH |
+| **Leaf** | Release zips and update files, and the cross-repo build. It calls each repo's own build and package targets, assembles the card's payload, and stages it to a device over SSH |
 | **xylem** | The operating system under Leaf: a Buildroot tree for the RK356x handhelds, with its card images and update files |
 | **xylem-toolchain** | The Docker image Leaf and its apps are cross-compiled with, built from xylem's own toolchain |
 | **Jawaka** | The launcher stack - `jawakad` daemon + launcher + menu + OSD. Depends on Catastrophe |

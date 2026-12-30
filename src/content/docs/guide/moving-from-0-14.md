@@ -63,13 +63,8 @@ These are in hidden folders. Show hidden files first: in Finder press
 **Command-Shift-Period**, in File Explorer turn on
 **View > Show > Hidden items**.
 
-**PSP:** copy `SAVEDATA` and `PPSSPP_STATE` from this folder on the old card:
-
-```text
-.userdata/mlp1/ppsspp/config/ppsspp/PSP/
-```
-
-to this one on the new card. On an RG DS Plus, use `rgdsplus` instead of `mlp1`:
+**PSP:** copy `SAVEDATA` and `PPSSPP_STATE` from this folder on the old card to the
+same folder on the new one:
 
 ```text
 .userdata/mlp1/ppsspp/config/ppsspp/PSP/
@@ -78,10 +73,10 @@ to this one on the new card. On an RG DS Plus, use `rgdsplus` instead of `mlp1`:
 Copy only those two folders. The others hold settings of the old card.
 
 **PICO-8:** if you use [native PICO-8](/guide/pico-8/), copy everything except
-`config.txt` from `.userdata/mlp1/pico8/` on the old card to the same folder on the
-new one. On an RG DS Plus, that's `.userdata/rgdsplus/pico8/`. Make the folder if it
-isn't there. `config.txt` holds paths of the old system, and PICO-8 makes a new one.
-Then install **PICO-8 for Leaf** from Pak Rat again.
+`config.txt` from `.userdata/mlp1/pico8/` on the old card to the same folder on
+the new one. Make the folder if it isn't there. `config.txt` holds paths of the
+old system, and PICO-8 makes a new one. Then install **PICO-8 for Leaf** from Pak
+Rat again.
 
 ## 4. Bring your Nintendo DS saves
 
@@ -131,8 +126,8 @@ arqN64. Copy the game's `.srm` file from `Saves/Mupen64Plus-Next/` to
 
 ## What else is different
 
-- **Exit to Stock** is gone. On a Miniloong Pocket 1, take the card out and turn
-  the device on to use the stock firmware.
+- **Exit to Stock** is gone. Take the card out and turn the device on to use the
+  stock firmware.
 - SSH works with a key, without a password. See
   [SSH](/guide/settings/#ssh).
 - The second card can be exFAT.

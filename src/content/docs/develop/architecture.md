@@ -88,7 +88,8 @@ Flycast and YabaSanshiro as alternates. Leaf's zip carries all of them. Pak Rat,
 
 Leaf is split across several repositories in the
 [Utility-Muffin-Research-Kitchen](https://github.com/Utility-Muffin-Research-Kitchen)
-organization. Each is an independent repo with its own build.
+organization, and two in Helaas's account, which the table links to. Each is an
+independent repo with its own build.
 
 | Repo | Role |
 |---|---|
@@ -104,15 +105,19 @@ organization. Each is an independent repo with its own build.
 | **DSperate-pak** | DSperate, Leaf's default Nintendo DS emulator |
 | **Fun-Drastic-standalone** | Fun DraStic by tenlevels, a second Nintendo DS emulator; its source is mirrored in **Fun-Drastic-src** |
 | **PPSSPP-spruce** | PPSSPP for PSP |
+| **[Flycastrophe](https://github.com/Helaas/Flycastrophe)** | The Flycastrophe core, Leaf's default for Dreamcast, Atomiswave and Naomi |
 | **Flycast-standalone** | Standalone Flycast for Dreamcast, Atomiswave and Naomi |
 | **Yabasanshiro-standalone** | Standalone YabaSanshiro for Saturn, including corresponding-source publication |
 | **Yabadabadoo-pak** | The Yabadabadoo Saturn core, Leaf's default for Saturn |
+| **leaf-recorder** | The game recorder that [Recording](/guide/recording/) uses |
 | **CentralScrutinizer** | Network file/ROM manager - a web UI served from the device (a bundled app) |
 | **Thing-File** | The File Explorer app (a `.pak`) |
 | **Fugazi** | The Fugazi live CRT-shader tuner app (a `.pak`) |
 | **joes-calibrage** | Joe's Calibrage, the analog-stick calibration app (a `.pak`) |
 | **PortMaster-xylem** | PortMaster for Leaf, installed from Pak Rat |
 | **DiscoBoy** | The Disco Boy music player, installed from Pak Rat |
+| **VideoFromHell** | The Video From Hell video player, installed from Pak Rat |
+| **[SDLReader-brick](https://github.com/Helaas/SDLReader-brick)** | The SDLReader document reader, installed from Pak Rat |
 | **Nimbus** | The Nimbus weather app, installed from Pak Rat |
 | **Leaf-Itchio-Pak** | The Itch.io client, installed from Pak Rat |
 | **Leaf-Syncthing-Pak** | Syncthing, installed from Pak Rat |
@@ -125,5 +130,5 @@ organization. Each is an independent repo with its own build.
 
 Leaf 0.14, for the Miniloong Pocket 1's stock firmware, is built from Leaf's
 `release/0.14` branch. It also uses **mlp1-toolchain**,
-**miniloong-launcher-switcher**, **miniloong-adb-keeper**, **ssh-server**,
-**PortMaster-mlp1** and **VideoFromHell**, which Leaf 1.x doesn't.
+**miniloong-launcher-switcher**, **miniloong-adb-keeper**, **ssh-server** and
+**PortMaster-mlp1**, which Leaf 1.x doesn't.

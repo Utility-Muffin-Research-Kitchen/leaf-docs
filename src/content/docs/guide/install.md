@@ -15,7 +15,7 @@ write xylem to the card, start the device once, and copy Leaf onto the card.
 - A computer with a card reader.
 - A program to write the card:
   [Raspberry Pi Imager](https://www.raspberrypi.com/software/) on Windows, Mac or
-  Linux. [macUSB](https://github.com/Kruszoneq/macUSB) on a Mac and
+  Linux. [macUSB](https://www.macusb.app/) 2.6 or later on a Mac and
   [Rufus](https://rufus.ie/) on Windows work too.
 - Two downloads for your device:
 

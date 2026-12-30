@@ -65,6 +65,6 @@ off to save space: the original is then deleted once its MP4 is complete.
 ## Leaf says it can't record
 
 - **This needs a newer xylem** - update the system in
-  **System > Actions > System Update**. See [Updating](/guide/updating/).
+  **Menu > Actions > System Update**. See [Updating](/guide/updating/).
 - **Your SD card is full** - delete or move some files. A recording that fills
   the card stops by itself, and what it has is saved.

@@ -61,8 +61,6 @@ replace the stick.
 - **Calibrate** - roll the stick around the edge a few times, then press **A** to
   save. There's no centering step: the device re-centers the stick every time it
   starts.
-- **Center Stick** - re-centers the stick until the next restart. Use it if the dot
-  in **Test Stick** sits off center after you let go.
 - **View Values** - shows the saved profile, or the default if you haven't
   calibrated.
 - **Restore Backup** - goes back to the factory calibration, which Joe's Calibrage

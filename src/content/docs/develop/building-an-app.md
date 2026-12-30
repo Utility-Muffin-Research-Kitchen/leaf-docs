@@ -72,6 +72,15 @@ Write durable data under the `*_PATH` roots Leaf provides, never inside the pak:
 an app store update replaces the pak directory. The example's `pak/` folder has a
 working copy.
 
+An app can have a settings screen of its own, opened with **X** in **Apps**. Name
+its script in `pak.json`:
+
+```json
+  "settings": "settings.sh",
+```
+
+**A** still runs `launch.sh`. The path is relative to the pak.
+
 ## The box model
 
 Every Leaf screen has the same three parts: a title band, a content area, and an
@@ -262,6 +271,10 @@ make mac        # or: make linux / make windows / make native
 ./build/mac/leaf-app/leaf-app
 ```
 
-Build for the device with the MLP1 toolchain, the same way the launcher is built.
-Then package the binary with a `pak.json` and `launch.sh` as shown above and copy
-the `.pak` into the device's `Apps` folder.
+Build for the device in the `xylem-toolchain` Docker image, which
+[Building from source](/develop/building/#set-up) sets up. Then package the binary
+with a `pak.json` and `launch.sh` as shown above, copy the `.pak` into `Apps/mlp1/`
+on the SD card, and choose **Menu > Actions > Rescan Library**.
+
+In a Pak Rat catalog, the package's platform is `mlp1-xylem`. The one in `pak.json`
+stays `mlp1`.

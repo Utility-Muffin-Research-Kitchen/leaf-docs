@@ -163,9 +163,9 @@ Every declared file path is relative to the pak root and must:
 - exist as a regular file;
 - be executable when it is a standalone `path` core or a `frontend`.
 
-Don't store an SD-card mount point in a manifest. The same card can mount at
-`/mnt/sdcard` or `/media/sdcard1` after a reboot, and Leaf resolves pak-relative
-paths against the pak's current location.
+Don't store an SD-card mount point in a manifest. A card is at `/mnt/sdcard` in the
+main slot and at `/roms` in the second one, and Leaf resolves pak-relative paths
+against the pak's current location.
 
 ## Merge ownership
 
@@ -187,9 +187,9 @@ shown on the installed pak's Pak Rat detail page.
 
 A package that declares `provides` belongs in the storefront's `content[]`
 lane, even when it is a hybrid with `launch.sh`. Its `pakrat.json` uses
-`"kind": "content"`, targets a concrete platform, and gates every published
-version with `min_leaf_version`. The same id must never appear in both
-`apps[]` and `content[]`.
+`"kind": "content"`, targets the platform `mlp1-xylem`, and gates every published
+version with `min_leaf_version`. The `platform` in the pak's own `pak.json` stays
+`mlp1`. The same id must never appear in both `apps[]` and `content[]`.
 
 Use the
 [ScummVM-pak repository](https://github.com/Utility-Muffin-Research-Kitchen/ScummVM-pak)

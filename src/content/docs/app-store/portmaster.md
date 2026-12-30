@@ -23,9 +23,10 @@ the **Apps** tab.
 
 ## Opening PortMaster
 
-Select **PortMaster** in **Apps** and press **A** to open it directly. You
-don't need a separate setup or runtime downloads. Python, 32-bit ARM support,
-and `box86` are built in.
+Select **PortMaster** in **Apps** and press **A** to open it directly. There's no
+separate setup: Python, 32-bit ARM support, and `box86` are built in. Some ports
+need a runtime, such as Godot or Mono, which PortMaster downloads when you install
+the port.
 
 ## PortMaster Settings
 
@@ -43,4 +44,9 @@ Select **PortMaster** in **Apps** and press **X** (**Settings**) to open
 
 To install ports yourself, copy the `.zip` or `.squashfs` packages into
 `Roms/PORTS/autoinstall/`. They install automatically the next time you open
-PortMaster.
+PortMaster. With two SD cards, use the card set as **Default Install Card** in
+**PortMaster Settings**: PortMaster doesn't look in the folder on the other one.
+
+If you copy a port that's already unpacked, put its `.sh` file and its game folder
+side by side in `Roms/PORTS/`. If it doesn't show up, choose **Repair Manual Port
+Drops** in **PortMaster Settings**.

@@ -47,6 +47,9 @@ Click the analog stick for pocket mode. A padlock flashes, the screen powers
 off, and buttons stop responding, while the music keeps playing. Click the stick
 again to wake it and unlock.
 
+The music also goes on when **Auto Sleep** or a tap on the power button turns the
+screen off. The device can sleep again once you pause or the queue ends.
+
 ## Controls
 
 | Button | Action |

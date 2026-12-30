@@ -44,8 +44,9 @@ your folders back after Leaf has started once.
 
 ## The device freezes
 
-Hold the power button until the device turns off, about six seconds. On the next
-start Leaf checks the card and repairs it if it needs to.
+Hold the power button until the device turns off. That takes 10 seconds, or the time
+you chose in **Settings > System > Force Off Hold**. On the next start Leaf checks the
+card and repairs it if it needs to.
 
 ## Leaf doesn't start
 

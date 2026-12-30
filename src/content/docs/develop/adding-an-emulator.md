@@ -147,7 +147,8 @@ menu, save states, and Game Switcher if your pak ships its own RetroArch build
 and declares it as the core's `frontend`. Leaf then runs your build in place of
 its own, with the same command line and the same generated configuration, and
 treats the game as an ordinary RetroArch game.
-[Yabadabadoo](/app-store/yabadabadoo/) does this for its 32-bit Saturn core.
+[Yabadabadoo-pak](https://github.com/Utility-Muffin-Research-Kitchen/Yabadabadoo-pak)
+does this for its 32-bit Saturn core.
 
 ```json
 {
@@ -207,13 +208,12 @@ hold and resuming after power-off, and **MENU** hotkeys. If it doesn't answer,
 **MENU** opens RetroArch's own menu instead and those features stay off for that
 game.
 
-Some things don't come with it:
+[Recording](/guide/recording/) works either way, because Leaf records the screen and
+the sound itself.
 
-- Leaf doesn't ask a frontend to record or to switch to Bluetooth audio, so
-  don't depend on either.
-- Settings a player changes in your RetroArch are saved back to Leaf's shared
-  RetroArch settings only when its version matches the RetroArch Leaf ships.
-  Build the same upstream version if you want them kept.
+Settings a player changes in your RetroArch are saved back to Leaf's shared
+RetroArch settings only when its version matches the RetroArch Leaf ships. Build
+the same upstream version if you want them kept.
 
 ## Add a core to an existing system
 

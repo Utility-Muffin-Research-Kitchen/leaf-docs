@@ -226,8 +226,10 @@ overlays, screen layouts and presentation. You can read
 the front end uses the PolyForm Noncommercial 1.0.0 license.
 
 - **MENU** opens Fun DraStic's own menu.
-- The menu follows your Leaf language when that's Spanish or Chinese, and is in
-  English otherwise, thanks to [AlexL](https://github.com/dapass5).
+- Hold **L2** to blow into the microphone.
+- The menu follows your Leaf language when that's Spanish, Korean or Chinese, and is
+  in English otherwise, thanks to [AlexL](https://github.com/dapass5) and, for
+  Korean, [cumasterns-cpu](https://github.com/cumasterns-cpu).
 - The **Cheats** page lists the cheats in Fun DraStic's bundled database for the
   game you're playing.
 - In-game saves live in `Saves/NDS/`.

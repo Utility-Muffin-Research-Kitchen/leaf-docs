@@ -109,6 +109,10 @@ emulator. To go on with a game, press **X** on it, choose **Core**, and pick
 **Mupen64Plus Standalone**. It finds its saves in `Saves/N64/` and its save states
 in `States/Mupen64Plus Standalone/`, which you copied in step 2.
 
+If you played a game in **Mupen64Plus Next** on the old card, you can go on in
+arqN64. Copy the game's `.srm` file from `Saves/Mupen64Plus-Next/` to
+`Saves/arqN64/` on the new card, before you start the game there.
+
 ## What else is different
 
 - **Exit to Stock** is gone. On a Miniloong Pocket 1, take the card out and turn

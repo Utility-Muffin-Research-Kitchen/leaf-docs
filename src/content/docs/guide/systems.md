@@ -89,6 +89,10 @@ made a save instead of moving files between them. arqN64 uses `Saves/arqN64/` an
 `States/arqN64/`. Mupen64Plus Standalone uses `Saves/N64/` and
 `States/Mupen64Plus Standalone/`.
 
+Mupen64Plus Next is the exception. Its `.srm` saves are the same as arqN64's, so
+you can copy them between `Saves/Mupen64Plus-Next/` and `Saves/arqN64/`. Save
+states don't move.
+
 ### arqN64 controls
 
 | Handheld | Nintendo 64 |

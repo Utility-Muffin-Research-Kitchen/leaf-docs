@@ -55,9 +55,9 @@ Only versions that run on your xylem are listed. xylem itself isn't taken back.
 ## Update from a computer
 
 This is also how you update a card from one of the xylem betas. On a Miniloong
-Pocket 1, a card made with beta 1 or 1.1 can't use the `.xup` file. Instead,
-[write the new xylem image over it](/guide/recovery/#write-xylem-again), which
-keeps your games and saves, and then copy the Leaf ZIP.
+Pocket 1, a card made with beta 1 or 1.1 can't use the `.xup` file. Copy your
+files off it, [write the new xylem image over it](/guide/recovery/#write-xylem-again),
+and then copy the Leaf ZIP.
 
 1. Download `Leaf-<version>-xylem-mlp1.zip` or
    `Leaf-<version>-xylem-rgdsplus.zip` from the

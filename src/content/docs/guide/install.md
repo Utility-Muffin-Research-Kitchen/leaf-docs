@@ -9,11 +9,14 @@ write xylem to the card, start the device once, and copy Leaf onto the card.
 ## What you need
 
 - A Miniloong Pocket 1 or an Anbernic RG DS Plus.
-- A microSD card of 16 GB or more. Writing xylem erases it, so use a new card
-  or back up what's on it. A card that already ran xylem
-  [keeps its games and its Leaf](/guide/recovery/#write-xylem-again).
+- A microSD card of 16 GB or more. Writing xylem can erase everything on it, so
+  use a new card or copy your files off it first. For a card that already ran
+  xylem, see [Write xylem again](/guide/recovery/#write-xylem-again).
 - A computer with a card reader.
-- [balenaEtcher](https://etcher.balena.io/), to write the card.
+- A program to write the card:
+  [Raspberry Pi Imager](https://www.raspberrypi.com/software/) on Windows, Mac or
+  Linux. [macUSB](https://github.com/Kruszoneq/macUSB) on a Mac and
+  [Rufus](https://rufus.ie/) on Windows work too.
 - Two downloads for your device:
 
   | Device | xylem | Leaf |
@@ -35,8 +38,10 @@ system. Keep that card, and use another one for Leaf.
 
 ## Steps
 
-1. Write the xylem image to the card with balenaEtcher. You don't have to unpack
-   it first. If your computer then offers to format the card, say no.
+1. Write the xylem image to the card. In Raspberry Pi Imager, choose **Use
+   custom** and pick the `.img.xz` file. You don't have to unpack it first. macUSB
+   needs the unpacked `.img`, under **Tools > Write a Raw Image to a Drive**. If
+   your computer then offers to format the card, say no.
 2. Put the card in the device, in the slot the device starts from, and turn it
    on. On the Miniloong Pocket 1 that's the main slot, on the RG DS Plus the slot
    its own card came in.
@@ -70,12 +75,12 @@ This is about the Miniloong Pocket 1, which has stock firmware built in.
 
 - Check that the card is in the main slot.
 - Take the card out, run the stock **system update**, and try again.
-- Write the card again with balenaEtcher.
+- Write the card again.
 
 ## The screen stays black
 
-Write the card again with balenaEtcher, and try another card if you have one. If
-that doesn't help, ask in the [Leaf Discord](https://discord.gg/q5F7cZ7KRp).
+Write the card again, and try another card if you have one. If that doesn't help,
+ask in the [Leaf Discord](https://discord.gg/q5F7cZ7KRp).
 
 ## It keeps saying Leaf isn't installed
 

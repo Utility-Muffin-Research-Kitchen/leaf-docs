@@ -3,9 +3,9 @@ title: Moving from Leaf 0.14
 description: Start with a new Leaf 1.0 card and bring your games, box art and saves across from your Leaf 0.14 card.
 ---
 
-Leaf 0.14 gets no more updates, and Leaf 1.0 starts with a new card. You copy your games and saves over, and leave
-the settings of the old Leaf behind. Your old card isn't changed, so you can put
-it back in at any time.
+Leaf 0.14 gets no more updates, and Leaf 1.0 starts with a new card. You copy
+your games and saves over, and leave the settings of the old Leaf behind. Your
+old card isn't changed, so you can put it back in at any time.
 
 :::caution[Save in your DS, Dreamcast and Saturn games first]
 These systems have a new emulator in Leaf 1.0, and it can't load the save states

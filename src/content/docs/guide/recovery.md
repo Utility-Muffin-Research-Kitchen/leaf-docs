@@ -24,16 +24,19 @@ games, saves and settings stay.
 
 ## Write xylem again
 
-Writing xylem to a card that already ran it keeps the **LEAF** drive, with your
-games, saves, settings and Leaf. Copy these off the drive first anyway, hidden
-folders too, in case something goes wrong:
+xylem tries to keep the **LEAF** drive of a card that already ran it, with your
+games, saves, settings and Leaf. Don't count on it: some programs, such as Rufus,
+wipe the card before they write. Copy these off the drive first, hidden folders
+too:
 
 - your own folders, such as `Roms/`, `Saves/`, `States/`, `BIOS/` and `Images/`
 - `.userdata/` - PSP saves and app settings
 - `.umrk/` - favorites, recents, playtime and per-game settings
 
-Then follow [Install Leaf](/guide/install/). The Leaf on the card starts by
-itself, so you only need the ZIP for a newer one.
+Then follow [Install Leaf](/guide/install/). If the **LEAF** drive was kept, the
+Leaf on it starts by itself, and you only need the ZIP for a newer one. If it
+wasn't, install Leaf from the ZIP, and copy your folders back after Leaf has
+started once.
 
 To start over instead, delete everything on the **LEAF** drive, hidden folders
 too, before you write xylem. Install Leaf from its ZIP as on a new card, and copy

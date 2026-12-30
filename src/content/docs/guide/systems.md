@@ -262,7 +262,7 @@ it shows a screen asking for one.
 Some games glitch, run slowly, or don't start in Yabadabadoo; its
 [upstream release notes](https://github.com/ProRapSuperstarOriginalMaster/Yabadabadoo/releases)
 list games known to have problems. **YabaSanshiro Standalone**, by
-[devMiyax](https://github.com/devmiyax/yabause), is available under **Core** for
+[devMiyax](https://github.com/devmiyax), is available under **Core** for
 those games. It's offered for directly launched `.ccd`, `.chd`, `.cue`, `.iso`,
 and `.mds` games; `.m3u` playlists and `.zip` files always run in Yabadabadoo.
 

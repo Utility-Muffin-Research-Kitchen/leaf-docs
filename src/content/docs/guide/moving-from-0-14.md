@@ -3,7 +3,7 @@ title: Moving from Leaf 0.14
 description: Start with a new Leaf 1.0 card and bring your games, box art and saves across from your Leaf 0.14 card.
 ---
 
-Leaf 1.0 starts with a new card. You copy your games and saves over, and leave
+Leaf 0.14 gets no more updates, and Leaf 1.0 starts with a new card. You copy your games and saves over, and leave
 the settings of the old Leaf behind. Your old card isn't changed, so you can put
 it back in at any time.
 
@@ -57,13 +57,13 @@ card afterwards.
 **A second SD card** needs no copying. Put it in the second slot as it is, and
 install the ports on it again too.
 
-## 3. Bring your PSP saves
+## 3. Bring your PSP and PICO-8 saves
 
-PPSSPP keeps its saves in a hidden folder. Show hidden files first: in Finder
-press **Command-Shift-Period**, in File Explorer turn on
+These are in hidden folders. Show hidden files first: in Finder press
+**Command-Shift-Period**, in File Explorer turn on
 **View > Show > Hidden items**.
 
-Copy `SAVEDATA` and `PPSSPP_STATE` from this folder on the old card:
+**PSP:** copy `SAVEDATA` and `PPSSPP_STATE` from this folder on the old card:
 
 ```text
 .userdata/mlp1/ppsspp/config/ppsspp/PSP/
@@ -76,6 +76,12 @@ to this one on the new card. On an RG DS Plus, use `rgdsplus` instead of `mlp1`:
 ```
 
 Copy only those two folders. The others hold settings of the old card.
+
+**PICO-8:** if you use [native PICO-8](/guide/pico-8/), copy everything except
+`config.txt` from `.userdata/mlp1/pico8/` on the old card to the same folder on the
+new one. On an RG DS Plus, that's `.userdata/rgdsplus/pico8/`. Make the folder if it
+isn't there. `config.txt` holds paths of the old system, and PICO-8 makes a new one.
+Then install **PICO-8 for Leaf** from Pak Rat again.
 
 ## 4. Bring your Nintendo DS saves
 

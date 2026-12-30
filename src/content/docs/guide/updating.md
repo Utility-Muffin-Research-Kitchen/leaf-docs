@@ -8,8 +8,9 @@ Leaf picks versions that belong together, so there is one update to install at a
 time.
 
 :::note[Coming from Leaf 0.14 or older?]
-**System Update** can't take you to Leaf 1.0. It says the release **requires a
-newer updater**. Leaf 1.0 starts with a new card, so follow
+Leaf 0.14 gets no more updates, and its **System Update** can't take you to Leaf
+1.0. It says the release **requires a newer updater**. Leaf 1.0 starts with a new
+card, so follow
 [Moving from Leaf 0.14](/guide/moving-from-0-14/) instead.
 :::
 

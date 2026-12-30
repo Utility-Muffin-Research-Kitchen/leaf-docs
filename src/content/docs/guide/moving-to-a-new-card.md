@@ -95,11 +95,12 @@ back in at any time. If something doesn't come across, ask in the
 ## Starting fresh, but keeping your saves
 
 If you're moving to clear out settings, leave `.umrk/` and `.userdata/` behind -
-but copy your PSP folder back, or your PSP saves and states stay behind. On an
-RG DS Plus, use `rgdsplus` instead of `mlp1`:
+but copy these folders back, or your PSP and native PICO-8 saves stay behind. On
+an RG DS Plus, use `rgdsplus` instead of `mlp1`:
 
 ```text
 .userdata/mlp1/ppsspp/           PSP memory stick, saves, and states
+.userdata/mlp1/pico8/            native PICO-8 progress and settings
 ```
 
 Starting fresh this way costs you your favorites, recents, playtime, per-game

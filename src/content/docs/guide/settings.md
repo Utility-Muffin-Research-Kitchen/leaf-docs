@@ -55,7 +55,7 @@ tabs, **Actions** and **Info**, are covered under
 
 ## Display & Sound
 
-![The Display & Sound settings page: a Brightness slider, a Color Temperature slider on Neutral, Refresh Rate set to 100 Hz, Black Frame Insertion reading "On (50 fps)", a Volume slider, Audio Output on Speaker, and a Test Sound row](/settings-display.png)
+![The Display & Sound settings page: a Brightness slider, a Color Temperature slider on Neutral, Refresh Rate set to 100 Hz, Black Frame Insertion reading "On (50 fps)", a Volume slider, Audio Output on Speaker, a Test Sound row, and HDMI Output on TV](/settings-display.png)
 
 - **Brightness** - screen backlight level.
 - **Color Temperature** - makes the screen warmer or cooler, from **4000 K**,
@@ -85,9 +85,10 @@ tabs, **Actions** and **Info**, are covered under
 - **Audio Output** - where the sound goes: **Speaker**, **Headphones** in the jack,
   a connected **Bluetooth** device, a **TV**, or **USB-C** for USB-C headphones and
   USB sound cards. Use the left and right buttons to switch. When you plug
-  something in, the sound moves to it by itself. On an RG DS Plus, plug USB-C
-  headphones into the port marked OTG. The Miniloong Pocket 1 doesn't support
-  them.
+  something in, the sound moves to it by itself. On a Miniloong Pocket 1, plug USB-C
+  headphones into the top USB-C port. That's also the port for a computer, so
+  unplug them before you copy games over USB or use ADB with a cable. On an RG DS
+  Plus, use the port marked OTG.
 - **Volume** - system volume. The hardware volume keys change it too and show an
   on-screen overlay. A TV has a volume of its own.
 - **Test Sound** - plays a short clip on the current output.

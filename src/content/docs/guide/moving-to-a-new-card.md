@@ -88,6 +88,10 @@ You land in Leaf with your games, box art, saves, save states, favorites,
 recents, playtime, and per-game settings as they were. Everything reconnects as
 long as your `Roms/` folders and filenames are unchanged.
 
+Join your Wi-Fi network, pair your Bluetooth devices and turn on
+[SSH](/guide/settings/#ssh) again. The old card keeps those outside the **LEAF**
+drive, so they don't come across.
+
 Keep the old card until you're happy. Nothing here changes it, so you can put it
 back in at any time. If something doesn't come across, ask in the
 [Leaf Discord](https://discord.gg/q5F7cZ7KRp) before you erase it.

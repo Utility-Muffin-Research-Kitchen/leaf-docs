@@ -3,21 +3,37 @@ title: Moving from Leaf 0.14
 description: Start with a new Leaf 1.0 card and bring your games, box art and saves across from your Leaf 0.14 card.
 ---
 
-Leaf 0.14 gets no more updates, and Leaf 1.0 starts with a new card. You copy
-your games and saves over, and leave the settings of the old Leaf behind. Your
-old card isn't changed, so you can put it back in at any time.
+Leaf 0.14 gets no more updates, and Leaf 1.0 starts with a new card. Your games
+and saves come along, and the settings of the old Leaf stay behind. Your old card
+isn't changed, so you can put it back in at any time.
 
-[New Card](/app-store/new-card/) can do this for you on the device, without a
-computer. It's an app for Leaf 0.14 that makes the new card in the second slot and
-brings your files and saves over. You still choose the old emulator for a Saturn or
-Nintendo 64 game yourself, as in steps 6 and 7. To do everything by hand, follow the
-steps below.
+There are two ways to move. The New Card app does it on your device, and you don't
+need a computer. You can also do it by hand with a computer, starting at
+[step 1](#1-make-the-new-card).
 
 :::caution[Save in your DS, Dreamcast and Saturn games first]
 These systems have a new emulator in Leaf 1.0, and it can't load the save states
 of the old one. Open each game you're playing from a state, and save inside the
 game.
 :::
+
+## Move with the New Card app
+
+[New Card](/app-store/new-card/) is an app for Leaf 0.14. It downloads Leaf 1.0,
+makes the new card in the second slot, and copies your games and saves to it. You
+need a card of 16 GB or more, your charger and Wi-Fi. Everything on the new card gets
+erased.
+
+1. On Leaf 0.14, install **New Card** from
+   [Pak Rat](/app-store/introduction/#installing-an-app).
+2. Put the new card in the second slot and connect the charger.
+3. Open **New Card** from **Apps** and
+   [follow its steps](/app-store/new-card/#make-your-card).
+
+You can then skip steps 1 to 5 below. For a Saturn or Nintendo 64 game you want to go
+on with, you still choose the old emulator yourself, as in steps 6 and 7. New Card
+doesn't move ports, apps, settings and accounts. To bring the saves of your ports,
+see [step 2](#2-copy-your-folders).
 
 ## 1. Make the new card
 

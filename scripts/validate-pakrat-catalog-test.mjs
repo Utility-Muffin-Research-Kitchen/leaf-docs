@@ -10,6 +10,11 @@ import { fileURLToPath } from 'node:url';
 const validator = new URL('./validate-pakrat-catalog.mjs', import.meta.url);
 const catalogPath = new URL('../public/pakrat/v1/storefront.json', import.meta.url);
 const source = JSON.parse(await readFile(catalogPath, 'utf8'));
+// The cases below build on entries with one package. The live catalog also has
+// entries that hold a stock and a xylem package; keep only the first of each.
+for (const entry of [...source.apps, ...(source.content ?? [])]) {
+  entry.packages.splice(1);
+}
 // The app and content cases count artifacts, so they start from the live
 // catalog without its themes lane; the theme cases below set their own.
 delete source.themes;

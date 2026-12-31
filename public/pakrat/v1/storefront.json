@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "product": "pak-rat",
-  "catalog_revision": "prod-20261231T000811Z",
-  "generated_at": "2026-12-31T00:08:11Z",
+  "catalog_revision": "prod-20261231T104430Z",
+  "generated_at": "2026-12-31T10:44:30Z",
   "apps": [
     {
       "id": "org.umrk.itchio",
@@ -765,6 +765,48 @@
                 "size": 455511,
                 "installed_size": 966242,
                 "sha256": "164bf0befefcddc36293365987cab762e4e6c137825b7d559b54d9bc3f920503"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "org.umrk.newcard",
+      "name": "New Card",
+      "summary": "Make a Leaf 1.0 card in your second slot, with your games and saves on it.",
+      "description": "Makes a card with Leaf 1.0 in the second slot of your Miniloong Pocket 1, without a computer. New Card erases the card you put there, sets it up, and copies your games, saves, artwork and BIOS files to it. Then you swap the cards. Your old card keeps everything it has, so you can always go back to it.",
+      "author": "Utility Muffin Research Kitchen",
+      "repo_url": "https://github.com/Utility-Muffin-Research-Kitchen/Leaf-New-Card-Pak",
+      "categories": [
+        "tools"
+      ],
+      "version": "0.1.0",
+      "packages": [
+        {
+          "platform": "mlp1",
+          "runtime": "leaf",
+          "version": "0.1.0",
+          "install_name": "NewCard.pak",
+          "runtime_manifest_path": "pak.json",
+          "artifact": {
+            "url": "https://github.com/Utility-Muffin-Research-Kitchen/Leaf-New-Card-Pak/releases/download/v0.1.0/NewCard.pak.zip",
+            "name": "NewCard.pak.zip",
+            "archive": "zip",
+            "size": 3784483,
+            "installed_size": 7517760,
+            "sha256": "f52ee5d367b6b9aa403df3255096e6c581524ecbce15c46934e974ff8e4f015f"
+          },
+          "versions": [
+            {
+              "version": "0.1.0",
+              "artifact": {
+                "url": "https://github.com/Utility-Muffin-Research-Kitchen/Leaf-New-Card-Pak/releases/download/v0.1.0/NewCard.pak.zip",
+                "name": "NewCard.pak.zip",
+                "archive": "zip",
+                "size": 3784483,
+                "installed_size": 7517760,
+                "sha256": "f52ee5d367b6b9aa403df3255096e6c581524ecbce15c46934e974ff8e4f015f"
               }
             }
           ]

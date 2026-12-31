@@ -9,7 +9,7 @@ switcher, and per-game performance. Controls that belong to one emulator are in
 
 ## The in-game menu
 
-![Leaf's in-game menu over a dimmed, paused game: Continue, Save State, Load State, Reset, Performance, RetroArch Settings, and Save & Quit, with the highlighted save slot showing a thumbnail of that saved moment](/screenshot-ingame-menu.png)
+![Leaf's in-game menu over a dimmed, paused game: Continue, Save State, Load State, Reset, Performance, Shader, RetroArch Settings, and Save & Quit, with the highlighted save slot showing a thumbnail of that saved moment](/screenshot-ingame-menu.png)
 
 Press **MENU** while a game is running to open Leaf's in-game menu. The game pauses
 behind it.

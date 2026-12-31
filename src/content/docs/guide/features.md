@@ -95,7 +95,7 @@ into `Images/` instead. See [Box art](/guide/games/#box-art).
 
 ## Game switcher
 
-![The game switcher carousel showing recent games as cover tiles, Final Fantasy Tactics centered](/screenshot-switcher.png)
+![The game switcher carousel showing recent games as cover tiles, Contra Force centered](/screenshot-switcher.png)
 
 Press **SELECT** on the home screen, or **MENU + SELECT** in a game, to open a
 carousel of your recent games. **A** resumes the highlighted game and **Y**

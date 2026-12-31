@@ -32,7 +32,8 @@ time you turn the device on.
    Drive**. If your computer then offers to format the card, say no.
 3. Put the card in the main slot of the device, and turn it on. The screen says
    **Installing Leaf**, and after about two minutes Leaf starts. Leave the device
-   on until then.
+   on until then. If the stock firmware starts instead, leave the card in and choose
+   **Reboot** in its menu.
 
 The first start also turns the rest of the card into a drive named **LEAF**, where
 your games go. Windows shows only that drive when you put the card in a computer.
@@ -58,6 +59,8 @@ of the xylem betas needs.
 
 ## The device starts its stock firmware
 
+- Leave the card in and choose **Reboot** in the stock firmware's menu. The device
+  can miss a card when you turn it on, and then find it when it restarts.
 - Check that the card is in the main slot.
 - Take the card out, run the stock **system update**, and try again.
 - Write the card again.

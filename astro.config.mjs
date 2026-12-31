@@ -155,6 +155,7 @@ export default defineConfig({
             {
               label: 'Tools',
               items: [
+                { label: 'New Card', slug: 'app-store/new-card' },
                 { label: 'Nimbus', slug: 'app-store/nimbus' },
                 { label: 'RAOfflineProxy', slug: 'app-store/raofflineproxy' },
                 { label: 'Syncthing', slug: 'app-store/syncthing' },

@@ -33,6 +33,8 @@ library. For the apps that come with Leaf, see
 
 ## Tools
 
+- [New Card](/app-store/new-card/) - make a Leaf 1.0 card on a device that still
+  runs Leaf 0.14.
 - [Nimbus](/app-store/nimbus/) - a weather app.
 - [RAOfflineProxy](/app-store/raofflineproxy/) - earn casual RetroAchievements
   offline and send them when you reconnect.

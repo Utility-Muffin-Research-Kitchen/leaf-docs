@@ -7,6 +7,12 @@ Leaf 0.14 gets no more updates, and Leaf 1.0 starts with a new card. You copy
 your games and saves over, and leave the settings of the old Leaf behind. Your
 old card isn't changed, so you can put it back in at any time.
 
+[New Card](/app-store/new-card/) can do this for you on the device, without a
+computer. It's an app for Leaf 0.14 that makes the new card in the second slot and
+brings your files and saves over. You still choose the old emulator for a Saturn or
+Nintendo 64 game yourself, as in steps 6 and 7. To do everything by hand, follow the
+steps below.
+
 :::caution[Save in your DS, Dreamcast and Saturn games first]
 These systems have a new emulator in Leaf 1.0, and it can't load the save states
 of the old one. Open each game you're playing from a state, and save inside the

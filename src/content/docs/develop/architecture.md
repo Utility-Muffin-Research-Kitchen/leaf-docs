@@ -96,6 +96,7 @@ independent repo with its own build.
 | Repo | Role |
 |---|---|
 | **Leaf** | Release zips and update files, and the cross-repo build. It calls each repo's own build and package targets, assembles the card's payload, and stages it to a device over SSH |
+| **leaf-sources** | Source archives for each Leaf release: the game recorder, and the emulators whose licence asks for them |
 | **xylem** | The operating system under Leaf: a Buildroot tree for the RK356x handhelds, with its card images and update files |
 | **xylem-toolchain** | The Docker image Leaf and its apps are cross-compiled with, built from xylem's own toolchain |
 | **Jawaka** | The launcher stack - `jawakad` daemon + launcher + menu + OSD. Depends on Catastrophe |
@@ -109,7 +110,7 @@ independent repo with its own build.
 | **PPSSPP-spruce** | PPSSPP for PSP |
 | **[Flycastrophe](https://github.com/Helaas/Flycastrophe)** | The Flycastrophe core, Leaf's default for Dreamcast, Atomiswave and Naomi |
 | **Flycast-standalone** | Standalone Flycast for Dreamcast, Atomiswave and Naomi |
-| **Yabasanshiro-standalone** | Standalone YabaSanshiro for Saturn, including corresponding-source publication |
+| **Yabasanshiro-standalone** | Standalone YabaSanshiro for Saturn |
 | **Yabadabadoo-pak** | The Yabadabadoo Saturn core, Leaf's default for Saturn |
 | **leaf-recorder** | The game recorder that [Recording](/guide/recording/) uses |
 | **CentralScrutinizer** | Network file/ROM manager - a web UI served from the device (a bundled app) |

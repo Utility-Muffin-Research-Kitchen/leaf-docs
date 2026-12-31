@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "product": "pak-rat",
-  "catalog_revision": "prod-20261216T225820Z",
-  "generated_at": "2026-12-16T22:58:20Z",
+  "catalog_revision": "prod-20261231T000811Z",
+  "generated_at": "2026-12-31T00:08:11Z",
   "apps": [
     {
       "id": "org.umrk.itchio",
@@ -53,6 +53,34 @@
                 "size": 8550639,
                 "installed_size": 15688794,
                 "sha256": "defcf3dde1722e049996c45743bddcceada201bf9cedb4b5f146d76f39e06ef5"
+              }
+            }
+          ]
+        },
+        {
+          "platform": "mlp1-xylem",
+          "runtime": "leaf",
+          "version": "0.2.1",
+          "install_name": "Itch-io.pak",
+          "runtime_manifest_path": "pak.json",
+          "artifact": {
+            "url": "https://github.com/Utility-Muffin-Research-Kitchen/Leaf-Itchio-Pak/releases/download/v0.2.1/Itch-io.mlp1-xylem.pak.zip",
+            "name": "Itch-io.mlp1-xylem.pak.zip",
+            "archive": "zip",
+            "size": 9061107,
+            "installed_size": 16793675,
+            "sha256": "5da86db586a8b4f461dae6913a3309585a22a146f1b164e1e71c5e9a835cdd93"
+          },
+          "versions": [
+            {
+              "version": "0.2.1",
+              "artifact": {
+                "url": "https://github.com/Utility-Muffin-Research-Kitchen/Leaf-Itchio-Pak/releases/download/v0.2.1/Itch-io.mlp1-xylem.pak.zip",
+                "name": "Itch-io.mlp1-xylem.pak.zip",
+                "archive": "zip",
+                "size": 9061107,
+                "installed_size": 16793675,
+                "sha256": "5da86db586a8b4f461dae6913a3309585a22a146f1b164e1e71c5e9a835cdd93"
               }
             }
           ]
@@ -121,6 +149,34 @@
               }
             }
           ]
+        },
+        {
+          "platform": "mlp1-xylem",
+          "runtime": "leaf",
+          "version": "0.2.4",
+          "install_name": "DiscoBoy.pak",
+          "runtime_manifest_path": "pak.json",
+          "artifact": {
+            "url": "https://github.com/Utility-Muffin-Research-Kitchen/DiscoBoy/releases/download/v0.2.4/DiscoBoy.mlp1-xylem.pak.zip",
+            "name": "DiscoBoy.mlp1-xylem.pak.zip",
+            "archive": "zip",
+            "size": 1862968,
+            "installed_size": 3324228,
+            "sha256": "3ec85a9b1f3e26d53cc3ddcd9dd335d07ed52bc2ce2fa1924e6ed7a02fc62dbc"
+          },
+          "versions": [
+            {
+              "version": "0.2.4",
+              "artifact": {
+                "url": "https://github.com/Utility-Muffin-Research-Kitchen/DiscoBoy/releases/download/v0.2.4/DiscoBoy.mlp1-xylem.pak.zip",
+                "name": "DiscoBoy.mlp1-xylem.pak.zip",
+                "archive": "zip",
+                "size": 1862968,
+                "installed_size": 3324228,
+                "sha256": "3ec85a9b1f3e26d53cc3ddcd9dd335d07ed52bc2ce2fa1924e6ed7a02fc62dbc"
+              }
+            }
+          ]
         }
       ]
     },
@@ -172,6 +228,34 @@
                 "size": 214071,
                 "installed_size": 380169,
                 "sha256": "7f46e8747abbee75b8b0ab757a10bb7761a91a8b38a5647772430f9237df2ad3"
+              }
+            }
+          ]
+        },
+        {
+          "platform": "mlp1-xylem",
+          "runtime": "leaf",
+          "version": "0.2.1",
+          "install_name": "Nimbus.pak",
+          "runtime_manifest_path": "pak.json",
+          "artifact": {
+            "url": "https://github.com/Utility-Muffin-Research-Kitchen/Nimbus/releases/download/v0.2.1/Nimbus.mlp1-xylem.pak.zip",
+            "name": "Nimbus.mlp1-xylem.pak.zip",
+            "archive": "zip",
+            "size": 219786,
+            "installed_size": 379091,
+            "sha256": "a8d4859176e07337137f19cce5a2d88cdc3c53135cae1d04099ffd31b2f7271a"
+          },
+          "versions": [
+            {
+              "version": "0.2.1",
+              "artifact": {
+                "url": "https://github.com/Utility-Muffin-Research-Kitchen/Nimbus/releases/download/v0.2.1/Nimbus.mlp1-xylem.pak.zip",
+                "name": "Nimbus.mlp1-xylem.pak.zip",
+                "archive": "zip",
+                "size": 219786,
+                "installed_size": 379091,
+                "sha256": "a8d4859176e07337137f19cce5a2d88cdc3c53135cae1d04099ffd31b2f7271a"
               }
             }
           ]
@@ -361,6 +445,34 @@
               }
             }
           ]
+        },
+        {
+          "platform": "mlp1-xylem",
+          "runtime": "leaf",
+          "version": "2.5.4",
+          "install_name": "SDLReader.pak",
+          "runtime_manifest_path": "pak.json",
+          "artifact": {
+            "url": "https://github.com/Helaas/SDLReader-brick/releases/download/v2.5.4/SDLReader.mlp1-xylem.pak.zip",
+            "name": "SDLReader.mlp1-xylem.pak.zip",
+            "archive": "zip",
+            "size": 12510218,
+            "installed_size": 22093158,
+            "sha256": "a2dc38dfe2323f2ec01894d466d0196e089a03066d1652b75d7f3df70ce8dfaa"
+          },
+          "versions": [
+            {
+              "version": "2.5.4",
+              "artifact": {
+                "url": "https://github.com/Helaas/SDLReader-brick/releases/download/v2.5.4/SDLReader.mlp1-xylem.pak.zip",
+                "name": "SDLReader.mlp1-xylem.pak.zip",
+                "archive": "zip",
+                "size": 12510218,
+                "installed_size": 22093158,
+                "sha256": "a2dc38dfe2323f2ec01894d466d0196e089a03066d1652b75d7f3df70ce8dfaa"
+              }
+            }
+          ]
         }
       ]
     },
@@ -428,6 +540,34 @@
               }
             }
           ]
+        },
+        {
+          "platform": "mlp1-xylem",
+          "runtime": "leaf",
+          "version": "0.1.2",
+          "install_name": "Syncthing.pak",
+          "runtime_manifest_path": "pak.json",
+          "artifact": {
+            "url": "https://github.com/Utility-Muffin-Research-Kitchen/Leaf-Syncthing-Pak/releases/download/v0.1.2/Syncthing.mlp1-xylem.pak.zip",
+            "name": "Syncthing.mlp1-xylem.pak.zip",
+            "archive": "zip",
+            "size": 13866194,
+            "installed_size": 32768312,
+            "sha256": "1a782aeaa52e98a6f74f0574c789efe0f3fa38b69358c251371abd743d9166ff"
+          },
+          "versions": [
+            {
+              "version": "0.1.2",
+              "artifact": {
+                "url": "https://github.com/Utility-Muffin-Research-Kitchen/Leaf-Syncthing-Pak/releases/download/v0.1.2/Syncthing.mlp1-xylem.pak.zip",
+                "name": "Syncthing.mlp1-xylem.pak.zip",
+                "archive": "zip",
+                "size": 13866194,
+                "installed_size": 32768312,
+                "sha256": "1a782aeaa52e98a6f74f0574c789efe0f3fa38b69358c251371abd743d9166ff"
+              }
+            }
+          ]
         }
       ]
     },
@@ -490,6 +630,34 @@
                 "size": 221216,
                 "installed_size": 405731,
                 "sha256": "6943885e61ebde2ba751ba3c9e52056d9ecc4eba30fa5de208ad09dcc8d979d2"
+              }
+            }
+          ]
+        },
+        {
+          "platform": "mlp1-xylem",
+          "runtime": "leaf",
+          "version": "0.4.0",
+          "install_name": "VideoFromHell.pak",
+          "runtime_manifest_path": "pak.json",
+          "artifact": {
+            "url": "https://github.com/Utility-Muffin-Research-Kitchen/VideoFromHell/releases/download/v0.4.0/VideoFromHell.mlp1-xylem.pak.zip",
+            "name": "VideoFromHell.mlp1-xylem.pak.zip",
+            "archive": "zip",
+            "size": 4984468,
+            "installed_size": 10366547,
+            "sha256": "8493159d74b1536ff25e34c8235aa055cefd76707598a0a340d0b822d72152cb"
+          },
+          "versions": [
+            {
+              "version": "0.4.0",
+              "artifact": {
+                "url": "https://github.com/Utility-Muffin-Research-Kitchen/VideoFromHell/releases/download/v0.4.0/VideoFromHell.mlp1-xylem.pak.zip",
+                "name": "VideoFromHell.mlp1-xylem.pak.zip",
+                "archive": "zip",
+                "size": 4984468,
+                "installed_size": 10366547,
+                "sha256": "8493159d74b1536ff25e34c8235aa055cefd76707598a0a340d0b822d72152cb"
               }
             }
           ]
@@ -572,6 +740,34 @@
               }
             }
           ]
+        },
+        {
+          "platform": "mlp1-xylem",
+          "runtime": "leaf",
+          "version": "0.1.3",
+          "install_name": "RAOfflineProxy.pak",
+          "runtime_manifest_path": "pak.json",
+          "artifact": {
+            "url": "https://github.com/Utility-Muffin-Research-Kitchen/Leaf-RAOfflineProxy-Pak/releases/download/v0.1.3/RAOfflineProxy.mlp1-xylem.pak.zip",
+            "name": "RAOfflineProxy.mlp1-xylem.pak.zip",
+            "archive": "zip",
+            "size": 455511,
+            "installed_size": 966242,
+            "sha256": "164bf0befefcddc36293365987cab762e4e6c137825b7d559b54d9bc3f920503"
+          },
+          "versions": [
+            {
+              "version": "0.1.3",
+              "artifact": {
+                "url": "https://github.com/Utility-Muffin-Research-Kitchen/Leaf-RAOfflineProxy-Pak/releases/download/v0.1.3/RAOfflineProxy.mlp1-xylem.pak.zip",
+                "name": "RAOfflineProxy.mlp1-xylem.pak.zip",
+                "archive": "zip",
+                "size": 455511,
+                "installed_size": 966242,
+                "sha256": "164bf0befefcddc36293365987cab762e4e6c137825b7d559b54d9bc3f920503"
+              }
+            }
+          ]
         }
       ]
     }
@@ -631,6 +827,36 @@
               }
             }
           ]
+        },
+        {
+          "platform": "mlp1-xylem",
+          "runtime": "leaf",
+          "version": "1.4.1",
+          "min_leaf_version": "1.0.0",
+          "install_name": "ScummVM.pak",
+          "runtime_manifest_path": "pak.json",
+          "artifact": {
+            "url": "https://github.com/Utility-Muffin-Research-Kitchen/ScummVM-pak/releases/download/v1.4.1/ScummVM.mlp1-xylem.pak.zip",
+            "name": "ScummVM.mlp1-xylem.pak.zip",
+            "archive": "zip",
+            "size": 248047714,
+            "installed_size": 420297375,
+            "sha256": "44f3a205b630232b5d1729873f0e27bbf06dbb5a0edef6c0bfcd3601a418d70e"
+          },
+          "versions": [
+            {
+              "version": "1.4.1",
+              "min_leaf_version": "1.0.0",
+              "artifact": {
+                "url": "https://github.com/Utility-Muffin-Research-Kitchen/ScummVM-pak/releases/download/v1.4.1/ScummVM.mlp1-xylem.pak.zip",
+                "name": "ScummVM.mlp1-xylem.pak.zip",
+                "archive": "zip",
+                "size": 248047714,
+                "installed_size": 420297375,
+                "sha256": "44f3a205b630232b5d1729873f0e27bbf06dbb5a0edef6c0bfcd3601a418d70e"
+              }
+            }
+          ]
         }
       ]
     },
@@ -685,6 +911,36 @@
                 "size": 175136,
                 "installed_size": 218631,
                 "sha256": "0e8f97a2f0ed6d100b94fa422c2633644af12f737824e929da08452dc82aca90"
+              }
+            }
+          ]
+        },
+        {
+          "platform": "mlp1-xylem",
+          "runtime": "leaf",
+          "version": "0.2.1",
+          "min_leaf_version": "1.0.0",
+          "install_name": "PICO8.pak",
+          "runtime_manifest_path": "pak.json",
+          "artifact": {
+            "url": "https://github.com/Utility-Muffin-Research-Kitchen/PICO-8-pak/releases/download/v0.2.1/PICO8.mlp1-xylem.pak.zip",
+            "name": "PICO8.mlp1-xylem.pak.zip",
+            "archive": "zip",
+            "size": 178263,
+            "installed_size": 221811,
+            "sha256": "4a461bf76c6ee0b3995c7f557be5a141aab395d129ed92f4d81321da44bceb00"
+          },
+          "versions": [
+            {
+              "version": "0.2.1",
+              "min_leaf_version": "1.0.0",
+              "artifact": {
+                "url": "https://github.com/Utility-Muffin-Research-Kitchen/PICO-8-pak/releases/download/v0.2.1/PICO8.mlp1-xylem.pak.zip",
+                "name": "PICO8.mlp1-xylem.pak.zip",
+                "archive": "zip",
+                "size": 178263,
+                "installed_size": 221811,
+                "sha256": "4a461bf76c6ee0b3995c7f557be5a141aab395d129ed92f4d81321da44bceb00"
               }
             }
           ]
@@ -916,6 +1172,36 @@
                 "size": 37921387,
                 "installed_size": 69553183,
                 "sha256": "e665d9ec051e1c8cc0bde06fd6df69ede78cc398ea4bfd4ddaa4bfe48968df26"
+              }
+            }
+          ]
+        },
+        {
+          "platform": "mlp1-xylem",
+          "runtime": "leaf",
+          "version": "0.1.2",
+          "min_leaf_version": "1.0.0",
+          "install_name": "J2ME.pak",
+          "runtime_manifest_path": "pak.json",
+          "artifact": {
+            "url": "https://github.com/Utility-Muffin-Research-Kitchen/J2ME-pak/releases/download/v0.1.2/J2ME.mlp1-xylem.pak.zip",
+            "name": "J2ME.mlp1-xylem.pak.zip",
+            "archive": "zip",
+            "size": 37988301,
+            "installed_size": 69930708,
+            "sha256": "51cfffdec8aab7df8065827fddb88c020835129a742e8ca0c0752f02557ec828"
+          },
+          "versions": [
+            {
+              "version": "0.1.2",
+              "min_leaf_version": "1.0.0",
+              "artifact": {
+                "url": "https://github.com/Utility-Muffin-Research-Kitchen/J2ME-pak/releases/download/v0.1.2/J2ME.mlp1-xylem.pak.zip",
+                "name": "J2ME.mlp1-xylem.pak.zip",
+                "archive": "zip",
+                "size": 37988301,
+                "installed_size": 69930708,
+                "sha256": "51cfffdec8aab7df8065827fddb88c020835129a742e8ca0c0752f02557ec828"
               }
             }
           ]

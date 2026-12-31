@@ -1,9 +1,9 @@
 ---
 title: Native PICO-8 and Splore
-description: Set up your purchased PICO-8 runtime, browse Splore, and play local carts on MLP1.
+description: Set up your purchased PICO-8 runtime, browse Splore, and play local carts on Leaf.
 ---
 
-Native PICO-8 lets you browse Splore and play PICO-8 carts on your MLP1.
+Native PICO-8 lets you browse Splore and play PICO-8 carts on Leaf.
 **PICO-8 for Leaf** is an optional integration. You supply the paid runtime
 from [Joseph White / Lexaloffle](https://www.lexaloffle.com/pico-8.php).
 FAKE-08 remains available and stays your default until you choose native PICO-8.
@@ -93,10 +93,10 @@ menu don't apply to native PICO-8.
 
 ## Your progress and files
 
-Native PICO-8 keeps your configuration, cartridge progress, controller
-mappings, and Splore cache in `.userdata/mlp1/pico8/` on the primary card.
-Captures go to `Recordings/PICO8/` on the same card. Updating or removing the
-integration leaves that folder and your runtime in place.
+Native PICO-8 keeps your configuration, cartridge progress, controller mappings,
+and Splore cache in `.userdata/mlp1/pico8/` on the primary card. Captures go to
+`Recordings/PICO8/` on the same card. Updating or removing the integration leaves
+that folder and your runtime in place.
 
 Native progress is separate from FAKE-08 progress and savestates. Switching
 emulators doesn't migrate either format. Keep multi-cart games together in
@@ -121,4 +121,4 @@ lives there; the runtime always belongs on the primary card.
 
 Check Wi-Fi and the device's date and time, then retry. New BBS games need an
 internet connection. If the game list loads but a game doesn't, note the error
-and check `.userdata/mlp1/logs/umrk-leaf-session.log` on the primary card.
+and check `.userdata/mlp1/logs/leaf-xylem-session.log` on the primary card.

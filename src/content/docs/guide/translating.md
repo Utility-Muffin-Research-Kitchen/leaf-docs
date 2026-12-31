@@ -29,16 +29,16 @@ current file:
     <tr><th>Language</th><th>Covered</th><th>Current file</th></tr>
   </thead>
   <tbody>
-    <tr><td>Deutsch</td><td>50%</td><td><a href="https://raw.githubusercontent.com/Utility-Muffin-Research-Kitchen/Jawaka/main/i18n/de_DE.po">de_DE.po</a></td></tr>
-    <tr><td>Español (México)</td><td>100%</td><td><a href="https://raw.githubusercontent.com/Utility-Muffin-Research-Kitchen/Jawaka/main/i18n/es_MX.po">es_MX.po</a></td></tr>
-    <tr><td>Français</td><td>45%</td><td><a href="https://raw.githubusercontent.com/Utility-Muffin-Research-Kitchen/Jawaka/main/i18n/fr_FR.po">fr_FR.po</a></td></tr>
-    <tr><td>Nederlands (België)</td><td>100%</td><td><a href="https://raw.githubusercontent.com/Utility-Muffin-Research-Kitchen/Jawaka/main/i18n/nl_BE.po">nl_BE.po</a></td></tr>
-    <tr><td>Português (Brasil)</td><td>61%</td><td><a href="https://raw.githubusercontent.com/Utility-Muffin-Research-Kitchen/Jawaka/main/i18n/pt_BR.po">pt_BR.po</a></td></tr>
-    <tr><td>Tiếng Việt</td><td>46%</td><td><a href="https://raw.githubusercontent.com/Utility-Muffin-Research-Kitchen/Jawaka/main/i18n/vi_VN.po">vi_VN.po</a></td></tr>
+    <tr><td>Deutsch</td><td>52%</td><td><a href="https://raw.githubusercontent.com/Utility-Muffin-Research-Kitchen/Jawaka/main/i18n/de_DE.po">de_DE.po</a></td></tr>
+    <tr><td>Español (México)</td><td>97%</td><td><a href="https://raw.githubusercontent.com/Utility-Muffin-Research-Kitchen/Jawaka/main/i18n/es_MX.po">es_MX.po</a></td></tr>
+    <tr><td>Français</td><td>100%</td><td><a href="https://raw.githubusercontent.com/Utility-Muffin-Research-Kitchen/Jawaka/main/i18n/fr_FR.po">fr_FR.po</a></td></tr>
+    <tr><td>Nederlands (België)</td><td>97%</td><td><a href="https://raw.githubusercontent.com/Utility-Muffin-Research-Kitchen/Jawaka/main/i18n/nl_BE.po">nl_BE.po</a></td></tr>
+    <tr><td>Português (Brasil)</td><td>62%</td><td><a href="https://raw.githubusercontent.com/Utility-Muffin-Research-Kitchen/Jawaka/main/i18n/pt_BR.po">pt_BR.po</a></td></tr>
+    <tr><td>Tiếng Việt</td><td>49%</td><td><a href="https://raw.githubusercontent.com/Utility-Muffin-Research-Kitchen/Jawaka/main/i18n/vi_VN.po">vi_VN.po</a></td></tr>
     <tr><td>Русский</td><td>62%</td><td><a href="https://raw.githubusercontent.com/Utility-Muffin-Research-Kitchen/Jawaka/main/i18n/ru_RU.po">ru_RU.po</a></td></tr>
     <tr><td>中文</td><td>93%</td><td><a href="https://raw.githubusercontent.com/Utility-Muffin-Research-Kitchen/Jawaka/main/i18n/zh_CN.po">zh_CN.po</a></td></tr>
-    <tr><td>日本語</td><td>29%</td><td><a href="https://raw.githubusercontent.com/Utility-Muffin-Research-Kitchen/Jawaka/main/i18n/ja_JP.po">ja_JP.po</a></td></tr>
-    <tr><td>한국어</td><td>100%</td><td><a href="https://raw.githubusercontent.com/Utility-Muffin-Research-Kitchen/Jawaka/main/i18n/ko_KR.po">ko_KR.po</a></td></tr>
+    <tr><td>日本語</td><td>31%</td><td><a href="https://raw.githubusercontent.com/Utility-Muffin-Research-Kitchen/Jawaka/main/i18n/ja_JP.po">ja_JP.po</a></td></tr>
+    <tr><td>한국어</td><td>97%</td><td><a href="https://raw.githubusercontent.com/Utility-Muffin-Research-Kitchen/Jawaka/main/i18n/ko_KR.po">ko_KR.po</a></td></tr>
   </tbody>
 </table>
 
@@ -161,7 +161,7 @@ Partial work is welcome. The table above shows the next person where to pick it 
 File Explorer, Central Scrutinizer, Fugazi and Joe's Calibrage each have their own
 template, a few dozen to a few hundred strings long. They open in the language you
 chose in **Settings > System > Language**, and anything without a translation shows
-in English. Each one ships in Chinese so far.
+in English. Each one ships in French and Chinese so far.
 
 | App | Template | Test file on the SD card |
 | --- | --- | --- |
@@ -178,8 +178,8 @@ in English. Each one ships in Chinese so far.
    `python3 i18n-po2tsv.py de_DE.po -o de_DE.tsv`. Central Scrutinizer has no
    converter: write its `.tsv` as `English<TAB>translation` lines, with `\n` where a
    line breaks.
-4. Put the `.tsv` on the SD card at the path in the table, set Leaf to that language,
-   and open the app again. The file outranks the translation built into the app.
+4. Put the `.tsv` on the SD card at the path in the table, set Leaf to that
+   language, and open the app again. The file outranks the translation built into the app.
 5. Open an issue on the app's repository with your `.po` attached, the repository the
    template link points to.
 
@@ -188,8 +188,8 @@ test a language Leaf doesn't have yet, also add a Leaf `.tsv` for it, as describ
 under [Testing it on the device](#testing-it-on-the-device). One line is enough to
 make it appear.
 
-Central Scrutinizer's browser page is in English and Chinese only. A new language
-translates the screen on the handheld, and the browser page stays in English.
+Central Scrutinizer's browser page is in English, French and Chinese only. A new
+language translates the screen on the handheld, and the browser page stays in English.
 
 ### Fun DraStic
 
@@ -206,5 +206,5 @@ Fun DraStic's menu reads a plain text file, with no `.po` or conversion:
    [Fun-Drastic-src](https://github.com/Utility-Muffin-Research-Kitchen/Fun-Drastic-src/issues)
    with the file attached.
 
-Fun DraStic replaces its own Spanish and Chinese files each time a game starts, so a
-correction to one of those has to be sent in to stick.
+Fun DraStic replaces its own Spanish, Korean and Chinese files each time a game starts,
+so a correction to one of those has to be sent in to stick.

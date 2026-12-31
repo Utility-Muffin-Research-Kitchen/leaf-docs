@@ -103,5 +103,6 @@ The app is a fork of
 [Carroarmato0's NextUI-Itchio-Pak](https://github.com/carroarmato0/NextUI-Itchio-Pak),
 under the same MIT license. The
 [source](https://github.com/Utility-Muffin-Research-Kitchen/Leaf-Itchio-Pak)
-is public. To install by hand, download `Itch-io.mlp1.pak.zip` from its
+is public. You can
+[install it by hand](/app-store/introduction/#installing-without-wi-fi) from its
 [releases page](https://github.com/Utility-Muffin-Research-Kitchen/Leaf-Itchio-Pak/releases/latest).

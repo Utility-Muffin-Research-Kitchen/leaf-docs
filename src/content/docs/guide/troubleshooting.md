@@ -1,6 +1,6 @@
 ---
 title: Troubleshooting
-description: Fixes for common issues with Leaf on the Miniloong Pocket 1.
+description: Fixes for common issues with Leaf.
 ---
 
 If nothing here helps, ask in the [Leaf Discord](https://discord.gg/q5F7cZ7KRp)
@@ -73,9 +73,11 @@ See [Updating](/guide/updating/).
 
 ## The device booted to stock instead of Leaf
 
-If the launcher fails to start cleanly a few times in a row, the device drops to
-the stock interface. Your games and settings are untouched. Reboot, and Leaf
-resumes on the next normal boot. See [Recovery](/guide/recovery/).
+Leave the card in and choose **Reboot** in the stock firmware's menu. If that
+doesn't help, check that the Leaf card is in the main slot, update the stock
+firmware without a card inserted, or write the card again. See
+[Install Leaf](/guide/install/#the-device-starts-its-stock-firmware) and
+[Recovery](/guide/recovery/).
 
 ## A game feels slow or laggy
 
@@ -109,11 +111,12 @@ stick's range needs calibrating. Open **Joe's Calibrage** from the **Apps** tab 
 
 ## Black Frame Insertion is grayed out
 
-At 60 Hz the row shows "100/120 Hz only". Set **Settings > Display & Sound > Refresh
-Rate** to **120** for 60fps games or **100** for 50fps (PAL) games, and the toggle becomes
-available. The row then names the frame rate it's set up for, such as "On (50 fps)".
-Match that to what you're playing, or a 60fps game running at 100 Hz is paced down
-to 50 and runs slow. See [Display & Sound](/guide/settings/#display--sound).
+At 60 Hz the row shows "100/120 Hz only". Set **Settings > Display & Sound >
+Refresh Rate** to **120** for 60fps games or **100** for 50fps (PAL) games, and
+the toggle becomes available. The row then names the frame rate it's set up for,
+such as "On (50 fps)". Match that to what you're playing, or a 60fps game running
+at 100 Hz is paced down to 50 and runs slow. See
+[Display & Sound](/guide/settings/#display--sound).
 
 ## A RetroArch setting goes back after every launch
 

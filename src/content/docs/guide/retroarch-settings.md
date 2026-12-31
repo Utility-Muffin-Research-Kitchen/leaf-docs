@@ -46,7 +46,6 @@ them in RetroArch's menus, it lasts for that session only.
 | Refresh rate and Black Frame Insertion | **Settings > Display & Sound** |
 | Menu language | **Settings > System > Language** |
 | RetroAchievements account | **Settings > Games > Accounts** |
-| Recording on or off | **Settings > Hotkeys & Rumble > Hotkeys > Recording**. See [Recording](/guide/screenshots/#recording) |
 | Player count and controller order | Set from the controllers connected when the game starts. See [Controllers](/guide/controllers/) |
 | Aspect ratio and integer scaling | No Leaf setting. Save a core override, as described [below](#aspect-ratio-and-integer-scaling) |
 | Quit hotkey | Always unbound. Use **Save & Quit** in the in-game menu |

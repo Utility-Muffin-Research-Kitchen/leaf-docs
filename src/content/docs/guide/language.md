@@ -25,8 +25,8 @@ page, and nothing restarts. Choose **English** the same way to switch back.
 Menus, settings, dialogs, button hints, the in-game menu, and system messages are
 translated. PPSSPP follows too, in every language it has a translation for. RetroArch's
 own menus follow when you choose Chinese, and stay in English otherwise. Fun DraStic's
-menu follows in Spanish and Chinese. File Explorer, Central Scrutinizer, Fugazi and
-Joe's Calibrage follow in Chinese. To add a language to any of them, see
+menu follows in Spanish, Korean and Chinese. File Explorer, Central Scrutinizer, Fugazi
+and Joe's Calibrage follow in French and Chinese. To add a language to any of them, see
 [Translating the built-in apps](/guide/translating/#translating-the-built-in-apps).
 
 To run PSP games in a different language from the rest of Leaf, set it in PPSSPP's own
@@ -49,8 +49,8 @@ when you switch language.
 - Game names. They come from your files and from the artwork scraper.
 - Console names, such as Game Boy and PlayStation. The arcade category is translated.
 - Product and app names: Leaf, RetroArch, and the built-in apps.
-- The menus of the other standalone emulators, such as DraStic, Flycast and the
-  N64 emulator.
+- The menus of the other standalone emulators, such as Flycast Standalone and
+  Mupen64Plus Standalone.
 
 ## Chinese and Korean game names
 
@@ -59,9 +59,10 @@ menu, PPSSPP's menus, and the File Explorer, whatever language Leaf is set to.
 
 ## Fixing a translation
 
-If a line reads wrong, say so on the [Discord](https://discord.gg/q5F7cZ7KRp). You can
-try a correction on your own device first. Put one `English<TAB>translation` pair
-per line in `.umrk/mlp1/i18n/<code>.tsv` on the SD card, for example `zh_CN.tsv`,
-and restart Leaf. The file outranks the built-in translation and survives updates.
+If a line reads wrong, say so on the [Discord](https://discord.gg/q5F7cZ7KRp). You
+can try a correction on your own device first. Put one `English<TAB>translation`
+pair per line in `.umrk/mlp1/i18n/<code>.tsv` on the SD card, for example
+`zh_CN.tsv`, and restart Leaf. The file outranks the built-in translation and
+survives updates.
 
 To fill in a whole language, see [Translate Leaf](/guide/translating/).

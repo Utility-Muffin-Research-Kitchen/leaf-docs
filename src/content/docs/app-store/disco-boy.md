@@ -5,8 +5,8 @@ description: 'A music player for Leaf: browse by artist, album, or folder, with 
 
 ![Disco Boy browsing music by artist, with album thumbnails down the list and a now-playing panel on the right showing the current track's cover art, title, album, and progress](/discoboy.png)
 
-The mono speaker on the MLP1 is nothing to write home about, and no-one wants to
-hear your device in public anyway. So put on your headphones,
+Handheld speakers are nothing to write home about, and no-one wants to hear your
+device in public anyway. So put on your headphones,
 [wired](/guide/settings/#display--sound) or
 [Bluetooth](/guide/settings/#bluetooth), and rock out.
 
@@ -47,6 +47,9 @@ Click the analog stick for pocket mode. A padlock flashes, the screen powers
 off, and buttons stop responding, while the music keeps playing. Click the stick
 again to wake it and unlock.
 
+The music also goes on when **Auto Sleep** or a tap on the power button turns the
+screen off. The device can sleep again once you pause or the queue ends.
+
 ## Controls
 
 | Button | Action |
@@ -66,6 +69,6 @@ again to wake it and unlock.
 ## Credits
 
 Disco Boy is open source
-([MIT](https://github.com/Utility-Muffin-Research-Kitchen/DiscoBoy)). To install by
-hand, download `DiscoBoy.pak.zip` from its
+([MIT](https://github.com/Utility-Muffin-Research-Kitchen/DiscoBoy)). You can
+[install it by hand](/app-store/introduction/#installing-without-wi-fi) from its
 [releases page](https://github.com/Utility-Muffin-Research-Kitchen/DiscoBoy/releases/latest).

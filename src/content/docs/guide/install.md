@@ -1,62 +1,43 @@
 ---
 title: Install Leaf
-description: Install Leaf on a Miniloong Pocket 1 from an SD card, using the device's built-in update mechanism. No PC tools required.
+description: Put Leaf on an SD card for the Miniloong Pocket 1, and start it for the first time.
 ---
 
-Leaf installs from an SD card through the Miniloong Pocket 1's own updater. You
-unzip the release onto a card, and the device installs it.
+Leaf runs from an SD card, with an operating system of its own called xylem. You
+write one file with both in it to the card, and Leaf installs itself the first
+time you turn the device on.
 
 ## What you need
 
-- A Miniloong Pocket 1 on stock firmware 1.3.0.32 or newer. A brand-new
-  device can ship on an older stock OS that can't start the installer, so boot
-  the stock OS and run its **system update** at least once. Let it finish and
-  report it's up to date.
-- An SD card, FAT32 or ext4. Back up anything already on it before you format
-  it.
-- The install ZIP, `leaf-mlp1-sd-<release_id>.zip`, from the
-  [latest release](https://github.com/Utility-Muffin-Research-Kitchen/Leaf/releases/latest).
-  Read the release notes on that page first.
+- A Miniloong Pocket 1.
+- A microSD card of 16 GB or more. Writing it can erase everything on it, so use a
+  new card or copy your files off it first. A card that already has xylem
+  [only needs the Leaf ZIP](#the-card-already-has-xylem).
+- A computer with a card reader.
+- A program to write the card:
+  [Raspberry Pi Imager](https://www.raspberrypi.com/software/) on Windows, Mac or
+  Linux. [macUSB](https://www.macusb.app/) 2.6 or later on a Mac and
+  [Rufus](https://rufus.ie/) on Windows work too.
+- The card image, `Leaf-<version>-card-mlp1.img.xz`, from
+  [Leaf's latest release](https://github.com/Utility-Muffin-Research-Kitchen/Leaf/releases/latest).
 
 ## Steps
 
-:::caution[Unzip onto the card itself, not onto your computer]
-Nearly everything in the release sits in a folder named `.system`, and the
-leading dot hides it in **Finder** and, by default, in Windows **File Explorer**.
-Unzip somewhere else and drag the contents over, and only the visible files make
-the trip. The card looks like it has the release on it, the device finds nothing
-to install, and no error explains why.
+1. Turn the device on once without a card and run the stock **system update** until
+   it says it's up to date. Older stock firmware can skip the card and start by
+   itself.
+2. Write the image to the card. In Raspberry Pi Imager, choose **Use custom** at the
+   bottom of the **OS** list and pick the `.img.xz` file. You don't have to unpack it
+   first. macUSB needs the unpacked `.img`, under **Tools > Write a Raw Image to a
+   Drive**. If your computer then offers to format the card, say no.
+3. Put the card in the main slot of the device, and turn it on. The screen says
+   **Installing Leaf**, and after about two minutes Leaf starts. Leave the device
+   on until then. If the stock firmware starts instead, leave the card in and choose
+   **Reboot** in its menu.
 
-Drag the ZIP onto the card first, then unzip it there. Before ejecting, show
-hidden files (**Command-Shift-Period** in Finder) and check that `.system` is at
-the card's top level, or run `ls -a /Volumes/YOURCARD`.
-:::
-
-1. Format the card as FAT32 with a **Master Boot Record** partition scheme,
-   if it isn't already. On macOS, open **Disk Utility**, select the card, choose
-   **Erase**, and pick **MS-DOS (FAT)** - that is FAT32 - with **Master Boot
-   Record** as the scheme. In Terminal:
-
-   ```sh
-   diskutil eraseDisk FAT32 LEAF MBRFormat /dev/diskN
-   ```
-
-   Don't pick **ExFAT**. The device can't read an ExFAT card, so the install
-   never starts. Cards larger than 32 GB usually arrive formatted ExFAT, so
-   check even a brand-new card. ext4 also works, but only on a partitioned
-   card - a whole-disk ext4 filesystem with no partition table is never mounted.
-2. Unzip the ZIP onto the card. Put the contents at the card's top level,
-   not in a subfolder, following the caution above.
-3. Insert and boot. Put the card in the powered-off device and turn it on.
-   The Miniloong Pocket 1 has two microSD slots: use the main slot for the
-   install card. The second slot is optional extra game storage. If the stock
-   update screen never appears, the card may be in the second slot - move it to
-   the other one and try again.
-4. Let it install. The device's stock update screen detects the installer
-   and runs it. Don't power off mid-install.
-5. Power off when the installer reports it's done.
-6. Boot into Leaf. Turn the device back on normally. The Leaf boot animation
-   plays and you land on the Leaf launcher.
+The first start also turns the rest of the card into a drive named **LEAF**, where
+your games go. Windows shows only that drive when you put the card in a computer.
+A Mac also shows one named **BOOT**, which you can ignore.
 
 ## After installing
 
@@ -65,28 +46,41 @@ the card's top level, or run `ls -a /Volumes/YOURCARD`.
 - Add your games - see [Adding games](/guide/games/).
 - Add BIOS files for the systems that need them - see
   [BIOS files](/guide/bios-and-cores/).
-- Check for updates from the launcher - see [Updating](/guide/updating/).
+- Coming from Leaf 0.14 or older? See [Moving from Leaf 0.14](/guide/moving-from-0-14/).
 
-## What reinstalling keeps
+## The card already has xylem
 
-Your games, saves, states, and app data sit at the top level of the card
-(`Roms/`, `Saves/`, `States/`, and the `.userdata/` and `.umrk/` folders),
-separate from Leaf itself. Installing again or [updating](/guide/updating/)
-over an existing card refreshes Leaf and leaves all of that alone. The stock OS
-isn't wiped either.
+You don't have to write it again. Choose **System Update** in Leaf, or download
+`Leaf-<version>-xylem-mlp1.zip` from
+[Leaf's latest release](https://github.com/Utility-Muffin-Research-Kitchen/Leaf/releases/latest)
+and copy it to the top of the **LEAF** drive without unzipping it.
+[Updating](/guide/updating/) has the steps for both, and says what a card from one
+of the xylem betas needs.
 
-To carry your data to a different card, see
-[Moving to a new SD card](/guide/moving-to-a-new-card/). To go back to stock for
-good, see [Recovery](/guide/recovery/).
+## The device starts its stock firmware
 
-## The install won't start
+- Leave the card in and choose **Reboot** in the stock firmware's menu. The device
+  can miss a card when you turn it on, and then find it when it restarts.
+- Check that the card is in the main slot.
+- Take the card out, run the stock **system update**, and try again.
+- Write the card again.
 
-Check these in order:
+## The screen stays black
 
-- The stock firmware is 1.3.0.32 or newer.
-- The card is FAT32 or partitioned ext4, not ExFAT.
-- `.system` is at the card's top level.
-- The card is in the main slot.
+Write the card again, and try another card if you have one. If that doesn't help,
+ask in the [Leaf Discord](https://discord.gg/q5F7cZ7KRp).
 
-If it still won't start, or the device doesn't boot into Leaf afterwards, ask
-in the [Leaf Discord](https://discord.gg/q5F7cZ7KRp).
+## It says Leaf isn't installed
+
+The card has xylem on it, but no Leaf. That's what you get with the image from
+xylem's own releases. Copy the Leaf ZIP to the card, as in
+[Update from a computer](/guide/updating/#update-from-a-computer).
+
+If the screen comes back after that:
+
+- The ZIP has to be at the top of the **LEAF** drive, as one file.
+- The ZIP has to be the one named `Leaf-<version>-xylem-mlp1.zip`.
+- `xylem.log` on the **LEAF** drive says why a ZIP was refused.
+
+A Leaf that needs a newer xylem isn't installed either. The release notes say which
+xylem it needs.

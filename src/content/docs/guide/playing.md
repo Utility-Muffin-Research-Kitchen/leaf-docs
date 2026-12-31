@@ -9,7 +9,7 @@ switcher, and per-game performance. Controls that belong to one emulator are in
 
 ## The in-game menu
 
-![Leaf's in-game menu over a dimmed, paused game: Continue, Save State, Load State, Reset, Performance, RetroArch Settings, and Save & Quit, with the highlighted save slot showing a thumbnail of that saved moment](/screenshot-ingame-menu.png)
+![Leaf's in-game menu over a dimmed, paused game: Continue, Save State, Load State, Reset, Performance, Shader, RetroArch Settings, and Save & Quit, with the highlighted save slot showing a thumbnail of that saved moment](/screenshot-ingame-menu.png)
 
 Press **MENU** while a game is running to open Leaf's in-game menu. The game pauses
 behind it.
@@ -27,7 +27,7 @@ behind it.
 - **Save & Quit** - save a state and return to the launcher. Press **Left / Right**
   on this row to switch it to a plain **Quit** that discards unsaved progress.
 
-Standalone emulators replace or drop a few rows. Standalone Nintendo 64, for
+Standalone emulators replace or drop a few rows. Mupen64Plus Standalone, for
 example, has no **RetroArch Settings** row.
 
 ## Hotkeys
@@ -39,7 +39,7 @@ to change in **Settings > Hotkeys & Rumble > Hotkeys**.
 | --- | --- |
 | [Game switcher](#the-game-switcher) | **MENU + SELECT** |
 | [Screenshot](/guide/screenshots/) | **MENU + L1** |
-| [Recording](/guide/screenshots/#recording) | **MENU + R1** |
+| [Start or stop recording](/guide/recording/) | **MENU + R1** |
 
 Press **A** on a shortcut to open the list of buttons, pick one, and press **A**
 again. A button another action already uses is greyed out with that action's name
@@ -100,7 +100,7 @@ carousel of your recent games laid over the current one. On the home screen,
 
 When you return to the launcher, it reopens on the same tab and game.
 
-Standalone Nintendo 64 uses **MENU + SELECT** too, but the chord is fixed there and
+Mupen64Plus Standalone uses **MENU + SELECT** too, but the chord is fixed there and
 isn't controlled by **Hotkeys**. Leaf saves the N64 state, returns to the launcher,
 and opens the switcher there. Press **A** on a game to resume it.
 

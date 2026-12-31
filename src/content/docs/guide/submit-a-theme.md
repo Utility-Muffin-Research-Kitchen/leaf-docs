@@ -153,8 +153,8 @@ wallpapers at most 2048 px per side, and icons, labels and wordmarks at most 102
   encryption and no split or ZIP64 archives.
 - No hidden files or folders, such as `.DS_Store`, `._` files or `__MACOSX`.
 - No symbolic links.
-- No two names that differ only in letter case. The SD card is FAT32, where they would
-  be the same file.
+- No two names that differ only in letter case. On the SD card they would be the same
+  file.
 
 ### Making the zip
 

@@ -71,9 +71,6 @@ A clean check means the file system is consistent again. It doesn't bring back
 the original contents of a file that was damaged, and it doesn't prove the card
 itself is healthy.
 
-Repair works on FAT32 cards. A card with another file system, such as exFAT, can't
-be repaired on the device, so check it on a computer.
-
 ## Check the card on a computer
 
 Back up anything important from the card first.
@@ -81,8 +78,8 @@ Back up anything important from the card first.
 - **Windows:** open **File Explorer**, right-click the card, and choose
   **Properties > Tools > Check**.
 - **macOS:** open **Disk Utility**, select the card, and choose **First Aid**.
-- **Linux:** unmount the card, then run `fsck.fat -a` on it, for example
-  `sudo fsck.fat -a /dev/sdX1`.
+- **Linux:** unmount the card, then run `fsck.exfat` (or `fsck.fat -a` for a
+  FAT32 second card) on its partition.
 
 Safely eject the card and put it back in your device. A card repaired this way
 still shows as waiting for repair until you choose **Check SD card** in

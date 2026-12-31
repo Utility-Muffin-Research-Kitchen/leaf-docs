@@ -1,10 +1,10 @@
 ---
 title: Rumble
-description: Haptic feedback on the Miniloong Pocket 1. Feel the interface as you move through it, and let games drive the rumble motor.
+description: Haptic feedback on Leaf. Feel the interface as you move through it, and let games drive the rumble motor.
 ---
 
-The Pocket 1 has a rumble motor. Leaf uses it for short taps as you move through
-the interface, and games can drive it themselves.
+Both supported handhelds have a rumble motor. Leaf uses it for short taps as you
+move through the interface, and games can drive it themselves.
 
 ## Turning it on
 
@@ -38,5 +38,6 @@ With **Game Rumble** on, a game that supports rumble drives the motor with the
 force it asks for. **Strength** caps how strong the strongest moment gets.
 
 Game rumble works in RetroArch games, which covers most systems, and in the
-standalone Dreamcast and N64 emulators. PSP games have no rumble, and
-Nintendo DS games don't rumble yet.
+standalone Dreamcast and N64 emulators. N64 games in arqN64, the default, only
+rumble once you turn it on in [arqN64's options](/guide/systems/#arqn64-options).
+PSP games have no rumble, and Nintendo DS games don't rumble yet.

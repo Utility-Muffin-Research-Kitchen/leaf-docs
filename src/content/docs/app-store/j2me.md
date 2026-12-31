@@ -87,8 +87,8 @@ folder in `BIOS/` for its log.
 
 Some later games were made for touchscreen phones and wait for a tap. Final
 Fantasy is one. FreeJ2ME gives these games a pointer, which follows the right
-stick by default. The MLP1 has only a left stick, so for each of these games,
-move the pointer to that stick:
+stick by default. Your handheld has only a left stick, so for each of these
+games, move the pointer to that stick:
 
 1. Start the game and press **MENU**.
 2. Open **RetroArch Settings**, then **Quick Menu > Core Options > Advanced
